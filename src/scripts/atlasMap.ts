@@ -95,8 +95,17 @@ export function initAtlasMap(specimens: ClientSpecimen[], catalogueBaseHref: str
   pinsLayer.setAttribute('id', 'atlas-pins-layer');
   svg.appendChild(pinsLayer);
 
-  // Build country path elements once
+  // Build country path elements once + name-to-ISO fallback for newly added countries
+  const normalizeMapName = (raw: string) =>
+    raw
+      .trim()
+      .toLowerCase()
+      .replace(/^the\s+/, '')
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim();
+
   const countryPaths = new Map<string, { el: SVGPathElement; name: string }>();
+  const nameToIso = new Map<string, string>();
   for (const feat of countriesGeo.features) {
     const isoId = String(feat.id ?? '').padStart(3, '0');
     // Skip Antarctica (010) for cleaner editorial framing
@@ -108,7 +117,11 @@ export function initAtlasMap(specimens: ClientSpecimen[], catalogueBaseHref: str
     pathEl.setAttribute('data-iso', isoId);
     pathEl.setAttribute('class', 'atlas-country');
     countriesLayer.appendChild(pathEl);
-    countryPaths.set(isoId, { el: pathEl, name: feat.properties?.name || '' });
+    const featName = feat.properties?.name || '';
+    countryPaths.set(isoId, { el: pathEl, name: featName });
+    if (featName) {
+      nameToIso.set(normalizeMapName(featName), isoId);
+    }
   }
 
   // Pan & Zoom state
@@ -339,14 +352,15 @@ export function initAtlasMap(specimens: ClientSpecimen[], catalogueBaseHref: str
       statsSummary.textContent = `${filtered.length} SPECIMENS · ${uniqueCountries.size} COUNTRIES IN VIEW`;
     }
 
-    // Count per ISO numeric code
+    // Count per ISO numeric code (with automatic name-matching fallback for newly added countries)
     const isoCounts = new Map<string, { count: number; countries: Set<string> }>();
     for (const s of filtered) {
-      if (!s.isoNumeric) continue;
-      const entry = isoCounts.get(s.isoNumeric) || { count: 0, countries: new Set<string>() };
+      const resolvedIso = s.isoNumeric || nameToIso.get(normalizeMapName(s.country));
+      if (!resolvedIso) continue;
+      const entry = isoCounts.get(resolvedIso) || { count: 0, countries: new Set<string>() };
       entry.count += 1;
       entry.countries.add(s.country);
-      isoCounts.set(s.isoNumeric, entry);
+      isoCounts.set(resolvedIso, entry);
     }
 
     // Update choropleth country fill

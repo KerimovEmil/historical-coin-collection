@@ -20,5 +20,5 @@ npm run dev
    ```bash
    python scripts/process_images.py --id <coin-slug> --obverse staging/front.jpg --reverse staging/back.jpg
    ```
-3. Add the coin's researched metadata entry to `data/coins.yaml`.
-4. Commit and push to `main` — GitHub Actions validates the schema and updates the live site automatically.
+3. Add the coin or currency's researched metadata entry to `data/coins.yaml` — be sure to include `coordinates: [lat, lon]` (mint or capital city) so it automatically appears on the World Atlas, along with `itemType` (`coin` | `banknote` | `bond`).
+4. Commit and push to `main` — GitHub Actions validates the schema and updates the live site (Catalogue, Atlas, Timeline, and Explore) automatically.

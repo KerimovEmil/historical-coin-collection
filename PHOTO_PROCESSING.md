@@ -85,12 +85,15 @@ This creates four files in `public/images/coins/`:
 
 ### Step 4: Research & Add Metadata to `data/coins.yaml`
 Add a new entry to `data/coins.yaml` with the researched numismatic details:
-- Core identity: `id`, `title`, `country`, `historicalEntity`, `region`, `year`, `yearDisplay`, `era`, `denomination`, `ruler`, `mint`, `coordinates`
+- Core identity: `id`, `itemType` (`coin` | `banknote` | `bond`), `title`, `country`, `historicalEntity`, `region`, `year`, `yearDisplay`, `era`, `denomination`, `ruler`, `mint`
+- **Geographic coordinates (`coordinates: [lat, lon]`)**: Always include decimal `[latitude, longitude]` for the mint city or national capital (e.g. `coordinates: [37.984, 23.728]` for Athens). This automatically plots the specimen on the **World Atlas (`/atlas`)** alongside automatic country shading. For non-geographic exonumia, set `region: "Special & Exonumia"`.
 - Catalog references: `catalog.km`, `catalog.numista` (or `catalog.ric` for Roman coins)
-- Physical specs (used to size & shade the 3D model): `composition`, `metalCategory`, `weightGrams`, `diameterMm`, `thicknessMm`, `edge`, `alignment`
+- Physical specs (used to size & shade the 3D model and populate the **Physical Scale Lab**): `composition`, `metalCategory`, `weightGrams`, `diameterMm`, `thicknessMm`, `edge`, `alignment` (for banknotes/bonds, store width in `diameterMm` and height in `thicknessMm`)
 - `inscriptions` (original script + English translation)
 - `images` pointing to `/images/coins/<id>-obv.webp`, `-rev.webp`, `-obv-bump.webp`, `-rev-bump.webp`
-- `historicalNotes` (concise story behind the coin)
+- `historicalNotes` (concise story behind the coin or currency) and `tags`
+
+> Once added to `data/coins.yaml`, the Catalogue Grid/Table, 3D Viewer, World Atlas (`/atlas`), Visual Timeline (`/timeline`), and Explore / Scale Lab (`/explore`) all update automatically on build.
 
 ### Step 5: Build Locally & Push to Deploy
 Verify that `data/coins.yaml` passes Zod schema validation and preview the 3D models:
