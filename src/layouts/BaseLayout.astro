@@ -16,10 +16,15 @@ const {
 
 const coins = getAllCoins();
 const countFormatted = String(coins.length).padStart(2, '0');
+const pathname = Astro.url.pathname;
+const isAtlas = pathname.includes('/atlas');
+const isTimeline = pathname.includes('/timeline');
+const isExplore = pathname.includes('/explore');
+const isCatalogue = !isAtlas && !isTimeline && !isExplore;
 ---
 
 <!doctype html>
-<html lang="en" data-theme="morning">
+<html lang="en" data-theme="night">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -37,6 +42,8 @@ const countFormatted = String(coins.length).padStart(2, '0');
         const saved = localStorage.getItem('coin-archive-theme');
         if (saved === 'night' || saved === 'morning') {
           document.documentElement.setAttribute('data-theme', saved);
+        } else {
+          document.documentElement.setAttribute('data-theme', 'night');
         }
       })();
     </script>
@@ -48,30 +55,48 @@ const countFormatted = String(coins.length).padStart(2, '0');
       style="background-color: color-mix(in srgb, var(--bg) 88%, transparent);"
     >
       <div class="max-w-[1440px] mx-auto px-5 md:px-8">
-        <div class="flex items-center justify-between py-3.5 text-xs font-catalogue">
-          <div class="flex items-center gap-6">
-            <a href={withBase('/')} class="font-medium tracking-[0.14em] hover:opacity-70 transition-opacity">
+        <div class="flex items-center justify-between gap-4 py-3.5 text-xs font-catalogue">
+          <div class="flex items-center gap-5 min-w-0">
+            <a href={withBase('/')} class="font-medium tracking-[0.14em] hover:opacity-70 transition-opacity shrink-0">
               NUMISMATIC ARCHIVE
             </a>
-            <span class="hidden sm:inline opacity-60">[ {sectionLabel} ]</span>
+            <span class="hidden lg:inline opacity-60 truncate">[ {sectionLabel} ]</span>
           </div>
 
-          <nav class="flex items-center gap-4 md:gap-6">
-            <a href={withBase('/#catalogue')} class="hover:opacity-65 transition-opacity">
+          <nav class="flex items-center gap-3 sm:gap-5 md:gap-6 overflow-x-auto">
+            <a
+              href={withBase('/#catalogue')}
+              class={`hover:opacity-100 transition-opacity whitespace-nowrap ${isCatalogue ? 'opacity-100 underline underline-offset-4' : 'opacity-70'}`}
+            >
               [ CATALOGUE {countFormatted} ]
             </a>
-            <a href={withBase('/timeline')} class="hover:opacity-65 transition-opacity">
+            <a
+              href={withBase('/atlas')}
+              class={`hover:opacity-100 transition-opacity whitespace-nowrap ${isAtlas ? 'opacity-100 underline underline-offset-4' : 'opacity-70'}`}
+            >
+              [ ATLAS ]
+            </a>
+            <a
+              href={withBase('/timeline')}
+              class={`hover:opacity-100 transition-opacity whitespace-nowrap ${isTimeline ? 'opacity-100 underline underline-offset-4' : 'opacity-70'}`}
+            >
               [ TIMELINE ]
+            </a>
+            <a
+              href={withBase('/explore')}
+              class={`hover:opacity-100 transition-opacity whitespace-nowrap ${isExplore ? 'opacity-100 underline underline-offset-4' : 'opacity-70'}`}
+            >
+              [ EXPLORE ]
             </a>
             <button
               id="theme-toggle"
               type="button"
               aria-label="Toggle Morning or Night theme"
-              class="flex items-center gap-1.5 hover:opacity-70 transition-opacity cursor-pointer"
+              class="flex items-center gap-1.5 hover:opacity-70 transition-opacity cursor-pointer shrink-0"
               title="Switch Morning / Night archival lighting"
             >
-              <span id="theme-icon" aria-hidden="true">☀</span>
-              <span class="hidden sm:inline" id="theme-label">DAY</span>
+              <span id="theme-icon" aria-hidden="true">☾</span>
+              <span class="hidden sm:inline" id="theme-label">NIGHT</span>
             </button>
           </nav>
         </div>
@@ -91,8 +116,10 @@ const countFormatted = String(coins.length).padStart(2, '0');
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-5 font-catalogue">
-          <a href={withBase('/')} class="hover:opacity-65">[ HOME ]</a>
+          <a href={withBase('/')} class="hover:opacity-65">[ CATALOGUE ]</a>
+          <a href={withBase('/atlas')} class="hover:opacity-65">[ ATLAS ]</a>
           <a href={withBase('/timeline')} class="hover:opacity-65">[ TIMELINE ]</a>
+          <a href={withBase('/explore')} class="hover:opacity-65">[ EXPLORE ]</a>
           <a
             href="https://github.com/KerimovEmil/historical-coin-collection"
             target="_blank"
@@ -112,14 +139,14 @@ const countFormatted = String(coins.length).padStart(2, '0');
         const label = document.getElementById('theme-label');
 
         const sync = () => {
-          const mode = document.documentElement.getAttribute('data-theme') || 'morning';
+          const mode = document.documentElement.getAttribute('data-theme') || 'night';
           if (icon) icon.textContent = mode === 'night' ? '☾' : '☀';
           if (label) label.textContent = mode === 'night' ? 'NIGHT' : 'DAY';
         };
         sync();
 
         btn?.addEventListener('click', () => {
-          const current = document.documentElement.getAttribute('data-theme') || 'morning';
+          const current = document.documentElement.getAttribute('data-theme') || 'night';
           const next = current === 'night' ? 'morning' : 'night';
           document.documentElement.setAttribute('data-theme', next);
           localStorage.setItem('coin-archive-theme', next);

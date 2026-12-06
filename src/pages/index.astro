@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CoinViewer3D from '../components/CoinViewer3D.astro';
 import { getAllCoins, getCollectionStats, withBase } from '../lib/coins';
+import { MACRO_REGIONS, normalizeCountry, normalizeMacroRegion } from '../lib/taxonomy';
 
 const coins = getAllCoins();
 const stats = getCollectionStats(coins);
@@ -13,7 +14,7 @@ const heroClientData = heroCoins.map((c) => ({
   id: c.id,
   itemType: c.itemType || 'coin',
   title: c.title,
-  country: c.country,
+  country: normalizeCountry(c.country),
   historicalEntity: c.historicalEntity || c.country,
   yearDisplay: c.yearDisplay,
   denomination: c.denomination,
@@ -31,7 +32,10 @@ const heroClientData = heroCoins.map((c) => ({
   reverseBump: c.images.reverseBump ? withBase(c.images.reverseBump) : undefined,
 }));
 
-const regions = Array.from(new Set(coins.map((c) => c.region))).sort();
+const macroRegions = MACRO_REGIONS.filter((mr) =>
+  coins.some((c) => normalizeMacroRegion(c.region, c.country) === mr)
+);
+const countries = Array.from(new Set(coins.map((c) => normalizeCountry(c.country)))).sort();
 const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort();
 ---
 
@@ -98,11 +102,11 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
       </div>
       <div>
         <div class="font-catalogue opacity-60 mb-1">[ COUNTRIES ]</div>
-        <div class="font-editorial text-2xl">{stats.countries}</div>
+        <div class="font-editorial text-2xl">{countries.length}</div>
       </div>
       <div>
         <div class="font-catalogue opacity-60 mb-1">[ REGIONS ]</div>
-        <div class="font-editorial text-2xl">{stats.regions}</div>
+        <div class="font-editorial text-2xl">{macroRegions.length}</div>
       </div>
       <div>
         <div class="font-catalogue opacity-60 mb-1">[ TIME SPAN ]</div>
@@ -115,23 +119,104 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
         </div>
       </div>
     </div>
+
+    <!-- Archival Navigation Lenses Strip -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-6">
+      <a
+        href={withBase('/atlas')}
+        class="group hairline-all p-5 flex flex-col justify-between gap-3 transition-transform duration-200 hover:-translate-y-0.5"
+        style="background-color: var(--bg-elevated);"
+      >
+        <div class="flex items-center justify-between text-[11px] font-catalogue opacity-65">
+          <span>[ 01 · CARTOGRAPHY ]</span>
+          <span class="group-hover:translate-x-0.5 transition-transform">OPEN →</span>
+        </div>
+        <div>
+          <div class="font-editorial text-2xl mb-1">World Atlas</div>
+          <p class="text-xs leading-relaxed" style="color: var(--ink-muted);">
+            Explore all {countries.length} countries and 263 mint &amp; capital coordinates on an interactive archival map.
+          </p>
+        </div>
+      </a>
+
+      <a
+        href={withBase('/timeline')}
+        class="group hairline-all p-5 flex flex-col justify-between gap-3 transition-transform duration-200 hover:-translate-y-0.5"
+        style="background-color: var(--bg-elevated);"
+      >
+        <div class="flex items-center justify-between text-[11px] font-catalogue opacity-65">
+          <span>[ 02 · CHRONOLOGY ]</span>
+          <span class="group-hover:translate-x-0.5 transition-transform">OPEN →</span>
+        </div>
+        <div>
+          <div class="font-editorial text-2xl mb-1">Visual Timeline</div>
+          <p class="text-xs leading-relaxed" style="color: var(--ink-muted);">
+            Scrub from Late Roman bronze (AD 336) through 20th-century reforms to contemporary polymer notes.
+          </p>
+        </div>
+      </a>
+
+      <a
+        href={withBase('/explore')}
+        class="group hairline-all p-5 flex flex-col justify-between gap-3 transition-transform duration-200 hover:-translate-y-0.5"
+        style="background-color: var(--bg-elevated);"
+      >
+        <div class="flex items-center justify-between text-[11px] font-catalogue opacity-65">
+          <span>[ 03 · INDEXES &amp; SCALE ]</span>
+          <span class="group-hover:translate-x-0.5 transition-transform">OPEN →</span>
+        </div>
+        <div>
+          <div class="font-editorial text-2xl mb-1">Categories &amp; Scale Lab</div>
+          <p class="text-xs leading-relaxed" style="color: var(--ink-muted);">
+            Browse vanished empires, metallurgy, thematic shelves, and an interactive diameter × weight lab.
+          </p>
+        </div>
+      </a>
+    </div>
   </section>
 
   <!-- Full Catalogue Section -->
   <section id="catalogue" class="max-w-[1440px] mx-auto px-5 md:px-8 pt-14">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 hairline-b">
-      <div>
-        <div class="font-catalogue text-xs opacity-65 mb-2">[ FULL CATALOGUE ]</div>
-        <h2 class="font-editorial text-3xl md:text-4xl">Historical International Specimens</h2>
+    <div class="flex flex-col gap-5 pb-6 hairline-b">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <div class="font-catalogue text-xs opacity-65 mb-2">[ FULL CATALOGUE ]</div>
+          <h2 class="font-editorial text-3xl md:text-4xl">Historical International Specimens</h2>
+        </div>
+
+        <div class="flex items-center gap-3 text-xs">
+          <span id="catalogue-count" class="font-catalogue text-[11px] opacity-70">
+            SHOWING {coins.length} OF {coins.length}
+          </span>
+          <div class="inline-flex hairline-all" role="group" aria-label="Catalogue view mode">
+            <button
+              id="view-grid-btn"
+              type="button"
+              data-active="true"
+              class="px-3 py-1.5 font-catalogue text-[11px] cursor-pointer transition-colors"
+            >
+              Grid
+            </button>
+            <button
+              id="view-table-btn"
+              type="button"
+              data-active="false"
+              class="px-3 py-1.5 font-catalogue text-[11px] cursor-pointer hairline-l transition-colors"
+              style="border-left: 1px solid var(--rule);"
+            >
+              Table
+            </button>
+          </div>
+        </div>
       </div>
 
-      <!-- Filter Controls -->
-      <div class="flex flex-wrap items-center gap-3 text-xs">
+      <!-- Filter & Sort Controls -->
+      <div class="flex flex-wrap items-center gap-2.5 text-xs">
         <input
           id="filter-search"
           type="search"
-          placeholder="Search country, ruler, year..."
-          class="px-3.5 py-2 hairline-all bg-transparent text-xs focus:outline-none min-w-[210px]"
+          placeholder="Search country, ruler, year, tag..."
+          class="px-3.5 py-2 hairline-all bg-transparent text-xs focus:outline-none min-w-[210px] flex-1 sm:flex-initial"
         />
         <select id="filter-type" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
           <option value="">All Types</option>
@@ -141,74 +226,160 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
         </select>
         <select id="filter-region" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
           <option value="">All Regions</option>
-          {regions.map((r) => <option value={r}>{r}</option>)}
+          {macroRegions.map((r) => <option value={r}>{r}</option>)}
+        </select>
+        <select id="filter-country" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer max-w-[180px]">
+          <option value="">All Countries</option>
+          {countries.map((c) => <option value={c}>{c}</option>)}
         </select>
         <select id="filter-metal" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
           <option value="">All Metals</option>
           {metals.map((m) => <option value={m}>{m}</option>)}
         </select>
+        <select id="filter-sort" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
+          <option value="year-asc">Sort: Oldest First</option>
+          <option value="year-desc">Sort: Newest First</option>
+          <option value="country-asc">Sort: Country A–Z</option>
+          <option value="diameter-desc">Sort: Largest Diameter</option>
+          <option value="weight-desc">Sort: Heaviest Weight</option>
+        </select>
+        <button
+          id="filter-reset"
+          type="button"
+          class="hidden px-3 py-2 font-catalogue text-[11px] opacity-75 hover:opacity-100 underline underline-offset-4 cursor-pointer"
+        >
+          Reset
+        </button>
       </div>
     </div>
 
+    <!-- Grid View -->
     <div id="catalogue-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-8">
-      {coins.map((coin) => (
-        <a
-          href={withBase(`/coins/${coin.id}`)}
-          class="coin-card group hairline-all flex flex-col transition-transform duration-300 hover:-translate-y-0.5"
-          style="background-color: var(--bg-elevated);"
-          data-search={`${coin.title} ${coin.country} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.tags.join(' ')}`.toLowerCase()}
-          data-type={coin.itemType || 'coin'}
-          data-region={coin.region}
-          data-metal={coin.specs.metalCategory}
-        >
-          <div class="flex items-center justify-between px-4 py-3 hairline-b text-[11px] font-catalogue opacity-75">
-            <span>{coin.country}</span>
-            <span>{coin.yearDisplay}</span>
-          </div>
-
-          <!-- Obverse / Reverse Hover-Flip Preview -->
-          <div
-            class="relative aspect-square flex items-center justify-center p-6 overflow-hidden"
-            style="background-color: var(--bg-stage);"
+      {coins.map((coin) => {
+        const normCountry = normalizeCountry(coin.country);
+        const macroRegion = normalizeMacroRegion(coin.region, normCountry);
+        return (
+          <a
+            href={withBase(`/coins/${coin.id}`)}
+            class="coin-card group hairline-all flex flex-col transition-transform duration-300 hover:-translate-y-0.5"
+            style="background-color: var(--bg-elevated);"
+            data-search={`${coin.title} ${normCountry} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.region} ${coin.tags.join(' ')}`.toLowerCase()}
+            data-type={coin.itemType || 'coin'}
+            data-region={macroRegion}
+            data-country={normCountry}
+            data-metal={coin.specs.metalCategory}
+            data-year={coin.year}
+            data-diameter={coin.specs.diameterMm}
+            data-weight={coin.specs.weightGrams}
           >
-            <img
-              src={withBase(coin.images.obverse)}
-              alt={`${coin.title} obverse`}
-              loading="lazy"
-              class={`${coin.itemType && coin.itemType !== 'coin' ? 'w-11/12 h-11/12 rounded-xs' : 'w-4/5 h-4/5 rounded-full'} object-contain transition-opacity duration-300 group-hover:opacity-0 drop-shadow-md`}
-            />
-            <img
-              src={withBase(coin.images.reverse)}
-              alt={`${coin.title} reverse`}
-              loading="lazy"
-              class={`${coin.itemType && coin.itemType !== 'coin' ? 'w-11/12 h-11/12 rounded-xs' : 'w-4/5 h-4/5 rounded-full'} object-contain absolute opacity-0 transition-opacity duration-300 group-hover:opacity-100 drop-shadow-md`}
-            />
-            {coin.itemType && coin.itemType !== 'coin' && (
-              <span class="absolute top-3 left-3 font-catalogue text-[10px] px-2 py-0.5 hairline-all opacity-80" style="background-color: var(--bg);">
-                {coin.itemType}
-              </span>
-            )}
-            {coin.isPlaceholder && (
-              <span class="absolute top-3 right-3 font-catalogue text-[10px] px-2 py-0.5 hairline-all opacity-75" style="background-color: var(--bg);">
-                SAMPLE
-              </span>
-            )}
-          </div>
+            <div class="flex items-center justify-between px-4 py-3 hairline-b text-[11px] font-catalogue opacity-75">
+              <span>{normCountry}</span>
+              <span>{coin.yearDisplay}</span>
+            </div>
 
-          <div class="p-5 flex-1 flex flex-col justify-between gap-4">
-            <div>
-              <h3 class="font-editorial text-2xl leading-snug mb-1.5">{coin.title}</h3>
-              <p class="text-xs leading-relaxed line-clamp-2" style="color: var(--ink-muted);">
-                {coin.historicalNotes}
-              </p>
+            <!-- Obverse / Reverse Hover-Flip Preview -->
+            <div
+              class="relative aspect-square flex items-center justify-center p-6 overflow-hidden"
+              style="background-color: var(--bg-stage);"
+            >
+              <img
+                src={withBase(coin.images.obverse)}
+                alt={`${coin.title} obverse`}
+                loading="lazy"
+                class={`${coin.itemType && coin.itemType !== 'coin' ? 'w-11/12 h-11/12 rounded-xs' : 'w-4/5 h-4/5 rounded-full'} object-contain transition-opacity duration-300 group-hover:opacity-0 drop-shadow-md`}
+              />
+              <img
+                src={withBase(coin.images.reverse)}
+                alt={`${coin.title} reverse`}
+                loading="lazy"
+                class={`${coin.itemType && coin.itemType !== 'coin' ? 'w-11/12 h-11/12 rounded-xs' : 'w-4/5 h-4/5 rounded-full'} object-contain absolute opacity-0 transition-opacity duration-300 group-hover:opacity-100 drop-shadow-md`}
+              />
+              {coin.itemType && coin.itemType !== 'coin' && (
+                <span class="absolute top-3 left-3 font-catalogue text-[10px] px-2 py-0.5 hairline-all opacity-80" style="background-color: var(--bg);">
+                  {coin.itemType}
+                </span>
+              )}
+              {coin.isPlaceholder && (
+                <span class="absolute top-3 right-3 font-catalogue text-[10px] px-2 py-0.5 hairline-all opacity-75" style="background-color: var(--bg);">
+                  SAMPLE
+                </span>
+              )}
             </div>
-            <div class="flex items-center justify-between pt-3 hairline-t text-[11px] font-catalogue">
-              <span>{coin.specs.metalCategory} · {coin.specs.diameterMm} mm</span>
-              <span class="group-hover:translate-x-0.5 transition-transform">View 3D [+]</span>
+
+            <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <h3 class="font-editorial text-2xl leading-snug mb-1.5">{coin.title}</h3>
+                <p class="text-xs leading-relaxed line-clamp-2" style="color: var(--ink-muted);">
+                  {coin.historicalNotes}
+                </p>
+              </div>
+              <div class="flex items-center justify-between pt-3 hairline-t text-[11px] font-catalogue">
+                <span>{coin.specs.metalCategory} · {coin.specs.diameterMm} mm</span>
+                <span class="group-hover:translate-x-0.5 transition-transform">View 3D [+]</span>
+              </div>
             </div>
-          </div>
-        </a>
-      ))}
+          </a>
+        );
+      })}
+    </div>
+
+    <!-- Compact Table View -->
+    <div id="catalogue-table-wrap" class="hidden pt-6 overflow-x-auto">
+      <table class="w-full text-left border-collapse text-xs">
+        <thead>
+          <tr class="hairline-b font-catalogue text-[11px] opacity-70">
+            <th class="py-3 pr-4">Specimen</th>
+            <th class="py-3 px-3">Country / Entity</th>
+            <th class="py-3 px-3">Year</th>
+            <th class="py-3 px-3">Type</th>
+            <th class="py-3 px-3">Material</th>
+            <th class="py-3 px-3 text-right">Size</th>
+            <th class="py-3 pl-3 text-right">Weight</th>
+          </tr>
+        </thead>
+        <tbody id="catalogue-table-body">
+          {coins.map((coin) => {
+            const normCountry = normalizeCountry(coin.country);
+            const macroRegion = normalizeMacroRegion(coin.region, normCountry);
+            return (
+              <tr
+                class="coin-row hairline-b hover:opacity-80 transition-opacity"
+                data-search={`${coin.title} ${normCountry} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.region} ${coin.tags.join(' ')}`.toLowerCase()}
+                data-type={coin.itemType || 'coin'}
+                data-region={macroRegion}
+                data-country={normCountry}
+                data-metal={coin.specs.metalCategory}
+                data-year={coin.year}
+                data-diameter={coin.specs.diameterMm}
+                data-weight={coin.specs.weightGrams}
+              >
+                <td class="py-2.5 pr-4">
+                  <a href={withBase(`/coins/${coin.id}`)} class="flex items-center gap-3">
+                    <img
+                      src={withBase(coin.images.obverse)}
+                      alt={coin.title}
+                      loading="lazy"
+                      class={`w-9 h-9 object-contain shrink-0 ${coin.itemType && coin.itemType !== 'coin' ? 'rounded-xs' : 'rounded-full'}`}
+                    />
+                    <span class="font-editorial text-base leading-tight">{coin.title}</span>
+                  </a>
+                </td>
+                <td class="py-2.5 px-3">
+                  <div>{normCountry}</div>
+                  {coin.historicalEntity && coin.historicalEntity !== normCountry && (
+                    <div class="text-[11px]" style="color: var(--ink-muted);">{coin.historicalEntity}</div>
+                  )}
+                </td>
+                <td class="py-2.5 px-3 font-catalogue whitespace-nowrap">{coin.yearDisplay}</td>
+                <td class="py-2.5 px-3 font-catalogue text-[11px]">{coin.itemType || 'coin'}</td>
+                <td class="py-2.5 px-3">{coin.specs.metalCategory}</td>
+                <td class="py-2.5 px-3 text-right font-mono">{coin.specs.diameterMm} mm</td>
+                <td class="py-2.5 pl-3 text-right font-mono">{coin.specs.weightGrams} g</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
     </div>
 
     <div id="catalogue-empty" class="hidden py-16 text-center font-catalogue text-xs opacity-60">
@@ -216,7 +387,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
     </div>
   </section>
 
-  <script define:vars={{ heroClientData }}>
+  <script define:vars={{ heroClientData, totalCount: coins.length }}>
     // Hero Carousel Switching
     const tabs = document.querySelectorAll('.hero-tab');
     const counter = document.getElementById('hero-counter');
@@ -272,37 +443,135 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
       });
     });
 
-    // Catalogue Filtering
+    // Catalogue Filtering, Sorting, View Mode & URL State Sync
     const searchInput = document.getElementById('filter-search');
     const typeSelect = document.getElementById('filter-type');
     const regionSelect = document.getElementById('filter-region');
+    const countrySelect = document.getElementById('filter-country');
     const metalSelect = document.getElementById('filter-metal');
-    const cards = document.querySelectorAll('.coin-card');
+    const sortSelect = document.getElementById('filter-sort');
+    const resetBtn = document.getElementById('filter-reset');
+    const countLabel = document.getElementById('catalogue-count');
+    const gridEl = document.getElementById('catalogue-grid');
+    const tableWrapEl = document.getElementById('catalogue-table-wrap');
+    const tableBodyEl = document.getElementById('catalogue-table-body');
+    const gridBtn = document.getElementById('view-grid-btn');
+    const tableBtn = document.getElementById('view-table-btn');
     const emptyState = document.getElementById('catalogue-empty');
 
-    const applyFilters = () => {
+    const cards = Array.from(document.querySelectorAll('.coin-card'));
+    const rows = Array.from(document.querySelectorAll('.coin-row'));
+    let viewMode = 'grid';
+
+    const setViewMode = (mode) => {
+      viewMode = mode === 'table' ? 'table' : 'grid';
+      gridEl?.classList.toggle('hidden', viewMode !== 'grid');
+      tableWrapEl?.classList.toggle('hidden', viewMode !== 'table');
+      if (gridBtn) {
+        gridBtn.style.backgroundColor = viewMode === 'grid' ? 'var(--ink)' : 'transparent';
+        gridBtn.style.color = viewMode === 'grid' ? 'var(--bg)' : 'var(--ink)';
+      }
+      if (tableBtn) {
+        tableBtn.style.backgroundColor = viewMode === 'table' ? 'var(--ink)' : 'transparent';
+        tableBtn.style.color = viewMode === 'table' ? 'var(--bg)' : 'var(--ink)';
+      }
+    };
+
+    const comparator = (mode) => (a, b) => {
+      const ya = Number(a.getAttribute('data-year') || 0);
+      const yb = Number(b.getAttribute('data-year') || 0);
+      if (mode === 'year-desc') return yb - ya;
+      if (mode === 'country-asc') {
+        return (a.getAttribute('data-country') || '').localeCompare(b.getAttribute('data-country') || '') || ya - yb;
+      }
+      if (mode === 'diameter-desc') {
+        return Number(b.getAttribute('data-diameter') || 0) - Number(a.getAttribute('data-diameter') || 0);
+      }
+      if (mode === 'weight-desc') {
+        return Number(b.getAttribute('data-weight') || 0) - Number(a.getAttribute('data-weight') || 0);
+      }
+      return ya - yb;
+    };
+
+    const syncUrl = () => {
+      const params = new URLSearchParams();
+      if (searchInput?.value.trim()) params.set('q', searchInput.value.trim());
+      if (typeSelect?.value) params.set('type', typeSelect.value);
+      if (regionSelect?.value) params.set('region', regionSelect.value);
+      if (countrySelect?.value) params.set('country', countrySelect.value);
+      if (metalSelect?.value) params.set('metal', metalSelect.value);
+      if (sortSelect?.value && sortSelect.value !== 'year-asc') params.set('sort', sortSelect.value);
+      if (viewMode === 'table') params.set('view', 'table');
+      const qs = params.toString();
+      const nextUrl = qs ? `${window.location.pathname}?${qs}${window.location.hash}` : `${window.location.pathname}${window.location.hash}`;
+      window.history.replaceState(null, '', nextUrl);
+    };
+
+    const applyFilters = (updateUrl = true) => {
       const q = (searchInput?.value || '').trim().toLowerCase();
       const itemType = typeSelect?.value || '';
       const region = regionSelect?.value || '';
+      const country = countrySelect?.value || '';
       const metal = metalSelect?.value || '';
+      const sort = sortSelect?.value || 'year-asc';
+
+      const cmp = comparator(sort);
+      cards.sort(cmp).forEach((el) => gridEl?.appendChild(el));
+      rows.sort(cmp).forEach((el) => tableBodyEl?.appendChild(el));
+
       let visible = 0;
+      const matches = (el) => {
+        const matchQ = !q || (el.getAttribute('data-search') || '').includes(q);
+        const matchT = !itemType || el.getAttribute('data-type') === itemType;
+        const matchR = !region || el.getAttribute('data-region') === region;
+        const matchC = !country || el.getAttribute('data-country') === country;
+        const matchM = !metal || el.getAttribute('data-metal') === metal;
+        return matchQ && matchT && matchR && matchC && matchM;
+      };
 
       cards.forEach((card) => {
-        const matchQ = !q || (card.getAttribute('data-search') || '').includes(q);
-        const matchT = !itemType || card.getAttribute('data-type') === itemType;
-        const matchR = !region || card.getAttribute('data-region') === region;
-        const matchM = !metal || card.getAttribute('data-metal') === metal;
-        const show = matchQ && matchT && matchR && matchM;
+        const show = matches(card);
         card.classList.toggle('hidden', !show);
         if (show) visible++;
       });
+      rows.forEach((row) => {
+        row.classList.toggle('hidden', !matches(row));
+      });
 
+      if (countLabel) countLabel.textContent = `SHOWING ${visible} OF ${totalCount}`;
       emptyState?.classList.toggle('hidden', visible > 0);
+      const hasActiveFilter = Boolean(q || itemType || region || country || metal || sort !== 'year-asc');
+      resetBtn?.classList.toggle('hidden', !hasActiveFilter);
+      if (updateUrl) syncUrl();
     };
 
-    searchInput?.addEventListener('input', applyFilters);
-    typeSelect?.addEventListener('change', applyFilters);
-    regionSelect?.addEventListener('change', applyFilters);
-    metalSelect?.addEventListener('change', applyFilters);
+    // Hydrate from URL params if present
+    const initParams = new URLSearchParams(window.location.search);
+    if (initParams.get('q') && searchInput) searchInput.value = initParams.get('q');
+    if (initParams.get('type') && typeSelect) typeSelect.value = initParams.get('type');
+    if (initParams.get('region') && regionSelect) regionSelect.value = initParams.get('region');
+    if (initParams.get('country') && countrySelect) countrySelect.value = initParams.get('country');
+    if (initParams.get('metal') && metalSelect) metalSelect.value = initParams.get('metal');
+    if (initParams.get('sort') && sortSelect) sortSelect.value = initParams.get('sort');
+    setViewMode(initParams.get('view') || 'grid');
+    applyFilters(false);
+
+    searchInput?.addEventListener('input', () => applyFilters(true));
+    typeSelect?.addEventListener('change', () => applyFilters(true));
+    regionSelect?.addEventListener('change', () => applyFilters(true));
+    countrySelect?.addEventListener('change', () => applyFilters(true));
+    metalSelect?.addEventListener('change', () => applyFilters(true));
+    sortSelect?.addEventListener('change', () => applyFilters(true));
+    gridBtn?.addEventListener('click', () => { setViewMode('grid'); syncUrl(); });
+    tableBtn?.addEventListener('click', () => { setViewMode('table'); syncUrl(); });
+    resetBtn?.addEventListener('click', () => {
+      if (searchInput) searchInput.value = '';
+      if (typeSelect) typeSelect.value = '';
+      if (regionSelect) regionSelect.value = '';
+      if (countrySelect) countrySelect.value = '';
+      if (metalSelect) metalSelect.value = '';
+      if (sortSelect) sortSelect.value = 'year-asc';
+      applyFilters(true);
+    });
   </script>
 </BaseLayout>

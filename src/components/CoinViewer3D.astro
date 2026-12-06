@@ -49,9 +49,6 @@ const payload = {
       <button type="button" class="pill-btn" data-action="reverse" data-target={viewerId}>
         Reverse
       </button>
-      <button type="button" class="pill-btn" data-action="edge" data-target={viewerId}>
-        Edge
-      </button>
       <button
         type="button"
         class="pill-btn"
@@ -96,7 +93,7 @@ const payload = {
         `[data-action="toggle-spin"][data-target="${target}"]`
       );
 
-      if (action === 'obverse' || action === 'reverse' || action === 'edge') {
+      if (action === 'obverse' || action === 'reverse') {
         stage.snapTo(action);
         if (spinBtn) {
           spinBtn.textContent = 'Spin: Off';

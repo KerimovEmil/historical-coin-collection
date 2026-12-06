@@ -1,54 +1,299 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getAllCoins, withBase } from '../lib/coins';
+import {
+  MACRO_REGIONS,
+  TIME_PERIODS,
+  getTimePeriod,
+  normalizeCountry,
+  normalizeMacroRegion,
+} from '../lib/taxonomy';
 
 const coins = getAllCoins();
-const grouped = new Map<string, typeof coins>();
-for (const coin of coins) {
-  const list = grouped.get(coin.era) ?? [];
-  list.push(coin);
-  grouped.set(coin.era, list);
-}
+
+const periodBuckets = TIME_PERIODS.map((period) => {
+  const items = coins.filter((c) => getTimePeriod(c.year).id === period.id);
+  return { period, items };
+}).filter((b) => b.items.length > 0);
+
+const maxBucketCount = Math.max(...periodBuckets.map((b) => b.items.length), 1);
+const macroRegions = MACRO_REGIONS.filter((mr) =>
+  coins.some((c) => normalizeMacroRegion(c.region, c.country) === mr)
+);
+const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort();
 ---
 
-<BaseLayout title="Chronological Timeline — Numismatic Archive" sectionLabel="TIMELINE">
-  <section class="max-w-[1100px] mx-auto px-5 md:px-8 pt-10">
-    <div class="pb-8 hairline-b">
-      <div class="font-catalogue text-xs opacity-65 mb-2">[ CHRONOLOGICAL INDEX ]</div>
-      <h1 class="font-editorial text-4xl md:text-5xl">History Through Coinage</h1>
+<BaseLayout title="Visual Timeline — Numismatic Archive" sectionLabel="TIMELINE">
+  <section class="max-w-[1280px] mx-auto px-5 md:px-8 pt-8">
+    <!-- Header -->
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 hairline-b">
+      <div>
+        <div class="font-catalogue text-xs opacity-65 mb-2">[ CHRONOLOGICAL INDEX · AD 336 — 2024 ]</div>
+        <h1 class="font-editorial text-4xl md:text-5xl">History Through Coinage</h1>
+        <p class="text-xs mt-2 max-w-2xl leading-relaxed" style="color: var(--ink-muted);">
+          A segmented chronological chronicle spanning Late Roman bronze to contemporary polymer banknotes. Click any bar in the density scrubber below to jump directly to that era.
+        </p>
+      </div>
+
+      <!-- Inline Filters -->
+      <div class="flex flex-wrap items-center gap-2.5 text-xs">
+        <input
+          id="tl-search"
+          type="search"
+          placeholder="Search year, country, ruler..."
+          class="px-3 py-2 hairline-all bg-transparent text-xs focus:outline-none min-w-[180px]"
+        />
+        <select id="tl-region" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
+          <option value="">All Regions</option>
+          {macroRegions.map((r) => <option value={r}>{r}</option>)}
+        </select>
+        <select id="tl-type" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
+          <option value="">All Types</option>
+          <option value="coin">Coins</option>
+          <option value="banknote">Banknotes</option>
+          <option value="bond">Bonds</option>
+        </select>
+        <select id="tl-metal" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
+          <option value="">All Metals</option>
+          {metals.map((m) => <option value={m}>{m}</option>)}
+        </select>
+        <button
+          id="tl-reset"
+          type="button"
+          class="hidden px-2.5 py-2 font-catalogue text-[11px] underline underline-offset-4 opacity-75 hover:opacity-100 cursor-pointer"
+        >
+          Reset
+        </button>
+      </div>
     </div>
 
-    <div class="mt-10 space-y-14">
-      {Array.from(grouped.entries()).map(([era, eraCoins]) => (
-        <div>
-          <div class="font-catalogue text-xs opacity-70 mb-5">[ {era} ]</div>
-          <div class="space-y-4">
-            {eraCoins.map((coin) => (
-              <a
-                href={withBase(`/coins/${coin.id}`)}
-                class="flex flex-col sm:flex-row sm:items-center gap-5 p-4 hairline-all transition-colors hover:opacity-90"
-                style="background-color: var(--bg-elevated);"
-              >
-                <img
-                  src={withBase(coin.images.obverse)}
-                  alt={coin.title}
-                  class="w-20 h-20 object-contain rounded-full shrink-0"
-                />
-                <div class="flex-1">
-                  <div class="font-catalogue text-[11px] opacity-65 mb-1">
-                    {coin.yearDisplay} · {coin.historicalEntity || coin.country}
-                  </div>
-                  <div class="font-editorial text-2xl">{coin.title}</div>
-                  <p class="text-xs mt-1 line-clamp-2" style="color: var(--ink-muted);">
-                    {coin.historicalNotes}
-                  </p>
-                </div>
-                <div class="font-catalogue text-xs shrink-0">View 3D [+]</div>
-              </a>
-            ))}
+    <!-- Segmented Chronological Density Scrubber -->
+    <div
+      class="sticky top-[45px] z-30 backdrop-blur-md py-4 hairline-b"
+      style="background-color: color-mix(in srgb, var(--bg) 92%, transparent);"
+    >
+      <div class="flex items-center justify-between mb-2.5 text-[11px] font-catalogue opacity-70">
+        <span>[ PERIOD DENSITY SCRUBBER ]</span>
+        <span id="tl-visible-count">SHOWING {coins.length} OF {coins.length} SPECIMENS</span>
+      </div>
+
+      <div class="grid grid-cols-5 sm:grid-cols-10 gap-1.5 sm:gap-2 items-end">
+        {periodBuckets.map(({ period, items }) => {
+          const pct = Math.max(12, Math.round((items.length / maxBucketCount) * 100));
+          return (
+            <button
+              type="button"
+              class="tl-scrubber-btn group flex flex-col items-stretch text-left cursor-pointer"
+              data-jump-period={period.id}
+              title={`Jump to ${period.label} (${items.length} specimens)`}
+            >
+              <div class="h-12 flex items-end px-0.5 pb-1 hairline-b">
+                <div
+                  class="tl-bar w-full transition-all duration-300 group-hover:opacity-100"
+                  data-period-bar={period.id}
+                  style={`height: ${pct}%; background-color: var(--accent); opacity: 0.72;`}
+                ></div>
+              </div>
+              <div class="pt-1.5 flex items-baseline justify-between gap-1 font-catalogue text-[10px]">
+                <span class="truncate">{period.shortLabel}</span>
+                <span class="opacity-60" data-period-count={period.id}>{items.length}</span>
+              </div>
+            </button>
+          );
+        })}
+      </div>
+    </div>
+
+    <!-- Chronological Sections -->
+    <div class="mt-10 space-y-16" id="tl-sections">
+      {periodBuckets.map(({ period, items }) => (
+        <section
+          id={`period-${period.id}`}
+          class="tl-period-section scroll-mt-44"
+          data-period-section={period.id}
+        >
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <!-- Sticky Period Anchor Column (3 cols) -->
+            <div class="lg:col-span-3 lg:sticky lg:top-44 space-y-2 pb-4 lg:pb-0 hairline-b lg:border-b-0">
+              <div class="font-catalogue text-[11px] opacity-65">[ {period.rangeLabel} ]</div>
+              <h2 class="font-editorial text-3xl leading-tight">{period.label}</h2>
+              <p class="text-xs leading-relaxed" style="color: var(--ink-muted);">
+                {period.anchorNote}
+              </p>
+              <div class="font-catalogue text-[11px] opacity-70 pt-1">
+                <span data-section-count={period.id}>{items.length}</span> SPECIMENS
+              </div>
+            </div>
+
+            <!-- Timeline Rail & Specimens (9 cols) -->
+            <div class="lg:col-span-9 relative pl-5 sm:pl-7 space-y-3.5" style="border-left: 1px solid var(--rule);">
+              {items.map((coin) => {
+                const normCountry = normalizeCountry(coin.country);
+                const macroRegion = normalizeMacroRegion(coin.region, normCountry);
+                const isPaper = coin.itemType && coin.itemType !== 'coin';
+                return (
+                  <a
+                    href={withBase(`/coins/${coin.id}`)}
+                    class="tl-item group relative flex flex-col sm:flex-row sm:items-center gap-4 p-4 hairline-all transition-transform duration-200 hover:-translate-y-0.5"
+                    style="background-color: var(--bg-elevated);"
+                    data-period={period.id}
+                    data-search={`${coin.title} ${normCountry} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.era} ${coin.tags.join(' ')}`.toLowerCase()}
+                    data-region={macroRegion}
+                    data-type={coin.itemType || 'coin'}
+                    data-metal={coin.specs.metalCategory}
+                  >
+                    <!-- Timeline Dot -->
+                    <span
+                      class="hidden sm:block absolute -left-[33px] top-1/2 -translate-y-1/2 w-2.5 h-2.5 rounded-full transition-colors group-hover:scale-125"
+                      style="background-color: var(--accent); border: 2px solid var(--bg);"
+                      aria-hidden="true"
+                    ></span>
+
+                    <!-- Year Badge -->
+                    <div class="sm:w-24 shrink-0">
+                      <div class="font-editorial text-2xl leading-none">{coin.yearDisplay}</div>
+                      <div class="font-catalogue text-[10px] opacity-60 mt-1 truncate">{normCountry}</div>
+                    </div>
+
+                    <!-- Specimen Thumbnail -->
+                    <div
+                      class="w-16 h-16 shrink-0 flex items-center justify-center p-1.5 hairline-all"
+                      style="background-color: var(--bg-stage);"
+                    >
+                      <img
+                        src={withBase(coin.images.obverse)}
+                        alt={coin.title}
+                        loading="lazy"
+                        class={`w-full h-full object-contain ${isPaper ? 'rounded-xs' : 'rounded-full'}`}
+                      />
+                    </div>
+
+                    <!-- Details -->
+                    <div class="flex-1 min-w-0">
+                      <div class="flex flex-wrap items-center gap-2 font-catalogue text-[10px] opacity-65 mb-1">
+                        <span>{coin.historicalEntity || normCountry}</span>
+                        <span>·</span>
+                        <span>{coin.specs.metalCategory}</span>
+                        {isPaper && (
+                          <span class="px-1.5 py-0.5 hairline-all" style="background-color: var(--bg);">
+                            {coin.itemType}
+                          </span>
+                        )}
+                      </div>
+                      <div class="font-editorial text-xl sm:text-2xl leading-snug">{coin.title}</div>
+                      <p class="text-xs mt-1 line-clamp-2 leading-relaxed" style="color: var(--ink-muted);">
+                        {coin.historicalNotes}
+                      </p>
+                    </div>
+
+                    <div class="font-catalogue text-[11px] shrink-0 opacity-75 group-hover:translate-x-0.5 transition-transform">
+                      View 3D [+]
+                    </div>
+                  </a>
+                );
+              })}
+            </div>
           </div>
-        </div>
+        </section>
       ))}
     </div>
+
+    <div id="tl-empty" class="hidden py-20 text-center font-catalogue text-xs opacity-60">
+      [ NO SPECIMENS MATCH YOUR TIMELINE FILTER ]
+    </div>
   </section>
+
+  <script define:vars={{ totalCount: coins.length }}>
+    const searchInput = document.getElementById('tl-search');
+    const regionSelect = document.getElementById('tl-region');
+    const typeSelect = document.getElementById('tl-type');
+    const metalSelect = document.getElementById('tl-metal');
+    const resetBtn = document.getElementById('tl-reset');
+    const countLabel = document.getElementById('tl-visible-count');
+    const emptyEl = document.getElementById('tl-empty');
+
+    const items = Array.from(document.querySelectorAll('.tl-item'));
+    const sections = Array.from(document.querySelectorAll('.tl-period-section'));
+    const scrubberBtns = Array.from(document.querySelectorAll('.tl-scrubber-btn'));
+
+    scrubberBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const periodId = btn.getAttribute('data-jump-period');
+        const target = document.getElementById(`period-${periodId}`);
+        target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    const applyFilters = () => {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      const region = regionSelect?.value || '';
+      const type = typeSelect?.value || '';
+      const metal = metalSelect?.value || '';
+
+      const periodCounts = {};
+      let visibleTotal = 0;
+
+      items.forEach((el) => {
+        const matchQ = !q || (el.getAttribute('data-search') || '').includes(q);
+        const matchR = !region || el.getAttribute('data-region') === region;
+        const matchT = !type || el.getAttribute('data-type') === type;
+        const matchM = !metal || el.getAttribute('data-metal') === metal;
+        const show = matchQ && matchR && matchT && matchM;
+        el.classList.toggle('hidden', !show);
+        if (show) {
+          visibleTotal++;
+          const pid = el.getAttribute('data-period') || '';
+          periodCounts[pid] = (periodCounts[pid] || 0) + 1;
+        }
+      });
+
+      const maxCount = Math.max(1, ...Object.values(periodCounts));
+
+      sections.forEach((sec) => {
+        const pid = sec.getAttribute('data-period-section') || '';
+        const c = periodCounts[pid] || 0;
+        sec.classList.toggle('hidden', c === 0);
+        const secCount = sec.querySelector(`[data-section-count="${pid}"]`);
+        if (secCount) secCount.textContent = String(c);
+
+        const bar = document.querySelector(`[data-period-bar="${pid}"]`);
+        const barCount = document.querySelector(`[data-period-count="${pid}"]`);
+        if (bar) {
+          bar.style.height = c === 0 ? '4%' : `${Math.max(14, Math.round((c / maxCount) * 100))}%`;
+          bar.style.opacity = c === 0 ? '0.15' : '0.78';
+        }
+        if (barCount) barCount.textContent = String(c);
+      });
+
+      if (countLabel) countLabel.textContent = `SHOWING ${visibleTotal} OF ${totalCount} SPECIMENS`;
+      emptyEl?.classList.toggle('hidden', visibleTotal > 0);
+      resetBtn?.classList.toggle('hidden', !(q || region || type || metal));
+    };
+
+    // Hydrate from URL params
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('q') && searchInput) searchInput.value = params.get('q');
+    if (params.get('region') && regionSelect) regionSelect.value = params.get('region');
+    if (params.get('type') && typeSelect) typeSelect.value = params.get('type');
+    if (params.get('metal') && metalSelect) metalSelect.value = params.get('metal');
+    applyFilters();
+
+    const initPeriod = params.get('period');
+    if (initPeriod) {
+      const target = document.getElementById(`period-${initPeriod}`);
+      if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120);
+    }
+
+    searchInput?.addEventListener('input', applyFilters);
+    regionSelect?.addEventListener('change', applyFilters);
+    typeSelect?.addEventListener('change', applyFilters);
+    metalSelect?.addEventListener('change', applyFilters);
+    resetBtn?.addEventListener('click', () => {
+      if (searchInput) searchInput.value = '';
+      if (regionSelect) regionSelect.value = '';
+      if (typeSelect) typeSelect.value = '';
+      if (metalSelect) metalSelect.value = '';
+      applyFilters();
+    });
+  </script>
 </BaseLayout>

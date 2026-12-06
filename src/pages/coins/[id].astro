@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CoinViewer3D from '../../components/CoinViewer3D.astro';
 import { getAllCoins, withBase } from '../../lib/coins';
+import { getTimePeriod, normalizeCountry, normalizeMacroRegion } from '../../lib/taxonomy';
 
 export function getStaticPaths() {
   const coins = getAllCoins();
@@ -16,13 +17,24 @@ export function getStaticPaths() {
 }
 
 const { coin, prevCoin, nextCoin } = Astro.props;
+const normCountry = normalizeCountry(coin.country);
+const macroRegion = normalizeMacroRegion(coin.region, normCountry);
+const period = getTimePeriod(coin.year);
 ---
 
 <BaseLayout title={`${coin.title} (${coin.yearDisplay}) — Numismatic Archive`} sectionLabel="SPECIMEN FILE">
   <article class="max-w-[1440px] mx-auto px-5 md:px-8 pt-6">
     <!-- Breadcrumb -->
-    <div class="flex items-center justify-between pb-4 text-xs font-catalogue opacity-75">
-      <a href={withBase('/#catalogue')} class="hover:opacity-60">← Back to Catalogue</a>
+    <div class="flex flex-wrap items-center justify-between gap-3 pb-4 text-xs font-catalogue opacity-75">
+      <div class="flex flex-wrap items-center gap-4">
+        <a href={withBase('/#catalogue')} class="hover:opacity-60">← Catalogue</a>
+        <a href={withBase(`/atlas?country=${encodeURIComponent(normCountry)}`)} class="hover:opacity-60">
+          [ View {normCountry} on Atlas ]
+        </a>
+        <a href={withBase(`/timeline?period=${encodeURIComponent(period.id)}`)} class="hover:opacity-60">
+          [ {period.label} Timeline ]
+        </a>
+      </div>
       <span>{coin.catalog?.km ? coin.catalog.km : coin.id}</span>
     </div>
 
@@ -69,11 +81,37 @@ const { coin, prevCoin, nextCoin } = Astro.props;
             {coin.historicalEntity || coin.country} · {coin.yearDisplay}
           </div>
           <h1 class="font-editorial text-4xl md:text-5xl leading-tight mb-3">{coin.title}</h1>
-          {coin.isPlaceholder && (
-            <div class="inline-block font-catalogue text-[10px] px-2.5 py-1 hairline-all opacity-75">
-              SAMPLE PLACEHOLDER SPECIMEN
-            </div>
-          )}
+          <div class="flex flex-wrap items-center gap-2 mt-3">
+            <a
+              href={withBase(`/atlas?country=${encodeURIComponent(normCountry)}`)}
+              class="font-catalogue text-[10px] px-2.5 py-1 hairline-all hover:opacity-70"
+            >
+              {normCountry} ↗
+            </a>
+            <a
+              href={withBase(`/?region=${encodeURIComponent(macroRegion)}#catalogue`)}
+              class="font-catalogue text-[10px] px-2.5 py-1 hairline-all hover:opacity-70"
+            >
+              {macroRegion}
+            </a>
+            <a
+              href={withBase(`/?metal=${encodeURIComponent(coin.specs.metalCategory)}#catalogue`)}
+              class="font-catalogue text-[10px] px-2.5 py-1 hairline-all hover:opacity-70"
+            >
+              {coin.specs.metalCategory}
+            </a>
+            <a
+              href={withBase(`/timeline?period=${encodeURIComponent(period.id)}`)}
+              class="font-catalogue text-[10px] px-2.5 py-1 hairline-all hover:opacity-70"
+            >
+              {period.label}
+            </a>
+            {coin.isPlaceholder && (
+              <span class="font-catalogue text-[10px] px-2.5 py-1 hairline-all opacity-75">
+                SAMPLE PLACEHOLDER
+              </span>
+            )}
+          </div>
         </header>
 
         <!-- Historical Context -->

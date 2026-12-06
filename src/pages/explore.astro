@@ -1,0 +1,672 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getAllCoins, withBase } from '../lib/coins';
+import {
+  CURATED_THEMES,
+  isVanishedState,
+  normalizeCountry,
+  toClientSpecimen,
+} from '../lib/taxonomy';
+
+const coins = getAllCoins();
+const clientSpecimens = coins.map(toClientSpecimen);
+
+// 1. Curated Themes
+const themeGroups = CURATED_THEMES.map((theme) => {
+  const matched = coins.filter(theme.match);
+  return {
+    id: theme.id,
+    title: theme.title,
+    subtitle: theme.subtitle,
+    count: matched.length,
+    ids: matched.map((c) => c.id),
+    previews: matched.slice(0, 6).map((c) => ({
+      id: c.id,
+      title: c.title,
+      obverse: withBase(c.images.obverse),
+      isPaper: c.itemType && c.itemType !== 'coin',
+    })),
+  };
+}).filter((g) => g.count > 0);
+
+// 2. Historical Entities
+const entityMap = new Map<
+  string,
+  { name: string; country: string; count: number; minYear: number; maxYear: number; vanished: boolean; ids: string[] }
+>();
+for (const c of coins) {
+  const name = c.historicalEntity || normalizeCountry(c.country);
+  const existing = entityMap.get(name);
+  if (existing) {
+    existing.count += 1;
+    existing.minYear = Math.min(existing.minYear, c.year);
+    existing.maxYear = Math.max(existing.maxYear, c.year);
+    existing.ids.push(c.id);
+    if (isVanishedState(c)) existing.vanished = true;
+  } else {
+    entityMap.set(name, {
+      name,
+      country: normalizeCountry(c.country),
+      count: 1,
+      minYear: c.year,
+      maxYear: c.year,
+      vanished: isVanishedState(c),
+      ids: [c.id],
+    });
+  }
+}
+const entities = Array.from(entityMap.values()).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+const vanishedCount = entities.filter((e) => e.vanished).length;
+
+// 3. Metallurgy
+const METAL_SWATCHES: Record<string, string> = {
+  Gold: '#d4af37',
+  Silver: '#c0c5ce',
+  Nickel: '#9aa3ad',
+  Brass: '#c5a049',
+  Bronze: '#9c6b43',
+  Copper: '#b8734b',
+  Aluminium: '#cfd4d8',
+  'Bi-metallic': 'linear-gradient(135deg, #c5a049 50%, #9aa3ad 50%)',
+  Other: '#8a7f70',
+};
+
+const metalCounts = new Map<string, number>();
+for (const c of coins) {
+  metalCounts.set(c.specs.metalCategory, (metalCounts.get(c.specs.metalCategory) || 0) + 1);
+}
+const metalGroups = Array.from(metalCounts.entries())
+  .sort((a, b) => b[1] - a[1])
+  .map(([metal, count]) => ({
+    metal,
+    count,
+    pct: Math.round((count / coins.length) * 100),
+    swatch: METAL_SWATCHES[metal] || '#8a7f70',
+  }));
+
+// 4. Physical Scale Record Holders (Coins only)
+const onlyCoins = coins.filter((c) => (c.itemType || 'coin') === 'coin');
+const largestCoin = [...onlyCoins].sort((a, b) => b.specs.diameterMm - a.specs.diameterMm)[0];
+const smallestCoin = [...onlyCoins].sort((a, b) => a.specs.diameterMm - b.specs.diameterMm)[0];
+const heaviestCoin = [...onlyCoins].sort((a, b) => b.specs.weightGrams - a.specs.weightGrams)[0];
+const lightestCoin = [...onlyCoins].sort((a, b) => a.specs.weightGrams - b.specs.weightGrams)[0];
+---
+
+<BaseLayout title="Categories & Physical Scale Lab — Numismatic Archive" sectionLabel="EXPLORE">
+  <section class="max-w-[1440px] mx-auto px-5 md:px-8 pt-8">
+    <!-- Header -->
+    <div class="pb-6 hairline-b">
+      <div class="font-catalogue text-xs opacity-65 mb-2">[ CURATED INDEXES &amp; COMPARATIVE LAB ]</div>
+      <h1 class="font-editorial text-4xl md:text-5xl">Explore by Category &amp; Scale</h1>
+      <p class="text-xs mt-2 max-w-2xl leading-relaxed" style="color: var(--ink-muted);">
+        Navigate the collection through numismatic lenses beyond geography and chronology: curated historical themes, vanished states, alloy metallurgy, and an interactive physical dimensions lab.
+      </p>
+
+      <!-- Tab Switcher -->
+      <div class="flex flex-wrap items-center gap-2 mt-6" role="tablist">
+        <button type="button" class="pill-btn explore-tab" data-tab="themes" data-active="true">
+          Curated Themes ({themeGroups.length})
+        </button>
+        <button type="button" class="pill-btn explore-tab" data-tab="entities" data-active="false">
+          Historical Entities ({entities.length})
+        </button>
+        <button type="button" class="pill-btn explore-tab" data-tab="metallurgy" data-active="false">
+          Metallurgy ({metalGroups.length})
+        </button>
+        <button type="button" class="pill-btn explore-tab" data-tab="scale" data-active="false">
+          Physical Scale Lab ({onlyCoins.length} Coins)
+        </button>
+      </div>
+    </div>
+
+    <!-- PANEL 1: CURATED THEMES -->
+    <div id="panel-themes" class="explore-panel pt-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {themeGroups.map((group) => (
+          <div
+            class="hairline-all p-5 flex flex-col justify-between gap-4"
+            style="background-color: var(--bg-elevated);"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 text-[11px] font-catalogue opacity-65 mb-1.5">
+                <span>[ CURATED SHELF ]</span>
+                <span>{group.count} SPECIMENS</span>
+              </div>
+              <h2 class="font-editorial text-2xl sm:text-3xl leading-snug">{group.title}</h2>
+              <p class="text-xs mt-1.5 leading-relaxed" style="color: var(--ink-muted);">
+                {group.subtitle}
+              </p>
+            </div>
+
+            <!-- Thumbnail Preview Strip -->
+            <div class="flex items-center gap-2.5 overflow-x-auto py-2">
+              {group.previews.map((p) => (
+                <a
+                  href={withBase(`/coins/${p.id}`)}
+                  title={p.title}
+                  class="w-14 h-14 shrink-0 flex items-center justify-center p-1 hairline-all transition-transform hover:scale-105"
+                  style="background-color: var(--bg-stage);"
+                >
+                  <img
+                    src={p.obverse}
+                    alt={p.title}
+                    loading="lazy"
+                    class={`w-full h-full object-contain ${p.isPaper ? 'rounded-xs' : 'rounded-full'}`}
+                  />
+                </a>
+              ))}
+              {group.count > 6 && (
+                <span class="font-catalogue text-[11px] opacity-65 pl-1 shrink-0">+{group.count - 6}</span>
+              )}
+            </div>
+
+            <div class="pt-3 hairline-t flex items-center justify-between">
+              <button
+                type="button"
+                class="pill-btn theme-inspect-btn"
+                data-theme-id={group.id}
+                data-theme-title={group.title}
+              >
+                Inspect all {group.count} [+]
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <!-- Focused Theme Tray -->
+      <div id="theme-tray" class="hidden mt-10 pt-8 hairline-t">
+        <div class="flex items-center justify-between gap-4 mb-6">
+          <div>
+            <div class="font-catalogue text-[11px] opacity-65 mb-1">[ SELECTED SHELF ]</div>
+            <h3 id="theme-tray-title" class="font-editorial text-3xl"></h3>
+          </div>
+          <button id="theme-tray-close" type="button" class="pill-btn">Close [×]</button>
+        </div>
+        <div id="theme-tray-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+      </div>
+    </div>
+
+    <!-- PANEL 2: HISTORICAL ENTITIES -->
+    <div id="panel-entities" class="explore-panel hidden pt-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" class="pill-btn entity-filter-btn" data-mode="all" data-active="true">
+            All Issuing States ({entities.length})
+          </button>
+          <button type="button" class="pill-btn entity-filter-btn" data-mode="vanished" data-active="false">
+            Vanished &amp; Historical Polities ({vanishedCount})
+          </button>
+        </div>
+        <input
+          id="entity-search"
+          type="search"
+          placeholder="Filter entities (e.g. Soviet, Republic, Kingdom)..."
+          class="px-3.5 py-2 hairline-all bg-transparent text-xs focus:outline-none min-w-[240px]"
+        />
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-5 hairline-all max-h-[600px] overflow-y-auto divide-y" style="background-color: var(--bg-elevated); border-color: var(--rule);" id="entity-list">
+          {entities.map((ent, idx) => (
+            <button
+              type="button"
+              class="entity-row w-full px-4 py-3 flex items-center justify-between gap-3 text-left hover:opacity-75 transition-opacity cursor-pointer hairline-b"
+              data-entity-name={ent.name}
+              data-entity-country={ent.country}
+              data-vanished={String(ent.vanished)}
+              data-search={`${ent.name} ${ent.country}`.toLowerCase()}
+              data-first={idx === 0 ? 'true' : 'false'}
+            >
+              <div class="min-w-0">
+                <div class="font-editorial text-lg leading-snug truncate">{ent.name}</div>
+                <div class="font-catalogue text-[10px] opacity-65">
+                  {ent.minYear === ent.maxYear ? ent.minYear : `${ent.minYear}–${ent.maxYear}`}
+                  {ent.vanished && ' · HISTORICAL'}
+                </div>
+              </div>
+              <span class="font-catalogue text-xs px-2 py-0.5 hairline-all shrink-0">
+                {String(ent.count).padStart(2, '0')}
+              </span>
+            </button>
+          ))}
+        </div>
+
+        <div class="lg:col-span-7 hairline-all p-5 min-h-[420px]" style="background-color: var(--bg-elevated);">
+          <div class="flex items-start justify-between gap-4 pb-4 hairline-b mb-4">
+            <div>
+              <div class="font-catalogue text-[10px] opacity-60 mb-1">[ ISSUING AUTHORITY ]</div>
+              <h2 id="entity-detail-title" class="font-editorial text-3xl leading-tight">Select an entity</h2>
+              <div id="entity-detail-sub" class="font-catalogue text-[11px] opacity-70 mt-1"></div>
+            </div>
+            <a id="entity-atlas-link" href={withBase('/atlas')} class="hidden pill-btn shrink-0">
+              View on Atlas →
+            </a>
+          </div>
+          <div id="entity-detail-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 3: METALLURGY & MATERIAL -->
+    <div id="panel-metallurgy" class="explore-panel hidden pt-8">
+      <!-- Proportional Bar -->
+      <div class="mb-8">
+        <div class="font-catalogue text-[11px] opacity-65 mb-2">[ COLLECTION COMPOSITION DISTRIBUTION ]</div>
+        <div class="w-full h-5 flex overflow-hidden hairline-all">
+          {metalGroups.map((mg) => (
+            <button
+              type="button"
+              class="metal-select-btn h-full transition-opacity hover:opacity-80 cursor-pointer"
+              data-metal={mg.metal}
+              style={`width: ${(mg.count / coins.length) * 100}%; background: ${mg.swatch};`}
+              title={`${mg.metal}: ${mg.count} specimens (${mg.pct}%)`}
+            ></button>
+          ))}
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-8">
+        {metalGroups.map((mg, idx) => (
+          <button
+            type="button"
+            class="metal-select-btn metal-card hairline-all p-4 text-left flex flex-col justify-between gap-3 cursor-pointer transition-transform hover:-translate-y-0.5"
+            data-metal={mg.metal}
+            data-active={idx === 0 ? 'true' : 'false'}
+            style="background-color: var(--bg-elevated);"
+          >
+            <div class="flex items-center justify-between">
+              <span
+                class="w-6 h-6 rounded-full hairline-all inline-block"
+                style={`background: ${mg.swatch};`}
+              ></span>
+              <span class="font-catalogue text-xs opacity-70">{mg.pct}%</span>
+            </div>
+            <div>
+              <div class="font-editorial text-xl leading-tight">{mg.metal}</div>
+              <div class="font-catalogue text-[10px] opacity-65 mt-0.5">{mg.count} SPECIMENS</div>
+            </div>
+          </button>
+        ))}
+      </div>
+
+      <div class="hairline-t pt-6">
+        <div class="flex items-center justify-between mb-5">
+          <div>
+            <div class="font-catalogue text-[11px] opacity-65 mb-1">[ MATERIAL SPECIMENS ]</div>
+            <h2 id="metal-detail-title" class="font-editorial text-3xl">Nickel</h2>
+          </div>
+          <a id="metal-catalogue-link" href={withBase('/?metal=Nickel#catalogue')} class="pill-btn">
+            Open in Catalogue →
+          </a>
+        </div>
+        <div id="metal-detail-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+      </div>
+    </div>
+
+    <!-- PANEL 4: PHYSICAL SCALE LAB -->
+    <div id="panel-scale" class="explore-panel hidden pt-8">
+      <!-- Record Holders -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+        {[
+          { label: 'LARGEST DIAMETER', coin: largestCoin, stat: `${largestCoin.specs.diameterMm} mm` },
+          { label: 'SMALLEST DIAMETER', coin: smallestCoin, stat: `${smallestCoin.specs.diameterMm} mm` },
+          { label: 'HEAVIEST COIN', coin: heaviestCoin, stat: `${heaviestCoin.specs.weightGrams} g` },
+          { label: 'LIGHTEST COIN', coin: lightestCoin, stat: `${lightestCoin.specs.weightGrams} g` },
+        ].map(({ label, coin, stat }) => (
+          <a
+            href={withBase(`/coins/${coin.id}`)}
+            class="group hairline-all p-4 flex items-center gap-3.5 transition-transform hover:-translate-y-0.5"
+            style="background-color: var(--bg-elevated);"
+          >
+            <img
+              src={withBase(coin.images.obverse)}
+              alt={coin.title}
+              loading="lazy"
+              class="w-12 h-12 rounded-full object-contain shrink-0"
+            />
+            <div class="min-w-0">
+              <div class="font-catalogue text-[10px] opacity-60">{label}</div>
+              <div class="font-editorial text-2xl leading-tight">{stat}</div>
+              <div class="text-[11px] truncate opacity-75">{coin.country} · {coin.yearDisplay}</div>
+            </div>
+          </a>
+        ))}
+      </div>
+
+      <!-- Scatter Plot + Inspector -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-8 hairline-all overflow-hidden" style="background-color: var(--bg-stage);">
+          <div class="flex flex-wrap items-center justify-between gap-3 px-4 py-3 hairline-b text-[11px] font-catalogue opacity-75" style="background-color: var(--bg-elevated);">
+            <span>[ DIAMETER (MM) × WEIGHT (G) · CIRCLE SIZE PROPORTIONAL TO DIAMETER ]</span>
+            <select id="scale-metal-filter" class="px-2.5 py-1 hairline-all bg-transparent font-catalogue text-[10px] cursor-pointer">
+              <option value="">All Coin Metals</option>
+              {metalGroups.filter((m) => m.metal !== 'Other').map((m) => <option value={m.metal}>{m.metal}</option>)}
+            </select>
+          </div>
+
+          <div class="relative p-3 sm:p-4">
+            <svg
+              id="scale-svg"
+              viewBox="0 0 820 440"
+              class="w-full h-auto block"
+              aria-label="Scatter plot of coin diameter versus weight"
+            ></svg>
+          </div>
+        </div>
+
+        <aside class="lg:col-span-4 hairline-all p-5" style="background-color: var(--bg-elevated);">
+          <div class="font-catalogue text-[10px] opacity-60 mb-2">[ SPECIMEN INSPECTOR ]</div>
+          <div id="scale-inspector" class="space-y-4">
+            <p class="text-xs leading-relaxed" style="color: var(--ink-muted);">
+              Hover or click any coin dot on the scatter plot to compare its physical dimensions and open its 3D model.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Data Payload -->
+  <script
+    id="explore-data"
+    type="application/json"
+    set:html={JSON.stringify({
+      specimens: clientSpecimens,
+      themeMap: Object.fromEntries(themeGroups.map((g) => [g.id, g.ids])),
+      entityMap: Object.fromEntries(entities.map((e) => [e.name, e.ids])),
+      baseUrl: withBase('/'),
+      atlasUrl: withBase('/atlas'),
+    })}
+  ></script>
+
+  <script>
+    const payloadEl = document.getElementById('explore-data');
+    if (payloadEl?.textContent) {
+      const { specimens, themeMap, entityMap, baseUrl, atlasUrl } = JSON.parse(payloadEl.textContent);
+      const byId = new Map(specimens.map((s) => [s.id, s]));
+
+      const renderMiniCard = (c) => `
+        <a href="${c.href}" class="group flex items-center gap-3 p-3 hairline-all transition-transform hover:-translate-y-0.5" style="background-color: var(--bg);">
+          <img
+            src="${c.obverse}"
+            alt="${c.title.replace(/"/g, '&quot;')}"
+            loading="lazy"
+            class="w-12 h-12 object-contain shrink-0 ${c.itemType !== 'coin' ? 'rounded-xs' : 'rounded-full'}"
+          />
+          <div class="min-w-0 flex-1">
+            <div class="font-catalogue text-[10px] opacity-65 truncate">${c.country} · ${c.yearDisplay}</div>
+            <div class="font-editorial text-base leading-snug truncate">${c.title}</div>
+            <div class="text-[11px] opacity-70 truncate">${c.metalCategory} · ${c.diameterMm} mm</div>
+          </div>
+        </a>
+      `;
+
+      // Tab Switching
+      const tabBtns = Array.from(document.querySelectorAll('.explore-tab'));
+      const panels = Array.from(document.querySelectorAll('.explore-panel'));
+      let scaleRendered = false;
+
+      const activateTab = (tabName, updateUrl = true) => {
+        tabBtns.forEach((b) => b.setAttribute('data-active', String(b.getAttribute('data-tab') === tabName)));
+        panels.forEach((p) => p.classList.toggle('hidden', p.id !== `panel-${tabName}`));
+        if (tabName === 'scale' && !scaleRendered) {
+          renderScalePlot();
+          scaleRendered = true;
+        }
+        if (updateUrl) {
+          const url = new URL(window.location.href);
+          url.searchParams.set('tab', tabName);
+          window.history.replaceState(null, '', url.toString());
+        }
+      };
+
+      tabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const t = btn.getAttribute('data-tab') || 'themes';
+          activateTab(t, true);
+        });
+      });
+
+      // 1. Themes Inspector
+      const themeTray = document.getElementById('theme-tray');
+      const themeTrayTitle = document.getElementById('theme-tray-title');
+      const themeTrayGrid = document.getElementById('theme-tray-grid');
+      const themeTrayClose = document.getElementById('theme-tray-close');
+
+      document.querySelectorAll('.theme-inspect-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-theme-id') || '';
+          const title = btn.getAttribute('data-theme-title') || '';
+          const ids = themeMap[id] || [];
+          const list = ids.map((i) => byId.get(i)).filter(Boolean);
+          if (themeTrayTitle) themeTrayTitle.textContent = `${title} (${list.length})`;
+          if (themeTrayGrid) themeTrayGrid.innerHTML = list.map(renderMiniCard).join('');
+          themeTray?.classList.remove('hidden');
+          themeTray?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      themeTrayClose?.addEventListener('click', () => themeTray?.classList.add('hidden'));
+
+      // 2. Historical Entities
+      const entityRows = Array.from(document.querySelectorAll('.entity-row'));
+      const entitySearch = document.getElementById('entity-search');
+      const entityFilterBtns = Array.from(document.querySelectorAll('.entity-filter-btn'));
+      const entityDetailTitle = document.getElementById('entity-detail-title');
+      const entityDetailSub = document.getElementById('entity-detail-sub');
+      const entityDetailGrid = document.getElementById('entity-detail-grid');
+      const entityAtlasLink = document.getElementById('entity-atlas-link');
+      let entityMode = 'all';
+
+      const selectEntity = (row) => {
+        const name = row.getAttribute('data-entity-name') || '';
+        const country = row.getAttribute('data-entity-country') || '';
+        const ids = entityMap[name] || [];
+        const list = ids.map((i) => byId.get(i)).filter(Boolean);
+        entityRows.forEach((r) => {
+          r.style.backgroundColor = r === row ? 'var(--bg-stage)' : 'transparent';
+        });
+        if (entityDetailTitle) entityDetailTitle.textContent = name;
+        if (entityDetailSub) entityDetailSub.textContent = `${list.length} SPECIMEN${list.length === 1 ? '' : 'S'} · ${country}`;
+        if (entityDetailGrid) entityDetailGrid.innerHTML = list.map(renderMiniCard).join('');
+        if (entityAtlasLink && country) {
+          entityAtlasLink.setAttribute('href', `${atlasUrl}?country=${encodeURIComponent(country)}`);
+          entityAtlasLink.classList.remove('hidden');
+        }
+      };
+
+      const filterEntities = () => {
+        const q = (entitySearch?.value || '').trim().toLowerCase();
+        entityRows.forEach((r) => {
+          const matchMode = entityMode === 'all' || r.getAttribute('data-vanished') === 'true';
+          const matchQ = !q || (r.getAttribute('data-search') || '').includes(q);
+          r.classList.toggle('hidden', !(matchMode && matchQ));
+        });
+      };
+
+      entityRows.forEach((row) => row.addEventListener('click', () => selectEntity(row)));
+      entitySearch?.addEventListener('input', filterEntities);
+      entityFilterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          entityMode = btn.getAttribute('data-mode') || 'all';
+          entityFilterBtns.forEach((b) => b.setAttribute('data-active', String(b === btn)));
+          filterEntities();
+        });
+      });
+      if (entityRows[0]) selectEntity(entityRows[0]);
+
+      // 3. Metallurgy
+      const metalTitle = document.getElementById('metal-detail-title');
+      const metalGrid = document.getElementById('metal-detail-grid');
+      const metalCatLink = document.getElementById('metal-catalogue-link');
+      const metalCards = Array.from(document.querySelectorAll('.metal-card'));
+
+      const selectMetal = (metal) => {
+        const list = specimens.filter((s) => s.metalCategory === metal);
+        if (metalTitle) metalTitle.textContent = `${metal} (${list.length})`;
+        if (metalGrid) metalGrid.innerHTML = list.map(renderMiniCard).join('');
+        if (metalCatLink) metalCatLink.setAttribute('href', `${baseUrl}?metal=${encodeURIComponent(metal)}#catalogue`);
+        metalCards.forEach((c) => {
+          const active = c.getAttribute('data-metal') === metal;
+          c.setAttribute('data-active', String(active));
+          c.style.borderColor = active ? 'var(--ink)' : 'var(--rule)';
+        });
+      };
+
+      document.querySelectorAll('.metal-select-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const m = btn.getAttribute('data-metal');
+          if (m) selectMetal(m);
+        });
+      });
+      selectMetal('Nickel');
+
+      // 4. Physical Scale Lab (Diameter x Weight SVG Scatter Plot)
+      const scaleSvg = document.getElementById('scale-svg');
+      const scaleInspector = document.getElementById('scale-inspector');
+      const scaleMetalFilter = document.getElementById('scale-metal-filter');
+
+      const METAL_COLORS = {
+        Gold: '#d4af37',
+        Silver: '#b0b8c4',
+        Nickel: '#7b8794',
+        Brass: '#c59b38',
+        Bronze: '#9c663c',
+        Copper: '#b86842',
+        Aluminium: '#9fb0bd',
+        'Bi-metallic': '#8a5a26',
+        Other: '#756c60',
+      };
+
+      const inspectCoin = (c) => {
+        if (!scaleInspector) return;
+        scaleInspector.innerHTML = `
+          <div class="flex items-center gap-4 pb-4 hairline-b">
+            <img src="${c.obverse}" alt="${c.title.replace(/"/g, '&quot;')}" class="w-16 h-16 rounded-full object-contain shrink-0" />
+            <div class="min-w-0">
+              <div class="font-catalogue text-[10px] opacity-65">${c.country} · ${c.yearDisplay}</div>
+              <div class="font-editorial text-xl leading-snug">${c.title}</div>
+            </div>
+          </div>
+          <dl class="space-y-2 text-xs">
+            <div class="flex justify-between"><dt class="font-catalogue opacity-65">Diameter</dt><dd class="font-mono font-medium">${c.diameterMm} mm</dd></div>
+            <div class="flex justify-between"><dt class="font-catalogue opacity-65">Weight</dt><dd class="font-mono font-medium">${c.weightGrams} g</dd></div>
+            <div class="flex justify-between"><dt class="font-catalogue opacity-65">Thickness</dt><dd class="font-mono font-medium">${c.thicknessMm} mm</dd></div>
+            <div class="flex justify-between"><dt class="font-catalogue opacity-65">Material</dt><dd class="font-medium text-right">${c.metalCategory}</dd></div>
+          </dl>
+          <div class="pt-3 hairline-t">
+            <a href="${c.href}" class="pill-btn w-full justify-center">Open 3D Specimen [+]</a>
+          </div>
+        `;
+      };
+
+      const renderScalePlot = () => {
+        if (!scaleSvg) return;
+        const metalFilter = scaleMetalFilter?.value || '';
+        const coinData = specimens.filter(
+          (s) => s.itemType === 'coin' && (!metalFilter || s.metalCategory === metalFilter)
+        );
+
+        const W = 820;
+        const H = 440;
+        const pad = { top: 24, right: 28, bottom: 48, left: 56 };
+        const plotW = W - pad.left - pad.right;
+        const plotH = H - pad.top - pad.bottom;
+
+        const minD = 12;
+        const maxD = Math.max(40, Math.ceil(Math.max(...coinData.map((c) => c.diameterMm), 38) / 2) * 2);
+        const minW = 0;
+        const maxW = Math.max(16, Math.ceil(Math.max(...coinData.map((c) => c.weightGrams), 14) / 2) * 2);
+
+        const xOf = (d) => pad.left + ((d - minD) / (maxD - minD)) * plotW;
+        const yOf = (w) => pad.top + plotH - ((w - minW) / (maxW - minW)) * plotH;
+
+        const ns = 'http://www.w3.org/2000/svg';
+        const el = (tag, attrs = {}) => {
+          const node = document.createElementNS(ns, tag);
+          for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, String(v));
+          return node;
+        };
+
+        scaleSvg.innerHTML = '';
+
+        // Gridlines & axis ticks
+        for (let d = 15; d <= maxD; d += 5) {
+          const x = xOf(d);
+          scaleSvg.appendChild(el('line', { x1: x, y1: pad.top, x2: x, y2: pad.top + plotH, stroke: 'var(--rule)', 'stroke-dasharray': '2,3' }));
+          const t = el('text', { x, y: H - 24, 'text-anchor': 'middle', fill: 'var(--ink-muted)', 'font-family': 'var(--font-mono)', 'font-size': 10 });
+          t.textContent = `${d} mm`;
+          scaleSvg.appendChild(t);
+        }
+
+        const wStep = maxW > 24 ? 5 : 2;
+        for (let w = 0; w <= maxW; w += wStep) {
+          const y = yOf(w);
+          scaleSvg.appendChild(el('line', { x1: pad.left, y1: y, x2: pad.left + plotW, y2: y, stroke: 'var(--rule)', 'stroke-dasharray': '2,3' }));
+          const t = el('text', { x: pad.left - 8, y: y + 3, 'text-anchor': 'end', fill: 'var(--ink-muted)', 'font-family': 'var(--font-mono)', 'font-size': 10 });
+          t.textContent = `${w} g`;
+          scaleSvg.appendChild(t);
+        }
+
+        // Axis titles
+        const xTitle = el('text', { x: pad.left + plotW / 2, y: H - 6, 'text-anchor': 'middle', fill: 'var(--ink)', 'font-family': 'var(--font-mono)', 'font-size': 10, 'letter-spacing': '0.08em' });
+        xTitle.textContent = 'DIAMETER (MM)';
+        scaleSvg.appendChild(xTitle);
+
+        const yTitle = el('text', {
+          x: 16,
+          y: pad.top + plotH / 2,
+          'text-anchor': 'middle',
+          fill: 'var(--ink)',
+          'font-family': 'var(--font-mono)',
+          'font-size': 10,
+          'letter-spacing': '0.08em',
+          transform: `rotate(-90 16 ${pad.top + plotH / 2})`,
+        });
+        yTitle.textContent = 'WEIGHT (GRAMS)';
+        scaleSvg.appendChild(yTitle);
+
+        // Plot coins
+        for (const c of coinData) {
+          const cx = xOf(c.diameterMm);
+          const cy = yOf(c.weightGrams);
+          const r = Math.max(3.5, Math.min(11, c.diameterMm * 0.23));
+          const dot = el('circle', {
+            cx: cx.toFixed(1),
+            cy: cy.toFixed(1),
+            r: r.toFixed(1),
+            fill: METAL_COLORS[c.metalCategory] || 'var(--accent)',
+            'fill-opacity': 0.78,
+            stroke: 'var(--ink)',
+            'stroke-width': 0.8,
+            style: 'cursor: pointer; transition: fill-opacity 0.15s ease;',
+          });
+          dot.addEventListener('mouseenter', () => {
+            dot.setAttribute('fill-opacity', '1');
+            dot.setAttribute('stroke-width', '2');
+            inspectCoin(c);
+          });
+          dot.addEventListener('mouseleave', () => {
+            dot.setAttribute('fill-opacity', '0.78');
+            dot.setAttribute('stroke-width', '0.8');
+          });
+          dot.addEventListener('click', () => {
+            inspectCoin(c);
+          });
+          scaleSvg.appendChild(dot);
+        }
+
+        if (coinData.length > 0) inspectCoin(coinData[0]);
+      };
+
+      scaleMetalFilter?.addEventListener('change', renderScalePlot);
+
+      // Hydrate active tab from URL
+      const initTab = new URLSearchParams(window.location.search).get('tab');
+      if (initTab && ['themes', 'entities', 'metallurgy', 'scale'].includes(initTab)) {
+        activateTab(initTab, false);
+      }
+    }
+  </script>
+</BaseLayout>

@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light;
   --bg: #e8e7e0;
   --bg-elevated: #dfddd4;
   --bg-stage: #d7d5ca;
@@ -15,6 +16,7 @@
 }
 
 [data-theme="night"] {
+  color-scheme: dark;
   --bg: #262920;
   --bg-elevated: #303328;
   --bg-stage: #1d2018;
@@ -39,6 +41,23 @@ body {
   background-color: var(--bg);
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
+}
+
+select,
+input[type="search"],
+input[type="text"] {
+  background-color: var(--bg-elevated);
+  color: var(--ink);
+}
+
+select option,
+select optgroup {
+  background-color: var(--bg-elevated);
+  color: var(--ink);
+}
+
+input::placeholder {
+  color: var(--ink-muted);
 }
 
 .font-editorial {
