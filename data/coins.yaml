@@ -9265,3 +9265,204 @@
   featured: false
   historicalNotes: "First-year issue of New Zealand's circulating $1 coin, introduced in 1990 to replace the $1 banknote. Features Raphael Maklouf's portrait of Queen Elizabeth II and Robert Maurice Conly's iconic kiwi and silver fern reverse."
   tags: ["new-zealand", "dollar", "kiwi", "elizabeth-ii", "first-year", "oceania"]
+
+- id: "1987-canada-10-cents-bluenose"
+  title: "10 Cents — Bluenose Schooner"
+  country: "Canada"
+  historicalEntity: "Canada"
+  region: "Americas"
+  year: 1987
+  yearDisplay: "1987"
+  era: "Late 20th Century"
+  denomination: "10 Cents (Dime)"
+  currency: "Canadian Dollar"
+  ruler: "Queen Elizabeth II"
+  mint: "Royal Canadian Mint, Winnipeg"
+  coordinates: [49.895, -97.138]
+  catalog:
+    km: "KM# 77"
+    numista: 387
+  specs:
+    composition: "Pure Nickel"
+    metalCategory: "Nickel"
+    weightGrams: 2.07
+    diameterMm: 18.03
+    thicknessMm: 1.22
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ELIZABETH II · D·G·REGINA"
+    obverseTranslation: "Arnold Machin tiara portrait of Queen Elizabeth II"
+    reverse: "CANADA · 1987 · 10 CENTS"
+    reverseTranslation: "Famous Nova Scotia racing schooner Bluenose under full sail (Emanuel Hahn)"
+  images:
+    obverse: "/images/coins/1987-canada-10-cents-bluenose-obv.webp"
+    reverse: "/images/coins/1987-canada-10-cents-bluenose-rev.webp"
+    obverseBump: "/images/coins/1987-canada-10-cents-bluenose-obv-bump.webp"
+    reverseBump: "/images/coins/1987-canada-10-cents-bluenose-rev-bump.webp"
+  accentColor: "#a6aeb7"
+  featured: false
+  historicalNotes: >
+    Pure-nickel Canadian dime featuring Emanuel Hahn's celebrated 1937 depiction of the
+    Bluenose, the legendary Nova Scotia fishing and racing schooner that went undefeated
+    in the International Fishermen's Cup for 17 years.
+  tags: ["Canada", "Bluenose", "Maritime", "Nickel"]
+
+- id: "2000-pokemon-pikachu-wotc-coin"
+  title: "Pokémon TCG — Pikachu (#25) Metallic Coin"
+  country: "Special Issue (Exonumia)"
+  historicalEntity: "Wizards of the Coast / Nintendo"
+  region: "Special & Exonumia"
+  year: 2000
+  yearDisplay: "2000"
+  era: "21st Century"
+  denomination: "TCG Game Flip Coin (Exonumia)"
+  currency: "Collectible Game Token"
+  ruler: "Nintendo / Creatures / GAME FREAK / Wizards of the Coast"
+  mint: "Wizards of the Coast Licensed Mint"
+  coordinates: [47.483, -122.217]
+  specs:
+    composition: "Metallic Alloy (Pewter-Toned)"
+    metalCategory: "Silver"
+    weightGrams: 8.0
+    diameterMm: 30.0
+    thicknessMm: 2.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "PIKACHU · ★ 25 ★"
+    obverseTranslation: "Pikachu (Pokédex #25) framed by a ring of stars"
+    reverse: "Pokémon™ · ©Nintendo/CR/GF ©2000 Wizards"
+    reverseTranslation: "Vintage Wizards of the Coast era Pokémon Trading Card Game emblem"
+  images:
+    obverse: "/images/coins/2000-pokemon-pikachu-wotc-coin-obv.webp"
+    reverse: "/images/coins/2000-pokemon-pikachu-wotc-coin-rev.webp"
+    obverseBump: "/images/coins/2000-pokemon-pikachu-wotc-coin-obv-bump.webp"
+    reverseBump: "/images/coins/2000-pokemon-pikachu-wotc-coin-rev-bump.webp"
+  accentColor: "#adb5be"
+  featured: true
+  historicalNotes: >
+    Authentic vintage 2000 metal Pokémon Trading Card Game flip coin produced during the
+    original Wizards of the Coast licensing era (1999–2003), before The Pokémon Company
+    switched to lightweight plastic coins. Features Pikachu (#25) on the obverse and the
+    classic 2000 Wizards copyright stamp on the reverse.
+  tags: ["Special Event", "Exonumia", "Pokémon", "Pikachu", "Wizards of the Coast"]
+
+- id: "2013-bitcoin-mjb-physical-token"
+  title: "Physical Bitcoin — MJB Monetary Metals (2013)"
+  country: "Special Issue (Exonumia)"
+  historicalEntity: "MJB Monetary Metals"
+  region: "Special & Exonumia"
+  year: 2013
+  yearDisplay: "2013"
+  era: "21st Century"
+  denomination: "1 Avdp Oz .999 Copper Round (Gold-Plated)"
+  currency: "Bitcoin Commemorative Token"
+  ruler: "MJB Monetary Metals"
+  mint: "Private Bullion Mint (USA)"
+  coordinates: [37.775, -122.419]
+  specs:
+    composition: "Gold-Plated .999 Fine Copper"
+    metalCategory: "Gold"
+    weightGrams: 28.35
+    diameterMm: 39.0
+    thicknessMm: 3.0
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "BITCOIN · DIGITAL · DECENTRALIZED · PEER TO PEER · 1 AVDP OZ .999 FINE COPPER · MJB MONETARY METALS"
+    obverseTranslation: "Iconic Bitcoin '₿' emblem over etched circuit-board traces"
+    reverse: "AOOS APPROVED · MJB 2013"
+    reverseTranslation: "Microchip & printed circuit board relief dated 2013"
+  images:
+    obverse: "/images/coins/2013-bitcoin-mjb-physical-token-obv.webp"
+    reverse: "/images/coins/2013-bitcoin-mjb-physical-token-rev.webp"
+    obverseBump: "/images/coins/2013-bitcoin-mjb-physical-token-obv-bump.webp"
+    reverseBump: "/images/coins/2013-bitcoin-mjb-physical-token-rev-bump.webp"
+  accentColor: "#d9b259"
+  featured: true
+  historicalNotes: >
+    Early 2013 physical Bitcoin commemorative round struck by MJB Monetary Metals during
+    Bitcoin's first mainstream surge past $1,000. Its circuit-board relief and "Digital ·
+    Decentralized · Peer to Peer" legend became the visual template for physical Bitcoin
+    imagery worldwide.
+  tags: ["Special Event", "Exonumia", "Bitcoin", "Cryptocurrency", "2013"]
+
+- id: "2015-toronto-pan-am-games-pachi"
+  title: "Toronto 2015 Pan Am Games — Pachi Medallion"
+  country: "Special Issue (Exonumia)"
+  historicalEntity: "Toronto 2015 Pan American Games"
+  region: "Special & Exonumia"
+  year: 2015
+  yearDisplay: "2015"
+  era: "21st Century"
+  denomination: "Event Souvenir Medallion (Exonumia)"
+  currency: "Commemorative Event Token"
+  ruler: "TO2015 Pan American & Parapan American Games"
+  mint: "Canadian Souvenir Mint"
+  coordinates: [43.653, -79.383]
+  specs:
+    composition: "Copper-Plated Zinc/Steel"
+    metalCategory: "Copper"
+    weightGrams: 5.5
+    diameterMm: 24.0
+    thicknessMm: 1.8
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "PACHI · TORONTO 2015"
+    obverseTranslation: "Pachi the Porcupine, official mascot of the 2015 Pan American Games"
+    reverse: "2015"
+    reverseTranslation: "Waving Canadian maple leaf flag dated 2015"
+  images:
+    obverse: "/images/coins/2015-toronto-pan-am-games-pachi-obv.webp"
+    reverse: "/images/coins/2015-toronto-pan-am-games-pachi-rev.webp"
+    obverseBump: "/images/coins/2015-toronto-pan-am-games-pachi-obv-bump.webp"
+    reverseBump: "/images/coins/2015-toronto-pan-am-games-pachi-rev-bump.webp"
+  accentColor: "#b8744c"
+  featured: false
+  historicalNotes: >
+    Copper-toned souvenir medallion from the 2015 Pan American Games hosted in Toronto,
+    Canada (July 10–26, 2015). Features Pachi the Porcupine—the Games' official mascot
+    designed by four Markham students, whose 41 colorful quills represented the 41 competing nations.
+  tags: ["Special Event", "Exonumia", "Toronto 2015", "Pan Am Games", "Canada"]
+
+- id: "2018-mcdonalds-maccoin-1988-1998"
+  title: "McDonald's MacCoin — Big Mac 50th Anniversary (1988–1998)"
+  country: "Special Issue (Exonumia)"
+  historicalEntity: "McDonald's Global Promotion"
+  region: "Special & Exonumia"
+  year: 2018
+  yearDisplay: "2018 (1988–1998 Edition)"
+  era: "21st Century"
+  denomination: "1 Big Mac (MacCoin)"
+  currency: "MacCoin (Global Promotional Currency)"
+  ruler: "McDonald's Corporation"
+  mint: "Osborne Coinage, Cincinnati (Minted in U.S.A.)"
+  coordinates: [41.883, -87.652]
+  specs:
+    composition: "Brass"
+    metalCategory: "Brass"
+    weightGrams: 11.8
+    diameterMm: 32.0
+    thicknessMm: 2.2
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "50 · 1 BIG MAC · MINTED IN U.S.A. · VALID THRU 2018 (in 7 languages)"
+    obverseTranslation: "Redeemable worldwide for one Big Mac in 50+ participating countries during 2018"
+    reverse: "1988–1998"
+    reverseTranslation: "1990s abstract geometric pop-art Big Mac design (3rd of 5 decade editions)"
+  images:
+    obverse: "/images/coins/2018-mcdonalds-maccoin-1988-1998-obv.webp"
+    reverse: "/images/coins/2018-mcdonalds-maccoin-1988-1998-rev.webp"
+    obverseBump: "/images/coins/2018-mcdonalds-maccoin-1988-1998-obv-bump.webp"
+    reverseBump: "/images/coins/2018-mcdonalds-maccoin-1988-1998-rev-bump.webp"
+  accentColor: "#cfa352"
+  featured: true
+  historicalNotes: >
+    Issued globally on August 2, 2018 to celebrate the 50th anniversary of the Big Mac
+    (inspired by The Economist's famous "Big Mac Index"). Over 6.2 million brass MacCoins
+    were distributed across 50+ countries in five decade-themed designs—this specimen is
+    the 1988–1998 abstract geometric edition, redeemable for one free Big Mac anywhere in the world.
+  tags: ["Special Event", "Exonumia", "MacCoin", "McDonald's", "Brass"]
