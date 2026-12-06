@@ -3,6 +3,17 @@ import path from 'node:path';
 import yaml from 'js-yaml';
 import { z } from 'zod';
 
+export const RARITY_TIERS = ['Key Rarity', 'High Value', 'Notable'] as const;
+export type RarityTier = (typeof RARITY_TIERS)[number];
+
+export const RaritySchema = z.object({
+  tier: z.enum(RARITY_TIERS),
+  category: z.string().min(1),
+  note: z.string().min(1),
+});
+
+export type CoinRarity = z.infer<typeof RaritySchema>;
+
 export const CoinSchema = z.object({
   id: z.string().min(1),
   itemType: z.enum(['coin', 'banknote', 'bond']).default('coin'),
@@ -51,6 +62,7 @@ export const CoinSchema = z.object({
   accentColor: z.string().optional(),
   featured: z.boolean().default(false),
   isPlaceholder: z.boolean().default(false),
+  rarity: RaritySchema.optional(),
   historicalNotes: z.string().min(1),
   tags: z.array(z.string()).default([]),
 });
@@ -92,4 +104,20 @@ export function getCollectionStats(coins: Coin[]) {
     oldestYear: years.length ? Math.min(...years) : null,
     newestYear: years.length ? Math.max(...years) : null,
   };
+}
+
+const RARITY_TIER_ORDER: Record<RarityTier, number> = {
+  'Key Rarity': 0,
+  'High Value': 1,
+  Notable: 2,
+};
+
+export function getRareCoins(coins: Coin[]): Coin[] {
+  return coins
+    .filter((c) => Boolean(c.rarity))
+    .sort((a, b) => {
+      const ta = RARITY_TIER_ORDER[a.rarity!.tier];
+      const tb = RARITY_TIER_ORDER[b.rarity!.tier];
+      return ta - tb || a.year - b.year;
+    });
 }

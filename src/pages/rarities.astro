@@ -1,0 +1,186 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getAllCoins, getRareCoins, RARITY_TIERS, withBase } from '../lib/coins';
+import { normalizeCountry } from '../lib/taxonomy';
+
+const coins = getAllCoins();
+const rareCoins = getRareCoins(coins);
+
+const tierCounts = RARITY_TIERS.map((tier) => ({
+  tier,
+  count: rareCoins.filter((c) => c.rarity?.tier === tier).length,
+})).filter((t) => t.count > 0);
+
+const TIER_DESCRIPTIONS: Record<string, string> = {
+  'Key Rarity': 'Hardest-to-replace specimens, ancient artifacts, and single-year territorial issues.',
+  'High Value': 'Genuine precious-metal coinage and sought-after large-format historic banknotes.',
+  Notable: 'Distinctive modern and pop-culture exonumia with active collector followings.',
+};
+---
+
+<BaseLayout
+  title="Rarities & Key Specimens — Numismatic Archive"
+  sectionLabel="RARITIES"
+  description="Curated guide to the rarest, oldest, and most significant specimens in the historical coin and banknote collection."
+>
+  <section class="max-w-[1440px] mx-auto px-5 md:px-8 pt-8">
+    <!-- Editorial Header -->
+    <div class="pb-6 hairline-b">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+        <div class="font-catalogue text-xs opacity-65">[ CURATED ARCHIVAL HIGHLIGHTS ]</div>
+        <a href={withBase('/?rare=true#catalogue')} class="font-catalogue text-[11px] opacity-75 hover:opacity-100 underline underline-offset-4">
+          Filter in Full Catalogue →
+        </a>
+      </div>
+      <h1 class="font-editorial text-4xl md:text-5xl">Rarities &amp; Key Specimens</h1>
+      <p class="text-xs mt-2 max-w-2xl leading-relaxed" style="color: var(--ink-muted);">
+        Out of {coins.length} cataloged items, these {rareCoins.length} specimens stand apart for historical rarity,
+        precious-metal content, low-mintage territorial origin, or distinctive collector significance.
+      </p>
+
+      <!-- Tier Filter Pills -->
+      <div class="flex flex-wrap items-center gap-2 mt-6" role="tablist" aria-label="Filter by rarity tier">
+        <button type="button" class="pill-btn rarity-filter-btn" data-tier="all" data-active="true">
+          All Highlights ({rareCoins.length})
+        </button>
+        {tierCounts.map(({ tier, count }) => (
+          <button type="button" class="pill-btn rarity-filter-btn" data-tier={tier} data-active="false">
+            {tier} ({count})
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <!-- Tier Key Legend -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 py-6 hairline-b text-xs">
+      {tierCounts.map(({ tier, count }) => (
+        <div class="hairline-all p-4" style="background-color: var(--bg-elevated);">
+          <div class="flex items-center justify-between font-catalogue text-[11px] opacity-70 mb-1.5">
+            <span>[ {tier.toUpperCase()} ]</span>
+            <span>{String(count).padStart(2, '0')} SPECIMENS</span>
+          </div>
+          <p class="leading-relaxed" style="color: var(--ink-muted);">
+            {TIER_DESCRIPTIONS[tier]}
+          </p>
+        </div>
+      ))}
+    </div>
+
+    <!-- Curated Specimen Grid -->
+    <div id="rarities-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-8">
+      {rareCoins.map((coin) => {
+        const normCountry = normalizeCountry(coin.country);
+        const rarity = coin.rarity!;
+        const isPaper = coin.itemType && coin.itemType !== 'coin';
+        return (
+          <a
+            href={withBase(`/coins/${coin.id}`)}
+            class="rarity-card group hairline-all flex flex-col transition-transform duration-300 hover:-translate-y-0.5"
+            style="background-color: var(--bg-elevated);"
+            data-tier={rarity.tier}
+          >
+            <!-- Top Metadata Bar -->
+            <div class="flex items-center justify-between gap-2 px-4 py-3 hairline-b text-[11px] font-catalogue">
+              <span class="truncate opacity-80">{normCountry} · {coin.yearDisplay}</span>
+              <span
+                class="px-2 py-0.5 hairline-all text-[10px] shrink-0"
+                style="background-color: var(--bg);"
+              >
+                {rarity.tier}
+              </span>
+            </div>
+
+            <!-- Obverse / Reverse Hover-Flip Plate -->
+            <div
+              class="relative aspect-square flex items-center justify-center p-6 overflow-hidden"
+              style={`background: radial-gradient(circle at 50% 48%, color-mix(in srgb, ${coin.accentColor || '#c5b9a5'} 18%, var(--bg-stage)), var(--bg-stage) 78%);`}
+            >
+              <img
+                src={withBase(coin.images.obverse)}
+                alt={`${coin.title} obverse`}
+                loading="lazy"
+                class={`${isPaper ? 'w-11/12 h-11/12 rounded-xs' : 'w-4/5 h-4/5 rounded-full'} object-contain transition-opacity duration-300 group-hover:opacity-0 drop-shadow-md`}
+              />
+              <img
+                src={withBase(coin.images.reverse)}
+                alt={`${coin.title} reverse`}
+                loading="lazy"
+                class={`${isPaper ? 'w-11/12 h-11/12 rounded-xs' : 'w-4/5 h-4/5 rounded-full'} object-contain absolute opacity-0 transition-opacity duration-300 group-hover:opacity-100 drop-shadow-md`}
+              />
+              <span
+                class="absolute top-3 left-3 font-catalogue text-[10px] px-2 py-0.5 hairline-all opacity-85"
+                style="background-color: var(--bg);"
+              >
+                {rarity.category}
+              </span>
+              {isPaper && (
+                <span
+                  class="absolute top-3 right-3 font-catalogue text-[10px] px-2 py-0.5 hairline-all opacity-75"
+                  style="background-color: var(--bg);"
+                >
+                  {coin.itemType}
+                </span>
+              )}
+            </div>
+
+            <!-- Editorial Content & Collector Note -->
+            <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <div class="font-catalogue text-[10px] opacity-60 mb-1">
+                  {coin.historicalEntity || normCountry}
+                </div>
+                <h2 class="font-editorial text-2xl leading-snug mb-2.5">{coin.title}</h2>
+                <div class="pl-3 border-l text-xs leading-relaxed" style="border-color: var(--rule); color: var(--ink-muted);">
+                  <div class="font-catalogue text-[10px] opacity-75 mb-1">[ CURATOR'S NOTE ]</div>
+                  <p>{rarity.note}</p>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between pt-3 hairline-t text-[11px] font-catalogue">
+                <span class="truncate pr-2 opacity-80">{coin.specs.composition}</span>
+                <span class="shrink-0 group-hover:translate-x-0.5 transition-transform">Open 3D [+]</span>
+              </div>
+            </div>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+
+  <script>
+    const filterBtns = Array.from(document.querySelectorAll('.rarity-filter-btn'));
+    const cards = Array.from(document.querySelectorAll('.rarity-card'));
+
+    const applyTier = (tier: string, updateUrl = true) => {
+      filterBtns.forEach((btn) => {
+        const active = btn.getAttribute('data-tier') === tier;
+        btn.setAttribute('data-active', String(active));
+      });
+      cards.forEach((card) => {
+        const show = tier === 'all' || card.getAttribute('data-tier') === tier;
+        card.classList.toggle('hidden', !show);
+      });
+      if (updateUrl) {
+        const params = new URLSearchParams(window.location.search);
+        if (tier === 'all') {
+          params.delete('tier');
+        } else {
+          params.set('tier', tier);
+        }
+        const qs = params.toString();
+        const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+        window.history.replaceState(null, '', nextUrl);
+      }
+    };
+
+    const initTier = new URLSearchParams(window.location.search).get('tier') || 'all';
+    const validTiers = new Set(filterBtns.map((b) => b.getAttribute('data-tier')));
+    applyTier(validTiers.has(initTier) ? initTier : 'all', false);
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        applyTier(btn.getAttribute('data-tier') || 'all', true);
+      });
+    });
+  </script>
+</BaseLayout>

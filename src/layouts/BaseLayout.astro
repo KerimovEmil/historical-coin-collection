@@ -20,7 +20,8 @@ const pathname = Astro.url.pathname;
 const isAtlas = pathname.includes('/atlas');
 const isTimeline = pathname.includes('/timeline');
 const isExplore = pathname.includes('/explore');
-const isCatalogue = !isAtlas && !isTimeline && !isExplore;
+const isRarities = pathname.includes('/rarities');
+const isCatalogue = !isAtlas && !isTimeline && !isExplore && !isRarities;
 ---
 
 <!doctype html>
@@ -88,6 +89,12 @@ const isCatalogue = !isAtlas && !isTimeline && !isExplore;
             >
               [ EXPLORE ]
             </a>
+            <a
+              href={withBase('/rarities')}
+              class={`hover:opacity-100 transition-opacity whitespace-nowrap ${isRarities ? 'opacity-100 underline underline-offset-4' : 'opacity-70'}`}
+            >
+              [ RARITIES ]
+            </a>
             <button
               id="theme-toggle"
               type="button"
@@ -120,6 +127,7 @@ const isCatalogue = !isAtlas && !isTimeline && !isExplore;
           <a href={withBase('/atlas')} class="hover:opacity-65">[ ATLAS ]</a>
           <a href={withBase('/timeline')} class="hover:opacity-65">[ TIMELINE ]</a>
           <a href={withBase('/explore')} class="hover:opacity-65">[ EXPLORE ]</a>
+          <a href={withBase('/rarities')} class="hover:opacity-65">[ RARITIES ]</a>
           <a
             href="https://github.com/KerimovEmil/historical-coin-collection"
             target="_blank"

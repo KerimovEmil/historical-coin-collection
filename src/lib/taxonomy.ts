@@ -197,6 +197,12 @@ export function isMiscellaneous(coin: Coin): boolean {
 
 export const CURATED_THEMES: CuratedTheme[] = [
   {
+    id: 'rarities-highlights',
+    title: 'Rarities & Key Highlights',
+    subtitle: 'The collection’s scarcest and most significant specimens — from a 1913 Geneva mining share and 1924 Soviet silver poltinnik to Late Roman bronze and scarce territorial issues.',
+    match: (c) => Boolean(c.rarity),
+  },
+  {
     id: 'miscellaneous-exonumia',
     title: 'Miscellaneous, Tokens & Exonumia',
     subtitle: 'Non-circulating tokens, medallions, commercial scrip, and collectibles — from physical Bitcoin and Pokémon coins to MacCoins and casino tokens.',
@@ -410,6 +416,8 @@ export interface ClientSpecimen {
   tags: string[];
   isVanished: boolean;
   isMisc: boolean;
+  rarityTier?: string;
+  rarityCategory?: string;
 }
 
 export function toClientSpecimen(coin: Coin): ClientSpecimen {
@@ -446,5 +454,7 @@ export function toClientSpecimen(coin: Coin): ClientSpecimen {
     tags: Array.from(new Set(coin.tags.map(normalizeTag))),
     isVanished: isVanishedState(coin),
     isMisc: isMiscellaneous(coin),
+    rarityTier: coin.rarity?.tier,
+    rarityCategory: coin.rarity?.category,
   };
 }

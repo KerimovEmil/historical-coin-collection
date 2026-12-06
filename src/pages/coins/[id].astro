@@ -106,6 +106,15 @@ const period = getTimePeriod(coin.year);
             >
               {period.label}
             </a>
+            {coin.rarity && (
+              <a
+                href={withBase(`/rarities?tier=${encodeURIComponent(coin.rarity.tier)}`)}
+                class="font-catalogue text-[10px] px-2.5 py-1 hairline-all hover:opacity-70"
+                style="background-color: var(--bg-elevated);"
+              >
+                ★ {coin.rarity.tier} ↗
+              </a>
+            )}
             {coin.isPlaceholder && (
               <span class="font-catalogue text-[10px] px-2.5 py-1 hairline-all opacity-75">
                 SAMPLE PLACEHOLDER
@@ -113,6 +122,25 @@ const period = getTimePeriod(coin.year);
             )}
           </div>
         </header>
+
+        {coin.rarity && (
+          <section class="hairline-all p-5" style="background-color: var(--bg-elevated);">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5 text-[11px] font-catalogue">
+              <span class="opacity-75">[ RARITY &amp; COLLECTOR NOTE ]</span>
+              <span class="px-2 py-0.5 hairline-all text-[10px]" style="background-color: var(--bg);">
+                {coin.rarity.tier} · {coin.rarity.category}
+              </span>
+            </div>
+            <p class="text-xs leading-relaxed" style="color: var(--ink-muted);">
+              {coin.rarity.note}
+            </p>
+            <div class="mt-3 pt-2.5 hairline-t">
+              <a href={withBase('/rarities')} class="font-catalogue text-[11px] opacity-75 hover:opacity-100 underline underline-offset-4">
+                View all rarities &amp; key specimens →
+              </a>
+            </div>
+          </section>
+        )}
 
         <!-- Historical Context -->
         <section>

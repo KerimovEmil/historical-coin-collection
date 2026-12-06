@@ -6,6 +6,7 @@ import { MACRO_REGIONS, isMiscellaneous, normalizeCountry, normalizeMacroRegion 
 
 const coins = getAllCoins();
 const stats = getCollectionStats(coins);
+const rareCount = coins.filter((c) => Boolean(c.rarity)).length;
 const featuredCoins = coins.filter((c) => c.featured);
 const heroCoins = featuredCoins.length > 0 ? featuredCoins : coins;
 const initialCoin = heroCoins[0];
@@ -121,7 +122,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
     </div>
 
     <!-- Archival Navigation Lenses Strip -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-6">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-6">
       <a
         href={withBase('/atlas')}
         class="group hairline-all p-5 flex flex-col justify-between gap-3 transition-transform duration-200 hover:-translate-y-0.5"
@@ -134,7 +135,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
         <div>
           <div class="font-editorial text-2xl mb-1">World Atlas</div>
           <p class="text-xs leading-relaxed" style="color: var(--ink-muted);">
-            Explore all {countries.length} countries and 263 mint &amp; capital coordinates on an interactive archival map.
+            Explore all {countries.length} countries and {stats.total} mint &amp; capital coordinates on an interactive archival map.
           </p>
         </div>
       </a>
@@ -169,6 +170,23 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
           <div class="font-editorial text-2xl mb-1">Categories &amp; Scale Lab</div>
           <p class="text-xs leading-relaxed" style="color: var(--ink-muted);">
             Browse vanished empires, metallurgy, thematic shelves, and an interactive diameter × weight lab.
+          </p>
+        </div>
+      </a>
+
+      <a
+        href={withBase('/rarities')}
+        class="group hairline-all p-5 flex flex-col justify-between gap-3 transition-transform duration-200 hover:-translate-y-0.5"
+        style="background-color: var(--bg-elevated);"
+      >
+        <div class="flex items-center justify-between text-[11px] font-catalogue opacity-65">
+          <span>[ 04 · HIGHLIGHTS ]</span>
+          <span class="group-hover:translate-x-0.5 transition-transform">OPEN →</span>
+        </div>
+        <div>
+          <div class="font-editorial text-2xl mb-1">Rarities &amp; Key Pieces</div>
+          <p class="text-xs leading-relaxed" style="color: var(--ink-muted);">
+            Inspect the {rareCount} scarcest and most notable specimens—precious silver, scripophily, ancient bronze, and rare issues.
           </p>
         </div>
       </a>
@@ -245,6 +263,15 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
           <option value="weight-desc">Sort: Heaviest Weight</option>
         </select>
         <button
+          id="filter-rare"
+          type="button"
+          data-active="false"
+          class="pill-btn py-2"
+          aria-pressed="false"
+        >
+          ★ Rarities Only ({rareCount})
+        </button>
+        <button
           id="filter-reset"
           type="button"
           class="hidden px-3 py-2 font-catalogue text-[11px] opacity-75 hover:opacity-100 underline underline-offset-4 cursor-pointer"
@@ -264,9 +291,10 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
             href={withBase(`/coins/${coin.id}`)}
             class="coin-card group hairline-all flex flex-col transition-transform duration-300 hover:-translate-y-0.5"
             style="background-color: var(--bg-elevated);"
-            data-search={`${coin.title} ${normCountry} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.region} ${coin.tags.join(' ')}`.toLowerCase()}
+            data-search={`${coin.title} ${normCountry} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.region} ${coin.tags.join(' ')} ${coin.rarity?.tier || ''} ${coin.rarity?.category || ''}`.toLowerCase()}
             data-type={coin.itemType || 'coin'}
             data-misc={String(isMiscellaneous(coin))}
+            data-rare={String(Boolean(coin.rarity))}
             data-region={macroRegion}
             data-country={normCountry}
             data-metal={coin.specs.metalCategory}
@@ -301,7 +329,12 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
                   {coin.itemType}
                 </span>
               )}
-              {coin.isPlaceholder && (
+              {coin.rarity && (
+                <span class="absolute top-3 right-3 font-catalogue text-[10px] px-2 py-0.5 hairline-all opacity-90" style="background-color: var(--bg);">
+                  ★ {coin.rarity.tier}
+                </span>
+              )}
+              {!coin.rarity && coin.isPlaceholder && (
                 <span class="absolute top-3 right-3 font-catalogue text-[10px] px-2 py-0.5 hairline-all opacity-75" style="background-color: var(--bg);">
                   SAMPLE
                 </span>
@@ -346,9 +379,10 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
             return (
               <tr
                 class="coin-row hairline-b hover:opacity-80 transition-opacity"
-                data-search={`${coin.title} ${normCountry} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.region} ${coin.tags.join(' ')}`.toLowerCase()}
+                data-search={`${coin.title} ${normCountry} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.region} ${coin.tags.join(' ')} ${coin.rarity?.tier || ''} ${coin.rarity?.category || ''}`.toLowerCase()}
                 data-type={coin.itemType || 'coin'}
                 data-misc={String(isMiscellaneous(coin))}
+                data-rare={String(Boolean(coin.rarity))}
                 data-region={macroRegion}
                 data-country={normCountry}
                 data-metal={coin.specs.metalCategory}
@@ -364,7 +398,14 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
                       loading="lazy"
                       class={`w-9 h-9 object-contain shrink-0 ${coin.itemType && coin.itemType !== 'coin' ? 'rounded-xs' : 'rounded-full'}`}
                     />
-                    <span class="font-editorial text-base leading-tight">{coin.title}</span>
+                    <span class="font-editorial text-base leading-tight">
+                      {coin.title}
+                      {coin.rarity && (
+                        <span class="ml-2 inline-block font-catalogue text-[10px] px-1.5 py-0.5 hairline-all align-middle opacity-85">
+                          ★ {coin.rarity.tier}
+                        </span>
+                      )}
+                    </span>
                   </a>
                 </td>
                 <td class="py-2.5 px-3">
@@ -453,6 +494,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
     const countrySelect = document.getElementById('filter-country');
     const metalSelect = document.getElementById('filter-metal');
     const sortSelect = document.getElementById('filter-sort');
+    const rareBtn = document.getElementById('filter-rare');
     const resetBtn = document.getElementById('filter-reset');
     const countLabel = document.getElementById('catalogue-count');
     const gridEl = document.getElementById('catalogue-grid');
@@ -465,6 +507,15 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
     const cards = Array.from(document.querySelectorAll('.coin-card'));
     const rows = Array.from(document.querySelectorAll('.coin-row'));
     let viewMode = 'grid';
+    let rareOnly = false;
+
+    const setRareOnly = (val) => {
+      rareOnly = Boolean(val);
+      if (rareBtn) {
+        rareBtn.setAttribute('data-active', String(rareOnly));
+        rareBtn.setAttribute('aria-pressed', String(rareOnly));
+      }
+    };
 
     const setViewMode = (mode) => {
       viewMode = mode === 'table' ? 'table' : 'grid';
@@ -503,6 +554,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
       if (regionSelect?.value) params.set('region', regionSelect.value);
       if (countrySelect?.value) params.set('country', countrySelect.value);
       if (metalSelect?.value) params.set('metal', metalSelect.value);
+      if (rareOnly) params.set('rare', 'true');
       if (sortSelect?.value && sortSelect.value !== 'year-asc') params.set('sort', sortSelect.value);
       if (viewMode === 'table') params.set('view', 'table');
       const qs = params.toString();
@@ -531,7 +583,8 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
         const matchR = !region || el.getAttribute('data-region') === region;
         const matchC = !country || el.getAttribute('data-country') === country;
         const matchM = !metal || el.getAttribute('data-metal') === metal;
-        return matchQ && matchT && matchR && matchC && matchM;
+        const matchRare = !rareOnly || el.getAttribute('data-rare') === 'true';
+        return matchQ && matchT && matchR && matchC && matchM && matchRare;
       };
 
       cards.forEach((card) => {
@@ -545,7 +598,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
 
       if (countLabel) countLabel.textContent = `SHOWING ${visible} OF ${totalCount}`;
       emptyState?.classList.toggle('hidden', visible > 0);
-      const hasActiveFilter = Boolean(q || itemType || region || country || metal || sort !== 'year-asc');
+      const hasActiveFilter = Boolean(q || itemType || region || country || metal || rareOnly || sort !== 'year-asc');
       resetBtn?.classList.toggle('hidden', !hasActiveFilter);
       if (updateUrl) syncUrl();
     };
@@ -557,6 +610,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
     if (initParams.get('region') && regionSelect) regionSelect.value = initParams.get('region');
     if (initParams.get('country') && countrySelect) countrySelect.value = initParams.get('country');
     if (initParams.get('metal') && metalSelect) metalSelect.value = initParams.get('metal');
+    if (initParams.get('rare') === 'true') setRareOnly(true);
     if (initParams.get('sort') && sortSelect) sortSelect.value = initParams.get('sort');
     setViewMode(initParams.get('view') || 'grid');
     applyFilters(false);
@@ -567,6 +621,10 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
     countrySelect?.addEventListener('change', () => applyFilters(true));
     metalSelect?.addEventListener('change', () => applyFilters(true));
     sortSelect?.addEventListener('change', () => applyFilters(true));
+    rareBtn?.addEventListener('click', () => {
+      setRareOnly(!rareOnly);
+      applyFilters(true);
+    });
     gridBtn?.addEventListener('click', () => { setViewMode('grid'); syncUrl(); });
     tableBtn?.addEventListener('click', () => { setViewMode('table'); syncUrl(); });
     resetBtn?.addEventListener('click', () => {
@@ -576,6 +634,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
       if (countrySelect) countrySelect.value = '';
       if (metalSelect) metalSelect.value = '';
       if (sortSelect) sortSelect.value = 'year-asc';
+      setRareOnly(false);
       applyFilters(true);
     });
   </script>

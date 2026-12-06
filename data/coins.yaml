@@ -37,6 +37,10 @@
     reverseBump: "/images/coins/0335-roman-empire-nummus-constantine-ii-rev-bump.webp"
   accentColor: "#8c6d53"
   featured: true
+  rarity:
+    tier: "Key Rarity"
+    category: "Ancient Coinage"
+    note: "By far the oldest artifact in the collection (~1,690 years old)—a late Roman imperial bronze nummus struck at the Heraclea mint in Thrace during the final years of Constantine the Great."
   historicalNotes: >
     Late Roman bronze nummus struck at the imperial mint of Heraclea in Thrace.
     While the accompanying collector card dates the reign of Emperor Constantine II
@@ -1308,6 +1312,10 @@
     reverseBump: "/images/coins/1948-saint-pierre-et-miquelon-2-francs-rev-bump.webp"
   accentColor: "#c5cbd1"
   featured: true
+  rarity:
+    tier: "Key Rarity"
+    category: "Scarce Territorial"
+    note: "The scarcest modern circulating coin in the collection—a single-year-only 1948 aluminum issue for a tiny North Atlantic French archipelago that only ever had two local coin denominations in its history."
   historicalNotes: >
     A scarce one-year-only territorial issue! The tiny North Atlantic archipelago of
     Saint-Pierre and Miquelon—France's last remaining foothold in North America, just off
@@ -6106,45 +6114,6 @@
   historicalNotes: "Celebrates Austria's musical heritage with a portrait of composer Wolfgang Amadeus Mozart and his signature, paired with the second-series European map introduced in 2008."
   tags: ["austria", "euro", "mozart", "music", "bi-metallic"]
 
-- id: "saint-pierre-and-miquelon-1948-2-francs-schooner"
-  title: "Saint Pierre and Miquelon 2 Francs (1948) — Fishing Schooner"
-  country: "Saint Pierre and Miquelon"
-  historicalEntity: "French Union (Saint Pierre and Miquelon)"
-  region: "North America"
-  year: 1948
-  yearDisplay: "1948"
-  era: "French Fourth Republic"
-  denomination: "2 Francs"
-  currency: "CFA Franc"
-  ruler: "French Union"
-  mint: "Monnaie de Paris"
-  coordinates: [46.8852, -56.3159]
-  catalog:
-    km: "KM# 2"
-    numista: "N# 14925"
-  specs:
-    composition: "Aluminium"
-    metalCategory: "Aluminium"
-    weightGrams: 2.14
-    diameterMm: 26.95
-    thicknessMm: 2.0
-    edge: "plain"
-    alignment: "coin"
-  inscriptions:
-    obverse: "REPUBLIQUE FRANÇAISE / UNION FRANÇAISE / 1948"
-    obverseTranslation: "French Republic / French Union / 1948"
-    reverse: "SAINT PIERRE ET MIQUELON / 2 FRS"
-    reverseTranslation: "Saint Pierre and Miquelon / 2 Francs"
-  images:
-    obverse: "/images/coins/saint-pierre-and-miquelon-1948-2-francs-schooner-obv.webp"
-    reverse: "/images/coins/saint-pierre-and-miquelon-1948-2-francs-schooner-rev.webp"
-    obverseBump: "/images/coins/saint-pierre-and-miquelon-1948-2-francs-schooner-obv-bump.webp"
-    reverseBump: "/images/coins/saint-pierre-and-miquelon-1948-2-francs-schooner-rev-bump.webp"
-  accentColor: "#C8D0D8"
-  featured: true
-  historicalNotes: "Single-year issue (1948) for the French overseas archipelago off Newfoundland—one of only two circulation coin types ever minted specifically for Saint Pierre and Miquelon. Depicts a North Atlantic fishing schooner and codfish."
-  tags: ["saint-pierre-and-miquelon", "french-union", "franc", "schooner", "aluminium", "one-year-type"]
-
 - id: "france-1969-half-franc-sower"
   title: "France 1/2 Franc (1969) — The Sower"
   country: "France"
@@ -7741,6 +7710,10 @@
     reverseBump: "/images/coins/ussr-1924-1-poltinnik-rev-bump.webp"
   accentColor: "#C0C6CC"
   featured: true
+  rarity:
+    tier: "High Value"
+    category: "Precious Metal"
+    note: "The only genuine precious-metal coin in the archive (.900 fine silver, 9 g pure Ag), pairing intrinsic bullion value with strong collector demand for early NEP-era Soviet silver."
   historicalNotes: "Iconic early Soviet silver coin struck during the New Economic Policy (NEP) monetary reform of 1924, containing 9 grams of pure silver. The reverse depicts a heroic blacksmith hammering a wheel rim at an anvil with a plough behind him, symbolizing the union of industry and agriculture. Due to high demand, 1924 poltinniks were struck both at the Leningrad Mint (edge initials П·Л) and under contract in Britain (edge initials Т·Р)."
   tags: ["ussr", "soviet", "russia", "silver", "poltinnik", "blacksmith", "nep", "historical"]
 
@@ -9341,6 +9314,10 @@
     reverseBump: "/images/coins/2000-pokemon-pikachu-wotc-coin-rev-bump.webp"
   accentColor: "#adb5be"
   featured: true
+  rarity:
+    tier: "Notable"
+    category: "Collectible Exonumia"
+    note: "Authentic vintage 2000 metallic Pokémon TCG flip coin from the original Wizards of the Coast era—struck before the switch to plastic coins and actively collected in clean condition."
   historicalNotes: >
     Authentic vintage 2000 metal Pokémon Trading Card Game flip coin produced during the
     original Wizards of the Coast licensing era (1999–2003), before The Pokémon Company
@@ -9381,6 +9358,10 @@
     reverseBump: "/images/coins/2013-bitcoin-mjb-physical-token-rev-bump.webp"
   accentColor: "#d9b259"
   featured: true
+  rarity:
+    tier: "Notable"
+    category: "Collectible Exonumia"
+    note: "Early 2013 MJB Monetary Metals physical Bitcoin commemorative round struck during Bitcoin's first surge past $1,000—unfunded, yet a recognized artifact of early crypto-numismatic history."
   historicalNotes: >
     Early 2013 physical Bitcoin commemorative round struck by MJB Monetary Metals during
     Bitcoin's first mainstream surge past $1,000. Its circuit-board relief and "Digital ·
@@ -9460,6 +9441,10 @@
     reverseBump: "/images/coins/2018-mcdonalds-maccoin-1988-1998-rev-bump.webp"
   accentColor: "#cfa352"
   featured: true
+  rarity:
+    tier: "Notable"
+    category: "Collectible Exonumia"
+    note: "Limited-run 2018 global promotional brass token issued for the Big Mac's 50th anniversary—one of five decade-themed designs that quickly became a cult modern exonumia collectible."
   historicalNotes: >
     Issued globally on August 2, 2018 to celebrate the 50th anniversary of the Big Mac
     (inspired by The Economist's famous "Big Mac Index"). Over 6.2 million brass MacCoins
@@ -9502,6 +9487,10 @@
     reverse: "/images/coins/1947-ussr-50-rubles-banknote-rev.webp"
   accentColor: "#4A6B5D"
   featured: true
+  rarity:
+    tier: "High Value"
+    category: "Historic Banknote"
+    note: "Companion large-format 'bedsheet' note (P# 229) from Stalin's December 1947 currency reform—increasingly sought after alongside the 100 Rubles issue, with collector value rising sharply in crisp condition."
   historicalNotes: "Issued during Stalin's sweeping December 1947 monetary reform that revalued the Soviet ruble 10-to-1 to curb post-war inflation and wipe out wartime black-market cash hoards. Notable for its monumental 'bedsheet' dimensions (218 × 103 mm) and ornate neoclassical guilloche engraving."
   tags: ["ussr", "soviet-union", "lenin", "1947-reform", "large-format", "cold-war", "ruble"]
 
@@ -9539,6 +9528,10 @@
     reverse: "/images/coins/1947-ussr-100-rubles-banknote-rev.webp"
   accentColor: "#8C7A5B"
   featured: true
+  rarity:
+    tier: "High Value"
+    category: "Historic Banknote"
+    note: "Top denomination of the 1947 Soviet monetary reform (P# 231), prized by banknote collectors for its massive 228 × 115 mm 'Stalin portyanka' format and intricate Moscow Kremlin engraving—especially scarce in crisp, uncirculated grades."
   historicalNotes: "The highest denomination of the 1947 Soviet monetary reform, nick-named the 'Stalin portyanka' (footwrap) for its massive 228 × 115 mm size. The reverse showcases a panoramic engraved view of the Moscow Kremlin along the Moskva River."
   tags: ["ussr", "soviet-union", "lenin", "kremlin", "1947-reform", "large-format", "ruble"]
 
@@ -10427,5 +10420,9 @@
     reverse: "/images/coins/1913-switzerland-russia-100-francs-mines-share-bond-rev.webp"
   accentColor: "#3A648C"
   featured: true
+  rarity:
+    tier: "Key Rarity"
+    category: "Scripophily"
+    note: "Individually numbered (N° 34059) Belle Époque share certificate from a nationalized Imperial Russian mining venture, preserved with unclipped dividend coupons and a 1919 bank stamp—easily the hardest-to-replace item in the archive."
   historicalNotes: "An ornate Art Nouveau 100-franc bearer share certificate (with unclipped dividend coupons attached) issued in Geneva on December 31, 1913 by the Société Anonyme Mines de Houille & de Fer de la Russie Méridionale. Representing Western European investment in the coal and iron ore basins of Bakhmut (Donbas) and Kryvyi Rih in late Imperial Russia (modern Ukraine), the certificate bears a 1919 Swiss/French bank stamp—issued shortly after the Bolshevik Revolution nationalized foreign-owned industrial enterprises, rendering these shares historic relics of pre-revolutionary finance."
   tags: ["bond", "scripophily", "share-certificate", "switzerland", "russian-empire", "mining", "art-nouveau", "1913"]
