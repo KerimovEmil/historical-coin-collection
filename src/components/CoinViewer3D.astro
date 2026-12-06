@@ -17,6 +17,7 @@ const {
 } = Astro.props;
 
 const payload = {
+  itemType: coin.itemType || 'coin',
   obverse: withBase(coin.images.obverse),
   reverse: withBase(coin.images.reverse),
   obverseBump: coin.images.obverseBump ? withBase(coin.images.obverseBump) : undefined,

@@ -11,6 +11,7 @@ const initialCoin = heroCoins[0];
 
 const heroClientData = heroCoins.map((c) => ({
   id: c.id,
+  itemType: c.itemType || 'coin',
   title: c.title,
   country: c.country,
   historicalEntity: c.historicalEntity || c.country,
@@ -132,6 +133,12 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
           placeholder="Search country, ruler, year..."
           class="px-3.5 py-2 hairline-all bg-transparent text-xs focus:outline-none min-w-[210px]"
         />
+        <select id="filter-type" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
+          <option value="">All Types</option>
+          <option value="coin">Coins</option>
+          <option value="banknote">Banknotes</option>
+          <option value="bond">Bonds</option>
+        </select>
         <select id="filter-region" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
           <option value="">All Regions</option>
           {regions.map((r) => <option value={r}>{r}</option>)}
@@ -150,6 +157,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
           class="coin-card group hairline-all flex flex-col transition-transform duration-300 hover:-translate-y-0.5"
           style="background-color: var(--bg-elevated);"
           data-search={`${coin.title} ${coin.country} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.tags.join(' ')}`.toLowerCase()}
+          data-type={coin.itemType || 'coin'}
           data-region={coin.region}
           data-metal={coin.specs.metalCategory}
         >
@@ -160,21 +168,26 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
 
           <!-- Obverse / Reverse Hover-Flip Preview -->
           <div
-            class="relative aspect-square flex items-center justify-center p-8 overflow-hidden"
+            class="relative aspect-square flex items-center justify-center p-6 overflow-hidden"
             style="background-color: var(--bg-stage);"
           >
             <img
               src={withBase(coin.images.obverse)}
               alt={`${coin.title} obverse`}
               loading="lazy"
-              class="w-4/5 h-4/5 object-contain rounded-full transition-opacity duration-300 group-hover:opacity-0 drop-shadow-md"
+              class={`${coin.itemType && coin.itemType !== 'coin' ? 'w-11/12 h-11/12 rounded-xs' : 'w-4/5 h-4/5 rounded-full'} object-contain transition-opacity duration-300 group-hover:opacity-0 drop-shadow-md`}
             />
             <img
               src={withBase(coin.images.reverse)}
               alt={`${coin.title} reverse`}
               loading="lazy"
-              class="w-4/5 h-4/5 object-contain rounded-full absolute opacity-0 transition-opacity duration-300 group-hover:opacity-100 drop-shadow-md"
+              class={`${coin.itemType && coin.itemType !== 'coin' ? 'w-11/12 h-11/12 rounded-xs' : 'w-4/5 h-4/5 rounded-full'} object-contain absolute opacity-0 transition-opacity duration-300 group-hover:opacity-100 drop-shadow-md`}
             />
+            {coin.itemType && coin.itemType !== 'coin' && (
+              <span class="absolute top-3 left-3 font-catalogue text-[10px] px-2 py-0.5 hairline-all opacity-80" style="background-color: var(--bg);">
+                {coin.itemType}
+              </span>
+            )}
             {coin.isPlaceholder && (
               <span class="absolute top-3 right-3 font-catalogue text-[10px] px-2 py-0.5 hairline-all opacity-75" style="background-color: var(--bg);">
                 SAMPLE
@@ -244,6 +257,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
         const heroStage = stages?.get('hero-coin-stage');
         if (heroStage) {
           heroStage.loadCoin({
+            itemType: coin.itemType || 'coin',
             obverse: coin.obverse,
             reverse: coin.reverse,
             obverseBump: coin.obverseBump,
@@ -260,6 +274,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
 
     // Catalogue Filtering
     const searchInput = document.getElementById('filter-search');
+    const typeSelect = document.getElementById('filter-type');
     const regionSelect = document.getElementById('filter-region');
     const metalSelect = document.getElementById('filter-metal');
     const cards = document.querySelectorAll('.coin-card');
@@ -267,15 +282,17 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
 
     const applyFilters = () => {
       const q = (searchInput?.value || '').trim().toLowerCase();
+      const itemType = typeSelect?.value || '';
       const region = regionSelect?.value || '';
       const metal = metalSelect?.value || '';
       let visible = 0;
 
       cards.forEach((card) => {
         const matchQ = !q || (card.getAttribute('data-search') || '').includes(q);
+        const matchT = !itemType || card.getAttribute('data-type') === itemType;
         const matchR = !region || card.getAttribute('data-region') === region;
         const matchM = !metal || card.getAttribute('data-metal') === metal;
-        const show = matchQ && matchR && matchM;
+        const show = matchQ && matchT && matchR && matchM;
         card.classList.toggle('hidden', !show);
         if (show) visible++;
       });
@@ -284,6 +301,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
     };
 
     searchInput?.addEventListener('input', applyFilters);
+    typeSelect?.addEventListener('change', applyFilters);
     regionSelect?.addEventListener('change', applyFilters);
     metalSelect?.addEventListener('change', applyFilters);
   </script>

@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 
 export interface Coin3DConfig {
+  itemType?: 'coin' | 'banknote' | 'bond';
   obverse: string;
   reverse: string;
   obverseBump?: string;
@@ -139,6 +140,47 @@ export class CoinStage {
         ? this.coinMesh.material
         : [this.coinMesh.material];
       mats.forEach((m) => m.dispose());
+    }
+
+    if (config.itemType === 'banknote' || config.itemType === 'bond') {
+      const widthMm = config.diameterMm > 20 ? config.diameterMm : 150;
+      const heightMm = config.thicknessMm > 20 ? config.thicknessMm : 75;
+      const aspect = Math.min(Math.max(heightMm / widthMm, 0.35), 1.45);
+      const maxW = aspect > 0.9 ? 2.4 : 3.25;
+      const w = maxW;
+      const h = maxW * aspect;
+      const d = 0.025;
+
+      const geometry = new THREE.BoxGeometry(w, h, d);
+      const loadFlat = (url: string) => {
+        const tex = this.textureLoader.load(url);
+        tex.colorSpace = THREE.SRGBColorSpace;
+        tex.anisotropy = Math.min(8, this.renderer.capabilities.getMaxAnisotropy());
+        return tex;
+      };
+
+      const edgeMat = new THREE.MeshStandardMaterial({
+        color: 0xd8cfbe,
+        metalness: 0.02,
+        roughness: 0.88,
+      });
+      const frontTex = loadFlat(config.obverse);
+      const backTex = loadFlat(config.reverse);
+      const frontMat = new THREE.MeshStandardMaterial({
+        map: frontTex,
+        metalness: 0.04,
+        roughness: 0.78,
+      });
+      const backMat = new THREE.MeshStandardMaterial({
+        map: backTex,
+        metalness: 0.04,
+        roughness: 0.78,
+      });
+
+      const mesh = new THREE.Mesh(geometry, [edgeMat, edgeMat, edgeMat, edgeMat, frontMat, backMat]);
+      this.coinMesh = mesh;
+      this.pivot.add(mesh);
+      return;
     }
 
     const radius = 1.45;

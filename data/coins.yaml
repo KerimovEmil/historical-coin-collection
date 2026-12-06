@@ -9466,3 +9466,966 @@
     were distributed across 50+ countries in five decade-themed designs—this specimen is
     the 1988–1998 abstract geometric edition, redeemable for one free Big Mac anywhere in the world.
   tags: ["Special Event", "Exonumia", "MacCoin", "McDonald's", "Brass"]
+
+
+- id: "1947-ussr-50-rubles-banknote"
+  itemType: "banknote"
+  title: "1947 USSR 50 Rubles Banknote (Lenin)"
+  country: "Soviet Union"
+  historicalEntity: "Union of Soviet Socialist Republics"
+  region: "Eastern Europe & Northern Asia"
+  year: 1947
+  yearDisplay: "1947"
+  era: "Cold War / Post-WWII"
+  denomination: "50 Rubles"
+  currency: "Soviet Ruble"
+  ruler: "State Bank of the USSR (Vladimir Lenin portrait)"
+  mint: "Goznak, Moscow"
+  coordinates: [55.7558, 37.6173]
+  catalog:
+    km: "P# 229"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 218.0
+    thicknessMm: 103.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "50 / ПЯТЬДЕСЯТ РУБЛЕЙ / Подделка билетов Государственного банка СССР преследуется по закону"
+    obverseTranslation: "50 / Fifty Rubles / Counterfeiting notes of the State Bank of the USSR is punishable by law"
+    reverse: "Билет Государственного Банка СССР / 50 / ПЯТЬДЕСЯТ РУБЛЕЙ / 1947 / Банковские билеты обеспечиваются золотом, драгоценными металлами и прочими активами Государственного Банка"
+    reverseTranslation: "Banknote of the State Bank of the USSR / 50 / Fifty Rubles / 1947 / Banknotes are backed by gold, precious metals, and other assets of the State Bank"
+  images:
+    obverse: "/images/coins/1947-ussr-50-rubles-banknote-obv.webp"
+    reverse: "/images/coins/1947-ussr-50-rubles-banknote-rev.webp"
+  accentColor: "#4A6B5D"
+  featured: true
+  historicalNotes: "Issued during Stalin's sweeping December 1947 monetary reform that revalued the Soviet ruble 10-to-1 to curb post-war inflation and wipe out wartime black-market cash hoards. Notable for its monumental 'bedsheet' dimensions (218 × 103 mm) and ornate neoclassical guilloche engraving."
+  tags: ["ussr", "soviet-union", "lenin", "1947-reform", "large-format", "cold-war", "ruble"]
+
+- id: "1947-ussr-100-rubles-banknote"
+  itemType: "banknote"
+  title: "1947 USSR 100 Rubles Banknote (Lenin & Moscow Kremlin)"
+  country: "Soviet Union"
+  historicalEntity: "Union of Soviet Socialist Republics"
+  region: "Eastern Europe & Northern Asia"
+  year: 1947
+  yearDisplay: "1947"
+  era: "Cold War / Post-WWII"
+  denomination: "100 Rubles"
+  currency: "Soviet Ruble"
+  ruler: "State Bank of the USSR (Vladimir Lenin portrait)"
+  mint: "Goznak, Moscow"
+  coordinates: [55.752, 37.6175]
+  catalog:
+    km: "P# 231"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 228.0
+    thicknessMm: 115.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "Билет Государственного Банка СССР / СТО РУБЛЕЙ / 100 / 1947"
+    obverseTranslation: "Banknote of the State Bank of the USSR / One Hundred Rubles / 100 / 1947"
+    reverse: "СТО РУБЛЕЙ / 100 / Подделка билетов Государственного банка СССР преследуется по закону"
+    reverseTranslation: "One Hundred Rubles / 100 / Counterfeiting notes of the State Bank of the USSR is punishable by law"
+  images:
+    obverse: "/images/coins/1947-ussr-100-rubles-banknote-obv.webp"
+    reverse: "/images/coins/1947-ussr-100-rubles-banknote-rev.webp"
+  accentColor: "#8C7A5B"
+  featured: true
+  historicalNotes: "The highest denomination of the 1947 Soviet monetary reform, nick-named the 'Stalin portyanka' (footwrap) for its massive 228 × 115 mm size. The reverse showcases a panoramic engraved view of the Moscow Kremlin along the Moskva River."
+  tags: ["ussr", "soviet-union", "lenin", "kremlin", "1947-reform", "large-format", "ruble"]
+
+- id: "2004-japan-1000-yen-noguchi-banknote"
+  itemType: "banknote"
+  title: "2004 Japan 1,000 Yen Banknote (Hideyo Noguchi, Series E)"
+  country: "Japan"
+  historicalEntity: "State of Japan"
+  region: "East Asia"
+  year: 2004
+  yearDisplay: "2004–2024 (Series E)"
+  era: "Modern"
+  denomination: "1,000 Yen"
+  currency: "Japanese Yen"
+  ruler: "Bank of Japan (Hideyo Noguchi portrait)"
+  mint: "National Printing Bureau, Tokyo"
+  coordinates: [35.6762, 139.6503]
+  catalog:
+    km: "P# 104"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 150.0
+    thicknessMm: 76.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "日本銀行券 / 千円 / 日本銀行 / 1000 / 国立印刷局製造"
+    obverseTranslation: "Bank of Japan Note / One Thousand Yen / Bank of Japan / 1000 / Manufactured by the National Printing Bureau"
+    reverse: "NIPPON GINKO / 1000 YEN"
+    reverseTranslation: "Bank of Japan / 1000 Yen"
+  images:
+    obverse: "/images/coins/2004-japan-1000-yen-noguchi-banknote-obv.webp"
+    reverse: "/images/coins/2004-japan-1000-yen-noguchi-banknote-rev.webp"
+  accentColor: "#4E6A8F"
+  featured: false
+  historicalNotes: "Series E 1,000 Yen note introduced in November 2004, honoring renowned bacteriologist Hideyo Noguchi (1876–1928) on the obverse. The reverse features Mount Fuji reflected in Lake Motosu framed by cherry blossoms, adapted from Koyo Okada's famous photograph 'Kohanko no Haru'."
+  tags: ["japan", "yen", "series-e", "hideyo-noguchi", "mount-fuji", "sakura", "modern"]
+
+- id: "2024-japan-1000-yen-kitasato-banknote"
+  itemType: "banknote"
+  title: "2024 Japan 1,000 Yen Banknote (Kitasato & The Great Wave, Series F)"
+  country: "Japan"
+  historicalEntity: "State of Japan"
+  region: "East Asia"
+  year: 2024
+  yearDisplay: "2024 (Series F)"
+  era: "Modern"
+  denomination: "1,000 Yen"
+  currency: "Japanese Yen"
+  ruler: "Bank of Japan (Shibasaburo Kitasato portrait)"
+  mint: "National Printing Bureau, Tokyo"
+  coordinates: [35.6762, 139.6503]
+  catalog:
+    km: "P# 107"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 150.0
+    thicknessMm: 76.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "千円 / 日本銀行券 / 1000 / 日本銀行 / BANK OF JAPAN"
+    obverseTranslation: "One Thousand Yen / Bank of Japan Note / 1000 / Bank of Japan"
+    reverse: "NIPPON GINKO / 1000 YEN"
+    reverseTranslation: "Bank of Japan / 1000 Yen"
+  images:
+    obverse: "/images/coins/2024-japan-1000-yen-kitasato-banknote-obv.webp"
+    reverse: "/images/coins/2024-japan-1000-yen-kitasato-banknote-rev.webp"
+  accentColor: "#2D5A88"
+  featured: true
+  historicalNotes: "Released on July 3, 2024 as part of Japan's Series F redesign featuring world-first 3D rotating portrait holograms. Honors bacteriologist Shibasaburo Kitasato (co-discoverer of the plague bacillus and tetanus antitoxin) on the obverse, and Katsushika Hokusai's iconic woodblock print 'The Great Wave off Kanagawa' on the reverse."
+  tags: ["japan", "yen", "series-f", "2024", "kitasato", "hokusai", "great-wave", "hologram"]
+
+- id: "2016-philippines-100-piso-roxas-banknote"
+  itemType: "banknote"
+  title: "2016 Philippines 100 Piso Banknote (Manuel Roxas & Mayon Volcano)"
+  country: "Philippines"
+  historicalEntity: "Republic of the Philippines"
+  region: "Southeast Asia"
+  year: 2016
+  yearDisplay: "2016 (NGC Series)"
+  era: "Modern"
+  denomination: "100 Piso"
+  currency: "Philippine Peso"
+  ruler: "Bangko Sentral ng Pilipinas (Manuel A. Roxas portrait)"
+  mint: "Security Plant Complex, Quezon City"
+  coordinates: [14.5995, 120.9842]
+  catalog:
+    km: "P# 208"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 160.0
+    thicknessMm: 66.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "REPUBLIKA NG PILIPINAS / SANDAANG PISO / 100 / MANUEL A. ROXAS"
+    obverseTranslation: "Republic of the Philippines / One Hundred Pesos / 100 / Manuel A. Roxas"
+    reverse: "Mayon Volcano / SANDAANG PISO / 100"
+    reverseTranslation: "Mayon Volcano / One Hundred Pesos / 100"
+  images:
+    obverse: "/images/coins/2016-philippines-100-piso-roxas-banknote-obv.webp"
+    reverse: "/images/coins/2016-philippines-100-piso-roxas-banknote-rev.webp"
+  accentColor: "#7B4B94"
+  featured: false
+  historicalNotes: "New Generation Currency (NGC) 100 Piso note printed in strengthened violet tones (introduced in 2016 to distinguish it from the blue 1,000 Piso note). Features fifth Philippine President Manuel A. Roxas and the inauguration of the Third Republic on the obverse, and Albay's symmetrical Mayon Volcano alongside a whale shark (butanding) on the reverse."
+  tags: ["philippines", "piso", "manuel-roxas", "mayon-volcano", "whale-shark", "ngc", "modern"]
+
+- id: "2007-south-korea-1000-won-yi-hwang-banknote"
+  itemType: "banknote"
+  title: "2007 South Korea 1,000 Won Banknote (Yi Hwang / Toegye)"
+  country: "South Korea"
+  historicalEntity: "Republic of Korea"
+  region: "East Asia"
+  year: 2007
+  yearDisplay: "2007 (Series III)"
+  era: "Modern"
+  denomination: "1,000 Won"
+  currency: "South Korean Won"
+  ruler: "Bank of Korea (Yi Hwang portrait)"
+  mint: "KOMSCO (Korea Minting, Security Printing & ID Card Operating Corp.)"
+  coordinates: [37.5665, 126.978]
+  catalog:
+    km: "P# 54"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 136.0
+    thicknessMm: 68.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "한국은행 / 천원 / 1000 / 한국은행 총재"
+    obverseTranslation: "Bank of Korea / One Thousand Won / 1000 / Governor of the Bank of Korea"
+    reverse: "Bank of Korea / 1000 won / 1000"
+    reverseTranslation: "Bank of Korea / 1000 Won / 1000"
+  images:
+    obverse: "/images/coins/2007-south-korea-1000-won-yi-hwang-banknote-obv.webp"
+    reverse: "/images/coins/2007-south-korea-1000-won-yi-hwang-banknote-rev.webp"
+  accentColor: "#3B73B9"
+  featured: false
+  historicalNotes: "Introduced on January 22, 2007 in a compact, high-security format. Features Joseon-dynasty Neo-Confucian scholar Yi Hwang (pen name Toegye, 1501–1570) with Myeongnyundang lecture hall and plum blossoms on the obverse, and Jeong Seon's 18th-century ink painting 'Gyesangjeonggeodo' depicting Dosan Seowon on the reverse."
+  tags: ["south-korea", "won", "yi-hwang", "toegye", "joseon", "modern"]
+
+- id: "2010-brazil-2-reais-turtle-banknote"
+  itemType: "banknote"
+  title: "2010 Brazil 2 Reais Banknote (Effigy of the Republic & Hawksbill Turtle)"
+  country: "Brazil"
+  historicalEntity: "Federative Republic of Brazil"
+  region: "South America"
+  year: 2010
+  yearDisplay: "2010 (2nd Family)"
+  era: "Modern"
+  denomination: "2 Reais"
+  currency: "Brazilian Real"
+  ruler: "Central Bank of Brazil (Effigy of the Republic)"
+  mint: "Casa da Moeda do Brasil, Rio de Janeiro"
+  coordinates: [-15.7975, -47.8919]
+  catalog:
+    km: "P# 252"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 121.0
+    thicknessMm: 65.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "REPÚBLICA FEDERATIVA DO BRASIL / 2 REAIS / 2010 / DEUS SEJA LOUVADO"
+    obverseTranslation: "Federative Republic of Brazil / 2 Reais / 2010 / God Be Praised"
+    reverse: "BANCO CENTRAL DO BRASIL / DOIS REAIS / 2 / TARTARUGA MARINHA"
+    reverseTranslation: "Central Bank of Brazil / Two Reais / 2 / Sea Turtle"
+  images:
+    obverse: "/images/coins/2010-brazil-2-reais-turtle-banknote-obv.webp"
+    reverse: "/images/coins/2010-brazil-2-reais-turtle-banknote-rev.webp"
+  accentColor: "#4682B4"
+  featured: false
+  historicalNotes: "Part of the Second Family of the Brazilian Real (introduced 2010–2013) with graduated note sizes for visually impaired accessibility. The reverse depicts the endangered hawksbill sea turtle (Eretmochelys imbricata) swimming among corals and starfish."
+  tags: ["brazil", "real", "hawksbill-turtle", "wildlife", "modern"]
+
+- id: "2015-maldives-20-rufiyaa-polymer-banknote"
+  itemType: "banknote"
+  title: "2015 Maldives 20 Rufiyaa Polymer Banknote (Ran Dhihafaheh Series)"
+  country: "Maldives"
+  historicalEntity: "Republic of Maldives"
+  region: "South Asia"
+  year: 2015
+  yearDisplay: "October 2015"
+  era: "Modern"
+  denomination: "20 Rufiyaa"
+  currency: "Maldivian Rufiyaa"
+  ruler: "Maldives Monetary Authority"
+  mint: "De La Rue, United Kingdom"
+  coordinates: [4.1755, 73.5093]
+  catalog:
+    km: "P# 27"
+  specs:
+    composition: "Polymer"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 150.0
+    thicknessMm: 70.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "20 / ވިހި ރުފިޔާ / މޯލްޑިވްސް މަނިޓަރީ އޮތޯރިޓީ"
+    obverseTranslation: "20 / Twenty Rufiyaa / Maldives Monetary Authority"
+    reverse: "TWENTY RUFIYAA / MALDIVES MONETARY AUTHORITY / 20 / MALDIVES / OCTOBER 2015"
+    reverseTranslation: "Twenty Rufiyaa / Maldives Monetary Authority / 20 / Maldives / October 2015"
+  images:
+    obverse: "/images/coins/2015-maldives-20-rufiyaa-polymer-banknote-obv.webp"
+    reverse: "/images/coins/2015-maldives-20-rufiyaa-polymer-banknote-rev.webp"
+  accentColor: "#B878B4"
+  featured: true
+  historicalNotes: "Printed on De La Rue Safeguard polymer for the 'Ran Dhihafaheh' (Golden 50) series commemorating 50 years of Maldivian independence. Celebrates Maldivian industry and heritage with a fisherman carrying skipjack tuna, a seaplane at Velana Airport, and a cowrie shell on the obverse, and a traditional dhoni sailboat in vertical layout on the reverse."
+  tags: ["maldives", "rufiyaa", "polymer", "dhoni", "tuna", "ran-dhihafaheh", "modern"]
+
+- id: "2020-jordan-5-dinars-abdullah-banknote"
+  itemType: "banknote"
+  title: "2020 Jordan 5 Dinars Banknote (King Abdullah I & Ma'an Palace)"
+  country: "Jordan"
+  historicalEntity: "Hashemite Kingdom of Jordan"
+  region: "Middle East"
+  year: 2020
+  yearDisplay: "2020 (AH 1442)"
+  era: "Modern"
+  denomination: "5 Dinars"
+  currency: "Jordanian Dinar"
+  ruler: "King Abdullah I ibn Al-Hussein (Portrait) / Central Bank of Jordan"
+  mint: "De La Rue, United Kingdom"
+  coordinates: [31.9454, 35.9284]
+  catalog:
+    km: "P# 35j"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 137.0
+    thicknessMm: 74.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "المملكة الأردنية الهاشمية / البنك المركزي الأردني / خمسة دنانير / ٥"
+    obverseTranslation: "The Hashemite Kingdom of Jordan / Central Bank of Jordan / Five Dinars / 5"
+    reverse: "THE HASHEMITE KINGDOM OF JORDAN / CENTRAL BANK OF JORDAN / FIVE DINARS / MA'AN PALACE / 2020 ٢٠٢٠ / 1442H ١٤٤٢"
+    reverseTranslation: "The Hashemite Kingdom of Jordan / Central Bank of Jordan / Five Dinars / Ma'an Palace / 2020 / AH 1442"
+  images:
+    obverse: "/images/coins/2020-jordan-5-dinars-abdullah-banknote-obv.webp"
+    reverse: "/images/coins/2020-jordan-5-dinars-abdullah-banknote-rev.webp"
+  accentColor: "#C46A46"
+  featured: false
+  historicalNotes: "Fourth Series Jordanian 5 Dinars note dated 2020 (AH 1442). Honors King Abdullah I ibn Al-Hussein, founder of the Hashemite Kingdom of Jordan, on the obverse, and Ma'an Palace—his first headquarters upon arriving in Transjordan in 1920—on the reverse."
+  tags: ["jordan", "dinar", "king-abdullah-i", "maan-palace", "middle-east", "modern"]
+
+- id: "2017-cuba-1-peso-convertible-marti-banknote"
+  itemType: "banknote"
+  title: "2017 Cuba 1 Peso Convertible Banknote (José Martí Memorial)"
+  country: "Cuba"
+  historicalEntity: "Republic of Cuba"
+  region: "Caribbean"
+  year: 2017
+  yearDisplay: "2017"
+  era: "Modern"
+  denomination: "1 Peso Convertible"
+  currency: "Cuban Convertible Peso (CUC)"
+  ruler: "Central Bank of Cuba"
+  mint: "Impresora de Valores, Havana"
+  coordinates: [23.1136, -82.3666]
+  catalog:
+    km: "P# FX46"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 150.0
+    thicknessMm: 70.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "Banco Central de CUBA / UN PESO / pesos convertibles / AÑO 2017 / MONUMENTO A JOSÉ MARTÍ / 1"
+    obverseTranslation: "Central Bank of Cuba / One Peso / Convertible Pesos / Year 2017 / José Martí Monument / 1"
+    reverse: "PESO CONVERTIBLE / MUERTE DE JOSÉ MARTÍ EN DOS RÍOS / 1"
+    reverseTranslation: "Convertible Peso / Death of José Martí at Dos Ríos / 1"
+  images:
+    obverse: "/images/coins/2017-cuba-1-peso-convertible-marti-banknote-obv.webp"
+    reverse: "/images/coins/2017-cuba-1-peso-convertible-marti-banknote-rev.webp"
+  accentColor: "#C49A52"
+  featured: false
+  historicalNotes: "Issued under Cuba's dual-currency system (1994–2021), pegged 1:1 to the US Dollar before the CUC was demonetized in 2021. Features the José Martí Memorial in Havana's Plaza de la Revolución on the obverse and a vignette of Martí's death at the Battle of Dos Ríos (1895) on the reverse."
+  tags: ["cuba", "cuc", "peso-convertible", "jose-marti", "demonetized", "caribbean"]
+
+- id: "2019-costa-rica-1000-colones-polymer-banknote"
+  itemType: "banknote"
+  title: "2019 Costa Rica 1,000 Colones Polymer Banknote (Braulio Carrillo & Dry Forest)"
+  country: "Costa Rica"
+  historicalEntity: "Republic of Costa Rica"
+  region: "Central America"
+  year: 2019
+  yearDisplay: "2019 (Serie B)"
+  era: "Modern"
+  denomination: "1,000 Colones"
+  currency: "Costa Rican Colón"
+  ruler: "Central Bank of Costa Rica (Braulio Carrillo Colina portrait)"
+  mint: "Orell Füssli, Switzerland"
+  coordinates: [9.9281, -84.0907]
+  catalog:
+    km: "P# 280"
+  specs:
+    composition: "Polymer"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 125.0
+    thicknessMm: 67.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "1000 / 1 MIL COLONES / ESTADO DE COSTA RICA / COSTA RICA"
+    obverseTranslation: "1000 / 1 Thousand Colones / State of Costa Rica / Costa Rica"
+    reverse: "1000 COLONES / BANCO CENTRAL DE COSTA RICA / BOSQUE SECO"
+    reverseTranslation: "1000 Colones / Central Bank of Costa Rica / Dry Forest"
+  images:
+    obverse: "/images/coins/2019-costa-rica-1000-colones-polymer-banknote-obv.webp"
+    reverse: "/images/coins/2019-costa-rica-1000-colones-polymer-banknote-rev.webp"
+  accentColor: "#C4454D"
+  featured: true
+  historicalNotes: "Updated Serie B Guardian polymer issue printed by Orell Füssli featuring a large transparent window shaped like the map of Costa Rica with Braulio Carrillo's portrait. The reverse celebrates the Guanacaste Dry Forest ('Bosque Seco') ecosystem with a white-tailed deer, Guanacaste tree, and pitahaya cactus blossom."
+  tags: ["costa-rica", "colon", "polymer", "braulio-carrillo", "wildlife", "deer", "modern"]
+
+- id: "2010-sri-lanka-20-rupees-owl-banknote"
+  itemType: "banknote"
+  title: "2010 Sri Lanka 20 Rupees Banknote (Port of Colombo, Scops Owl & Dancers)"
+  country: "Sri Lanka"
+  historicalEntity: "Democratic Socialist Republic of Sri Lanka"
+  region: "South Asia"
+  year: 2010
+  yearDisplay: "2010-01-01"
+  era: "Modern"
+  denomination: "20 Rupees"
+  currency: "Sri Lankan Rupee"
+  ruler: "Central Bank of Sri Lanka"
+  mint: "De La Rue Lanka, Biyagama"
+  coordinates: [6.9271, 79.8612]
+  catalog:
+    km: "P# 123a"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 128.0
+    thicknessMm: 67.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ශ්‍රී ලංකා මහ බැංකුව / இலங்கை மத்திய வங்கி / TWENTY RUPEES / 20 / 2010-01-01"
+    obverseTranslation: "Central Bank of Sri Lanka (Sinhala & Tamil) / Twenty Rupees / 20 / 2010-01-01"
+    reverse: "CENTRAL BANK OF SRI LANKA / ශ්‍රී ලංකා මහ බැංකුව / இலங்கை மத்திய வங்கி / TWENTY RUPEES / 20"
+    reverseTranslation: "Central Bank of Sri Lanka / Twenty Rupees / 20"
+  images:
+    obverse: "/images/coins/2010-sri-lanka-20-rupees-owl-banknote-obv.webp"
+    reverse: "/images/coins/2010-sri-lanka-20-rupees-owl-banknote-rev.webp"
+  accentColor: "#B55D7A"
+  featured: false
+  historicalNotes: "Part of Sri Lanka's 11th banknote series themed 'Development, Prosperity and Sri Lankan Dancers'. The obverse pairs the Port of Colombo with endemic wildlife—the Serendib scops owl and Baronet butterfly—while the vertical reverse depicts a traditional Ves Netuma dancer and Geta Bera drummer."
+  tags: ["sri-lanka", "rupee", "owl", "butterfly", "dancers", "modern"]
+
+- id: "2005-ukraine-2-hryvni-yaroslav-banknote"
+  itemType: "banknote"
+  title: "2005 Ukraine 2 Hryvni Banknote (Yaroslav the Wise & St. Sophia Cathedral)"
+  country: "Ukraine"
+  historicalEntity: "Ukraine"
+  region: "Eastern Europe"
+  year: 2005
+  yearDisplay: "2005"
+  era: "Modern"
+  denomination: "2 Hryvni"
+  currency: "Ukrainian Hryvnia"
+  ruler: "National Bank of Ukraine (Grand Prince Yaroslav the Wise portrait)"
+  mint: "Banknote Printing and Minting Works of the NBU, Kyiv"
+  coordinates: [50.4501, 30.5234]
+  catalog:
+    km: "P# 117b"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 118.0
+    thicknessMm: 63.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "НАЦІОНАЛЬНИЙ БАНК УКРАЇНИ / ДВІ ГРИВНІ / 2 / ЯРОСЛАВ МУДРИЙ"
+    obverseTranslation: "National Bank of Ukraine / Two Hryvni / 2 / Yaroslav the Wise"
+    reverse: "УКРАЇНА / ДВІ ГРИВНІ / 2 / 2005"
+    reverseTranslation: "Ukraine / Two Hryvni / 2 / 2005"
+  images:
+    obverse: "/images/coins/2005-ukraine-2-hryvni-yaroslav-banknote-obv.webp"
+    reverse: "/images/coins/2005-ukraine-2-hryvni-yaroslav-banknote-rev.webp"
+  accentColor: "#B07B56"
+  featured: false
+  historicalNotes: "Third-generation Ukrainian 2 Hryvni note bearing the portrait of Grand Prince Yaroslav the Wise of Kyivan Rus' (reigned 1019–1054) on the obverse. The reverse features Saint Sophia Cathedral in Kyiv, founded under Yaroslav's patronage, alongside the 'Ruska Pravda' legal code."
+  tags: ["ukraine", "hryvnia", "yaroslav-the-wise", "saint-sophia", "kyiv", "modern"]
+
+- id: "2017-azerbaijan-1-manat-instruments-banknote"
+  itemType: "banknote"
+  title: "2017 Azerbaijan 1 Manat Banknote (Traditional Musical Instruments)"
+  country: "Azerbaijan"
+  historicalEntity: "Republic of Azerbaijan"
+  region: "Caucasus / Western Asia"
+  year: 2017
+  yearDisplay: "2017"
+  era: "Modern"
+  denomination: "1 Manat"
+  currency: "Azerbaijani Manat"
+  ruler: "Central Bank of Azerbaijan"
+  mint: "OeBS (Oesterreichische Banknoten- und Sicherheitsdruck GmbH), Vienna"
+  coordinates: [40.4093, 49.8671]
+  catalog:
+    km: "P# 31b"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 120.0
+    thicknessMm: 70.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "AZƏRBAYCAN MƏRKƏZİ BANKI / © AMB 2017 / 1 MANAT / BİR MANAT"
+    obverseTranslation: "Central Bank of Azerbaijan / © CBA 2017 / 1 Manat / One Manat"
+    reverse: "BİR MANAT / 1"
+    reverseTranslation: "One Manat / 1"
+  images:
+    obverse: "/images/coins/2017-azerbaijan-1-manat-instruments-banknote-obv.webp"
+    reverse: "/images/coins/2017-azerbaijan-1-manat-instruments-banknote-rev.webp"
+  accentColor: "#7B8C99"
+  featured: false
+  historicalNotes: "Designed by Robert Kalina (creator of the Euro banknotes) under the theme 'Culture'. The obverse showcases traditional Azerbaijani mugham musical instruments—the daf (frame drum), kamancha (spiked fiddle), and tar (long-necked lute)—against carpet motifs, while the reverse depicts a map of Azerbaijan integrated with Europe."
+  tags: ["azerbaijan", "manat", "music", "robert-kalina", "caucasus", "modern"]
+
+- id: "1984-brazil-10000-cruzeiros-barbosa-banknote"
+  itemType: "banknote"
+  title: "1984 Brazil 10,000 Cruzeiros Banknote (Ruy Barbosa)"
+  country: "Brazil"
+  historicalEntity: "Federative Republic of Brazil"
+  region: "South America"
+  year: 1984
+  yearDisplay: "1984–1985"
+  era: "Late 20th Century / Hyperinflation Era"
+  denomination: "10,000 Cruzeiros"
+  currency: "Brazilian Cruzeiro"
+  ruler: "Central Bank of Brazil (Ruy Barbosa portrait)"
+  mint: "Casa da Moeda do Brasil, Rio de Janeiro"
+  coordinates: [-15.7975, -47.8919]
+  catalog:
+    km: "P# 203"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 154.0
+    thicknessMm: 74.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "BANCO CENTRAL DO BRASIL / 10000 / dez mil cruzeiros / RUI BARBOSA / 2ème CONFÉRENCE DE LA PAIX LA HAYE 1907"
+    obverseTranslation: "Central Bank of Brazil / 10,000 / Ten Thousand Cruzeiros / Ruy Barbosa / 2nd Peace Conference, The Hague, 1907"
+    reverse: "10000 / DEZ MIL CRUZEIROS"
+    reverseTranslation: "10,000 / Ten Thousand Cruzeiros"
+  images:
+    obverse: "/images/coins/1984-brazil-10000-cruzeiros-barbosa-banknote-obv.webp"
+    reverse: "/images/coins/1984-brazil-10000-cruzeiros-barbosa-banknote-rev.webp"
+  accentColor: "#A67C52"
+  featured: false
+  historicalNotes: "Issued during Brazil's severe 1980s inflation cycle shortly before the 1986 Cruzado monetary reform (when 1,000 Cruzeiros became 1 Cruzado). Honors jurist, diplomat, and statesman Ruy Barbosa (1849–1923), depicting him on the reverse addressing the 1907 Second Hague Peace Conference, where he earned the nickname 'The Eagle of The Hague'."
+  tags: ["brazil", "cruzeiro", "ruy-barbosa", "hague-conference", "inflation", "1980s"]
+
+- id: "2006-india-10-rupees-gandhi-banknote"
+  itemType: "banknote"
+  title: "10 Rupees (Mahatma Gandhi Series)"
+  country: "India"
+  historicalEntity: "Republic of India"
+  region: "South Asia"
+  year: 2006
+  yearDisplay: "2003–2008"
+  era: "Republic of India"
+  denomination: "10 Rupees"
+  currency: "Indian Rupee"
+  ruler: "Reserve Bank of India (Gov. Y. V. Reddy)"
+  mint: "Currency Note Press, Nashik / Bharatiya Reserve Bank Note Mudran"
+  coordinates: [19.076, 72.8777]
+  catalog:
+    km: "P# 89"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 137.0
+    thicknessMm: 63.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "भारतीय रिज़र्व बैंक / RESERVE BANK OF INDIA / दस रुपये / I PROMISE TO PAY THE BEARER THE SUM OF TEN RUPEES / MAHATMA GANDHI / 55B 958991"
+    obverseTranslation: "Reserve Bank of India — Ten Rupees — Guaranteed by the Central Government — Mahatma Gandhi"
+    reverse: "भारतीय रिज़र्व बैंक / दस रुपये / TEN RUPEES (plus 15 regional Indian languages)"
+    reverseTranslation: "Reserve Bank of India — Ten Rupees (featuring Indian rhinoceros, Bengal tiger, and Asian elephant)"
+  images:
+    obverse: "/images/coins/2006-india-10-rupees-gandhi-banknote-obv.webp"
+    reverse: "/images/coins/2006-india-10-rupees-gandhi-banknote-rev.webp"
+  accentColor: "#C67D53"
+  featured: false
+  historicalNotes: "Part of the iconic Mahatma Gandhi Series introduced by the Reserve Bank of India in 1996. Signed by Governor Y. V. Reddy (in office 2003–2008), the reverse showcases India's rich wildlife—an Indian rhinoceros, a Bengal tiger, and an Asian elephant—alongside a language panel displaying the denomination in 15 of India's official regional languages."
+  tags: ["banknote", "india", "rupee", "mahatma-gandhi", "wildlife", "rbi"]
+
+- id: "2003-usa-1-dollar-federal-reserve-banknote"
+  itemType: "banknote"
+  title: "1 Dollar (Series 2003A, New York)"
+  country: "United States"
+  historicalEntity: "United States of America"
+  region: "North America"
+  year: 2003
+  yearDisplay: "2003A"
+  era: "Modern United States"
+  denomination: "1 Dollar"
+  currency: "United States Dollar"
+  ruler: "Federal Reserve Bank of New York (Cabral / Snow)"
+  mint: "Bureau of Engraving and Printing, Washington, D.C."
+  coordinates: [40.7128, -74.006]
+  catalog:
+    km: "P# 516b"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 156.0
+    thicknessMm: 66.3
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "FEDERAL RESERVE NOTE / THE UNITED STATES OF AMERICA / THIS NOTE IS LEGAL TENDER FOR ALL DEBTS, PUBLIC AND PRIVATE / SERIES 2003A / ONE DOLLAR / B 47089391 A"
+    obverseTranslation: "Federal Reserve Note — United States of America — One Dollar (portrait of George Washington)"
+    reverse: "THE UNITED STATES OF AMERICA / IN GOD WE TRUST / ANNUIT COEPTIS / NOVUS ORDO SECLORUM / E PLURIBUS UNUM / ONE DOLLAR"
+    reverseTranslation: "United States of America — In God We Trust — He Favors Our Undertakings — A New Order of the Ages — Out of Many, One"
+  images:
+    obverse: "/images/coins/2003-usa-1-dollar-federal-reserve-banknote-obv.webp"
+    reverse: "/images/coins/2003-usa-1-dollar-federal-reserve-banknote-rev.webp"
+  accentColor: "#4E7A5B"
+  featured: false
+  historicalNotes: "Series 2003A United States one-dollar Federal Reserve Note issued through the Federal Reserve Bank of New York (District B-2) and bearing the signatures of Treasurer Anna Escobedo Cabral and Treasury Secretary John W. Snow. Its design, featuring Gilbert Stuart's Athenaeum portrait of George Washington and both sides of the Great Seal of the United States, has remained virtually unchanged since 1963."
+  tags: ["banknote", "usa", "dollar", "federal-reserve", "washington", "great-seal"]
+
+- id: "2001-azerbaijan-1000-manat-oil-banknote"
+  itemType: "banknote"
+  title: "1000 Manat (Caspian Oil Industry)"
+  country: "Azerbaijan"
+  historicalEntity: "Republic of Azerbaijan"
+  region: "Caucasus"
+  year: 2001
+  yearDisplay: "2001"
+  era: "Post-Soviet Azerbaijan"
+  denomination: "1000 Manat"
+  currency: "Azerbaijani Manat (Second Manat)"
+  ruler: "National Bank of Azerbaijan (Azərbaycan Milli Bankı)"
+  mint: "De La Rue, United Kingdom"
+  coordinates: [40.4093, 49.8671]
+  catalog:
+    km: "P# 23"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 125.0
+    thicknessMm: 63.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "AZƏRBAYCAN MİLLİ BANKI / 1000 / 2001 / MİN MANAT / AM 1325276"
+    obverseTranslation: "National Bank of Azerbaijan — 1000 — 2001 — One Thousand Manat"
+    reverse: "1000 / MİN 1000 MANAT / AZƏRBAYCAN MİLLİ BANKI"
+    reverseTranslation: "One Thousand (1000) Manat — National Bank of Azerbaijan"
+  images:
+    obverse: "/images/coins/2001-azerbaijan-1000-manat-oil-banknote-obv.webp"
+    reverse: "/images/coins/2001-azerbaijan-1000-manat-oil-banknote-rev.webp"
+  accentColor: "#4D6D9A"
+  featured: true
+  historicalNotes: "Issued in 2001 by the National Bank of Azerbaijan during the Second Manat era (1992–2006), this note celebrates Azerbaijan's historic Caspian petroleum industry with an engraving of offshore oil rigs and pumpjacks on the obverse and traditional Azerbaijani carpet-inspired geometric ornamentation on the reverse. It was withdrawn following the 2006 redenomination at 5,000 old manat to 1 new manat."
+  tags: ["banknote", "azerbaijan", "manat", "oil", "caucasus", "post-soviet"]
+
+- id: "2006-cuba-3-pesos-convertibles-che-banknote"
+  itemType: "banknote"
+  title: "3 Pesos Convertibles (Che Guevara Monument)"
+  country: "Cuba"
+  historicalEntity: "Republic of Cuba"
+  region: "Caribbean"
+  year: 2006
+  yearDisplay: "2006"
+  era: "Dual-Currency Era (CUC)"
+  denomination: "3 Pesos Convertibles"
+  currency: "Cuban Convertible Peso (CUC)"
+  ruler: "Banco Central de Cuba (Pres. Francisco Soberón Valdés)"
+  mint: "Impresos de Seguridad, Havana"
+  coordinates: [22.4069, -79.9647]
+  catalog:
+    km: "P# FX47a"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 150.0
+    thicknessMm: 70.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "Banco Central de Cuba / TRES PESOS / pesos convertibles / MONUMENTO A ERNESTO GUEVARA / AÑO 2006 / BZ 01 099675"
+    obverseTranslation: "Central Bank of Cuba — Three Convertible Pesos — Monument to Ernesto Guevara — Year 2006"
+    reverse: "BATALLA DE SANTA CLARA / 3 PESOS CONVERTIBLES"
+    reverseTranslation: "Battle of Santa Clara — 3 Convertible Pesos"
+  images:
+    obverse: "/images/coins/2006-cuba-3-pesos-convertibles-che-banknote-obv.webp"
+    reverse: "/images/coins/2006-cuba-3-pesos-convertibles-che-banknote-rev.webp"
+  accentColor: "#C94C4C"
+  featured: true
+  historicalNotes: "Issued in 2006 as part of the Cuban Convertible Peso (CUC) monument series, which circulated alongside the regular peso (CUP) from 1994 until Cuba's monetary unification in 2021. The obverse depicts the bronze monument to Ernesto 'Che' Guevara in Santa Clara, while the reverse illustrates the decisive December 1958 Battle of Santa Clara."
+  tags: ["banknote", "cuba", "cuc", "convertible-peso", "che-guevara", "santa-clara"]
+
+- id: "2004-cuba-3-pesos-che-guevara-banknote"
+  itemType: "banknote"
+  title: "3 Pesos (Ernesto Che Guevara)"
+  country: "Cuba"
+  historicalEntity: "Republic of Cuba"
+  region: "Caribbean"
+  year: 2004
+  yearDisplay: "2004"
+  era: "Republic of Cuba"
+  denomination: "3 Pesos"
+  currency: "Cuban Peso (CUP)"
+  ruler: "Banco Central de Cuba (Pres. Francisco Soberón Valdés)"
+  mint: "Impresos de Seguridad, Havana"
+  coordinates: [23.1136, -82.3666]
+  catalog:
+    km: "P# 127a"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 150.0
+    thicknessMm: 70.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "BANCO CENTRAL DE CUBA / TRES PESOS / ERNESTO GUEVARA / AÑO 2004 / FA-24 735771"
+    obverseTranslation: "Central Bank of Cuba — Three Pesos — Ernesto Guevara — Year 2004"
+    reverse: "REPÚBLICA DE CUBA / 3 PESOS"
+    reverseTranslation: "Republic of Cuba — 3 Pesos (depicting Che Guevara cutting sugarcane during voluntary labor)"
+  images:
+    obverse: "/images/coins/2004-cuba-3-pesos-che-guevara-banknote-obv.webp"
+    reverse: "/images/coins/2004-cuba-3-pesos-che-guevara-banknote-rev.webp"
+  accentColor: "#B83B3B"
+  featured: true
+  historicalNotes: "One of the most recognizable banknotes in the world, the Cuban 3 Pesos note (CUP) bears Alberto Korda's famous 'Guerrillero Heroico' portrait of Ernesto 'Che' Guevara on the obverse. The reverse depicts Guevara cutting sugarcane with a machete as a symbol of voluntary agricultural labor. Cuba is one of the very few nations to issue a 3-unit denomination."
+  tags: ["banknote", "cuba", "peso", "che-guevara", "caribbean", "unusual-denomination"]
+
+- id: "1997-russia-10-rubles-krasnoyarsk-banknote"
+  itemType: "banknote"
+  title: "10 Rubles (Krasnoyarsk)"
+  country: "Russia"
+  historicalEntity: "Russian Federation"
+  region: "Eastern Europe / North Asia"
+  year: 1997
+  yearDisplay: "1997 (2004 mod.)"
+  era: "Russian Federation"
+  denomination: "10 Rubles"
+  currency: "Russian Ruble"
+  ruler: "Bank of Russia (Банк России)"
+  mint: "Goznak, Moscow / Perm"
+  coordinates: [56.0153, 92.8932]
+  catalog:
+    km: "P# 268c"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 150.0
+    thicknessMm: 65.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "БИЛЕТ БАНКА РОССИИ / 10 / КРАСНОЯРСК / ДЕСЯТЬ РУБЛЕЙ / эЬ 1681571 / ПОДДЕЛКА БИЛЕТОВ БАНКА РОССИИ ПРЕСЛЕДУЕТСЯ ПО ЗАКОНУ"
+    obverseTranslation: "Bank of Russia Note — 10 — Krasnoyarsk — Ten Rubles — Counterfeiting of Bank of Russia notes is prosecuted by law"
+    reverse: "10 / ДЕСЯТЬ РУБЛЕЙ / 1997"
+    reverseTranslation: "Ten Rubles — 1997 (Krasnoyarsk Hydroelectric Dam)"
+  images:
+    obverse: "/images/coins/1997-russia-10-rubles-krasnoyarsk-banknote-obv.webp"
+    reverse: "/images/coins/1997-russia-10-rubles-krasnoyarsk-banknote-rev.webp"
+  accentColor: "#5E7B62"
+  featured: false
+  historicalNotes: "Introduced following Russia's 1998 redenomination (1,000 old rubles = 1 new ruble) using the 1997 Cities of Russia design. Dedicated to the Siberian city of Krasnoyarsk, the obverse displays the Communal Bridge across the Yenisei River and the Paraskeva Pyatnitsa Chapel, while the reverse features the monumental Krasnoyarsk Hydroelectric Dam."
+  tags: ["banknote", "russia", "ruble", "krasnoyarsk", "siberia", "goznak"]
+
+- id: "1973-canada-1-dollar-scenes-banknote"
+  itemType: "banknote"
+  title: "1 Dollar (Scenes of Canada)"
+  country: "Canada"
+  historicalEntity: "Canada"
+  region: "North America"
+  year: 1973
+  yearDisplay: "1973"
+  era: "Elizabeth II (Scenes of Canada Series)"
+  denomination: "1 Dollar"
+  currency: "Canadian Dollar"
+  ruler: "Queen Elizabeth II (Lawson / Bouey)"
+  mint: "Canadian Bank Note Company / British American Bank Note Company, Ottawa"
+  coordinates: [45.4236, -75.7009]
+  catalog:
+    km: "P# 85a"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 152.0
+    thicknessMm: 70.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "BANK OF CANADA · BANQUE DU CANADA / UN 1 ONE DOLLAR / CANADA / THIS NOTE IS LEGAL TENDER · CE BILLET A COURS LÉGAL / AFF 5874190"
+    obverseTranslation: "Bank of Canada — One Dollar — Canada — This note is legal tender"
+    reverse: "ONE / 1 / UN / BANQUE DU CANADA · BANK OF CANADA"
+    reverseTranslation: "One — Bank of Canada (Parliament Hill viewed across the Ottawa River with timber log boom)"
+  images:
+    obverse: "/images/coins/1973-canada-1-dollar-scenes-banknote-obv.webp"
+    reverse: "/images/coins/1973-canada-1-dollar-scenes-banknote-rev.webp"
+  accentColor: "#3C7A57"
+  featured: false
+  historicalNotes: "The last paper one-dollar bill ever issued by Canada before the introduction of the 'Loonie' coin in 1987. Part of the 1969–1979 Scenes of Canada series, this specimen bears the signatures of Deputy Governor R. W. Lawson and Governor G. K. Bouey. The reverse shows an engraving of Parliament Hill in Ottawa framed by a tugboat towing logs on the Ottawa River."
+  tags: ["banknote", "canada", "dollar", "elizabeth-ii", "parliament-hill", "scenes-of-canada"]
+
+- id: "1986-canada-2-dollars-robins-banknote"
+  itemType: "banknote"
+  title: "2 Dollars (Birds of Canada — American Robins)"
+  country: "Canada"
+  historicalEntity: "Canada"
+  region: "North America"
+  year: 1986
+  yearDisplay: "1986"
+  era: "Elizabeth II (Birds of Canada Series)"
+  denomination: "2 Dollars"
+  currency: "Canadian Dollar"
+  ruler: "Queen Elizabeth II (Thiessen / Crow)"
+  mint: "Canadian Bank Note Company, Ottawa"
+  coordinates: [45.4215, -75.6972]
+  catalog:
+    km: "P# 94b"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 152.0
+    thicknessMm: 70.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "BANQUE DU CANADA / 2 CANADA / BANK OF CANADA / THIS NOTE IS LEGAL TENDER · CE BILLET A COURS LÉGAL / OTTAWA 1986 / TWO · DOLLARS · DEUX"
+    obverseTranslation: "Bank of Canada — 2 Dollars — Ottawa 1986 — Legal tender"
+    reverse: "2 / CANADA / BUY 9601333"
+    reverseTranslation: "2 — Canada (Pair of American Robins, Turdus migratorius)"
+  images:
+    obverse: "/images/coins/1986-canada-2-dollars-robins-banknote-obv.webp"
+    reverse: "/images/coins/1986-canada-2-dollars-robins-banknote-rev.webp"
+  accentColor: "#8C5A4B"
+  featured: false
+  historicalNotes: "The final two-dollar banknote issued by the Bank of Canada before the bi-metallic 'Toonie' coin replaced it in February 1996. Part of the beloved 1986 Birds of Canada series, this note carries the Thiessen–Crow signature pair (1987–1994) and features an engraved pair of American Robins on the reverse."
+  tags: ["banknote", "canada", "2-dollars", "elizabeth-ii", "birds-of-canada", "american-robin"]
+
+- id: "1997-canada-5-cents-canadian-tire-75th-banknote"
+  itemType: "banknote"
+  title: "5 Cents Cash Bonus (Canadian Tire 75th Anniversary)"
+  country: "Canada"
+  historicalEntity: "Canadian Tire Corporation, Limited"
+  region: "North America"
+  year: 1997
+  yearDisplay: "1997"
+  era: "Modern Canada (Commercial Scrip)"
+  denomination: "5 Cents"
+  currency: "Canadian Tire Money"
+  ruler: "Canadian Tire Corporation (Sandy McTire)"
+  mint: "British American Bank Note Company, Ottawa"
+  coordinates: [43.6532, -79.3832]
+  catalog:
+    km: "CTM-1997-5c"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 140.0
+    thicknessMm: 66.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "5¢ / CANADIAN TIRE / 75 YEARS · ANNÉES 1922–1997 / CANADIAN TIRE CORPORATION, LIMITED / CASH BONUS · BILLET-BONI / LA SOCIÉTÉ CANADIAN TIRE LIMITÉE / REDEEMABLE IN MERCHANDISE ONLY AT CANADIAN TIRE STORES"
+    obverseTranslation: "Canadian Tire — 75 Years (1922–1997) — 5 Cents Cash Bonus — Redeemable in merchandise only at Canadian Tire stores"
+    reverse: "REDEEMABLE IN MERCHANDISE ONLY AT CANADIAN TIRE STORES / 5¢ / CANADIAN TIRE / 7506733661"
+    reverseTranslation: "Redeemable in merchandise only at Canadian Tire stores — 5 Cents"
+  images:
+    obverse: "/images/coins/1997-canada-5-cents-canadian-tire-75th-banknote-obv.webp"
+    reverse: "/images/coins/1997-canada-5-cents-canadian-tire-75th-banknote-rev.webp"
+  accentColor: "#538063"
+  featured: false
+  historicalNotes: "Commemorative 1997 issue of 'Canadian Tire Money' celebrating the 75th anniversary of Canadian Tire Corporation (1922–1997). Introduced in 1958 and printed on real banknote paper by Canadian security printers, Canadian Tire's loyalty scrip featuring the fictional Scottish mascot Sandy McTire became a beloved Canadian cultural icon."
+  tags: ["banknote", "scrip", "canada", "canadian-tire-money", "sandy-mctire", "commemorative"]
+
+- id: "2017-canada-10-cents-canadian-tire-150-banknote"
+  itemType: "banknote"
+  title: "10 Cents Cash Bonus (Canadian Tire — Canada 150)"
+  country: "Canada"
+  historicalEntity: "Canadian Tire Corporation, Limited"
+  region: "North America"
+  year: 2017
+  yearDisplay: "2017"
+  era: "Modern Canada (Commercial Scrip)"
+  denomination: "10 Cents"
+  currency: "Canadian Tire Money"
+  ruler: "Canadian Tire Corporation (Sandy McTire)"
+  mint: "Canadian Bank Note Company, Ottawa"
+  coordinates: [43.6532, -79.3832]
+  catalog:
+    km: "CTM-2017-10c"
+  specs:
+    composition: "Cotton Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 140.0
+    thicknessMm: 66.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "10¢ / LA SOCIÉTÉ CANADIAN TIRE LIMITÉE / CASH BONUS · BILLET-BONI / CANADIAN TIRE CORPORATION, LIMITED / CANADA 150 / ten cents | dix sous"
+    obverseTranslation: "Canadian Tire Corporation, Limited — 10 Cents Cash Bonus — Canada 150th Anniversary"
+    reverse: "REDEEMABLE IN MERCHANDISE ONLY AT CANADIAN TIRE STORES / 10¢ / CANADA 150 / 1502003314"
+    reverseTranslation: "Redeemable in merchandise only at Canadian Tire stores — 10 Cents — Canada 150"
+  images:
+    obverse: "/images/coins/2017-canada-10-cents-canadian-tire-150-banknote-obv.webp"
+    reverse: "/images/coins/2017-canada-10-cents-canadian-tire-150-banknote-rev.webp"
+  accentColor: "#C43C39"
+  featured: false
+  historicalNotes: "Special 2017 Canada 150 sesquicentennial edition of 10-cent Canadian Tire Money, featuring maple leaves, the Canada 150 emblem, and Sandy McTire. Produced near the end of paper Canadian Tire Money's era before the retailer transitioned primarily to its digital Triangle Rewards program."
+  tags: ["banknote", "scrip", "canada", "canadian-tire-money", "canada-150", "commemorative"]
+
+- id: "1913-switzerland-russia-100-francs-mines-share-bond"
+  itemType: "bond"
+  title: "100 Francs Bearer Share (Mines de Houille & de Fer de la Russie Méridionale)"
+  country: "Switzerland"
+  historicalEntity: "Russian Empire / Swiss Joint-Stock Company (Geneva)"
+  region: "Europe"
+  year: 1913
+  yearDisplay: "1913"
+  era: "Belle Époque / Late Russian Empire"
+  denomination: "100 Francs (1 Action)"
+  currency: "Swiss / French Franc"
+  ruler: "Société Anonyme Mines de Houille & de Fer de la Russie Méridionale"
+  mint: "Geneva, Switzerland"
+  coordinates: [46.2044, 6.1432]
+  catalog:
+    km: "Scripophily (Action N° 34059)"
+  specs:
+    composition: "Bond Paper"
+    metalCategory: "Other"
+    weightGrams: 1.0
+    diameterMm: 230.0
+    thicknessMm: 340.0
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "Société Anonyme MINES DE HOUILLE & DE FER de la RUSSIE MÉRIDIONALE / CAPITAL SOCIAL: CINQ MILLIONS DE FRANCS / SIÈGE SOCIAL À GENÈVE / ACTION DE 100 FRANCS / AU PORTEUR, ENTIÈREMENT LIBÉRÉE / N° 34059 / Genève, le 31 Décembre 1913"
+    obverseTranslation: "Joint-Stock Company of Coal & Iron Mines of Southern Russia — Share Capital: Five Million Francs — Head Office in Geneva — Bearer Share of 100 Francs, Fully Paid — No. 34059 — Geneva, 31 December 1913"
+    reverse: "EXTRAITS DES STATUTS / Siège social... Genève / Objet de la Société... gouvernement d'Ekaterinoslaw, district de Bachmout... et gouvernement et district Cherson, village de Krivoï-Rog (Russie) / COMPTOIR NATIONAL D'ESCOMPTE DE PARIS — TIMBRE 13 FEV 1919"
+    reverseTranslation: "Extracts of the Statutes — Head office in Geneva; purpose: acquisition and exploitation of mining concessions in Ekaterinoslav (Bakhmut) and Kherson (Kryvyi Rih), Russia — Stamped 13 Feb 1919"
+  images:
+    obverse: "/images/coins/1913-switzerland-russia-100-francs-mines-share-bond-obv.webp"
+    reverse: "/images/coins/1913-switzerland-russia-100-francs-mines-share-bond-rev.webp"
+  accentColor: "#3A648C"
+  featured: true
+  historicalNotes: "An ornate Art Nouveau 100-franc bearer share certificate (with unclipped dividend coupons attached) issued in Geneva on December 31, 1913 by the Société Anonyme Mines de Houille & de Fer de la Russie Méridionale. Representing Western European investment in the coal and iron ore basins of Bakhmut (Donbas) and Kryvyi Rih in late Imperial Russia (modern Ukraine), the certificate bears a 1919 Swiss/French bank stamp—issued shortly after the Bolshevik Revolution nationalized foreign-owned industrial enterprises, rendering these shares historic relics of pre-revolutionary finance."
+  tags: ["bond", "scripophily", "share-certificate", "switzerland", "russian-empire", "mining", "art-nouveau", "1913"]

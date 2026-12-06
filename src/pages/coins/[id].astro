@@ -47,7 +47,7 @@ const { coin, prevCoin, nextCoin } = Astro.props;
             <img
               src={withBase(coin.images.obverse)}
               alt={`${coin.title} obverse`}
-              class="w-4/5 mx-auto aspect-square object-contain rounded-full drop-shadow"
+              class={`${coin.itemType && coin.itemType !== 'coin' ? 'w-full max-h-64 rounded-xs' : 'w-4/5 aspect-square rounded-full'} mx-auto object-contain drop-shadow`}
             />
             <figcaption class="font-catalogue text-[11px] opacity-70 mt-4">[ OBVERSE ]</figcaption>
           </figure>
@@ -55,7 +55,7 @@ const { coin, prevCoin, nextCoin } = Astro.props;
             <img
               src={withBase(coin.images.reverse)}
               alt={`${coin.title} reverse`}
-              class="w-4/5 mx-auto aspect-square object-contain rounded-full drop-shadow"
+              class={`${coin.itemType && coin.itemType !== 'coin' ? 'w-full max-h-64 rounded-xs' : 'w-4/5 aspect-square rounded-full'} mx-auto object-contain drop-shadow`}
             />
             <figcaption class="font-catalogue text-[11px] opacity-70 mt-4">[ REVERSE ]</figcaption>
           </figure>
@@ -95,12 +95,16 @@ const { coin, prevCoin, nextCoin } = Astro.props;
               ['Ruler / Authority', coin.ruler],
               ['Mint', coin.mint],
               ['Composition', coin.specs.composition],
-              ['Weight', `${coin.specs.weightGrams} g`],
-              ['Diameter', `${coin.specs.diameterMm} mm`],
-              ['Thickness', `${coin.specs.thicknessMm} mm`],
-              ['Edge', coin.specs.edge],
-              ['Alignment', coin.specs.alignment === 'medal' ? 'Medal (↑↑)' : 'Coin (↑↓)'],
-              ['Krause Reference', coin.catalog?.km],
+              ...(coin.itemType && coin.itemType !== 'coin'
+                ? [['Dimensions (W × H)', `${coin.specs.diameterMm} × ${coin.specs.thicknessMm} mm`]]
+                : [
+                    ['Weight', `${coin.specs.weightGrams} g`],
+                    ['Diameter', `${coin.specs.diameterMm} mm`],
+                    ['Thickness', `${coin.specs.thicknessMm} mm`],
+                    ['Edge', coin.specs.edge],
+                    ['Alignment', coin.specs.alignment === 'medal' ? 'Medal (↑↑)' : 'Coin (↑↓)'],
+                  ]),
+              ['Catalog Reference', coin.catalog?.km],
               ['Numista ID', coin.catalog?.numista ? `N#${coin.catalog.numista}` : undefined],
             ]
               .filter(([, val]) => val !== undefined && val !== '')

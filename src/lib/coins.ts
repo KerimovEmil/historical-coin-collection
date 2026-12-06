@@ -5,6 +5,7 @@ import { z } from 'zod';
 
 export const CoinSchema = z.object({
   id: z.string().min(1),
+  itemType: z.enum(['coin', 'banknote', 'bond']).default('coin'),
   title: z.string().min(1),
   country: z.string().min(1),
   historicalEntity: z.string().optional(),
