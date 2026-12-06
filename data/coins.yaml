@@ -2,85 +2,513 @@
 # Each entry is validated at build time against src/lib/coins.ts and automatically
 # generates a 3D rotating model, catalog card, timeline entry, and detail page.
 
-- id: "1893-uk-victoria-crown"
-  title: "1 Crown — Queen Victoria (Veiled Head)"
-  country: "United Kingdom"
-  historicalEntity: "British Empire"
-  region: "Europe"
-  year: 1893
-  yearDisplay: "1893"
-  era: "19th Century"
-  denomination: "1 Crown (5 Shillings)"
-  currency: "Pound Sterling"
-  ruler: "Queen Victoria"
-  mint: "Royal Mint, London"
-  coordinates: [51.509, -0.072]
+- id: "0335-roman-empire-nummus-constantine-ii"
+  title: "Bronze Nummus — Constantine II (as Caesar)"
+  country: "Turkey"
+  historicalEntity: "Roman Empire"
+  region: "Europe & Mediterranean"
+  year: 336
+  yearDisplay: "c. 335–337 AD"
+  era: "Ancient (4th Century AD)"
+  denomination: "Nummus (Reduced Follis / AE4)"
+  currency: "Roman Imperial Coinage"
+  ruler: "Constantine II (Caesar under Constantine I)"
+  mint: "Heraclea (Thrace, modern Marmara Ereğlisi)"
+  coordinates: [40.971, 27.954]
   catalog:
-    km: "KM# 783"
-    numista: 12800
+    ric: "RIC VII Heraclea (One-Standard Type)"
   specs:
-    composition: "Silver (.925)"
-    metalCategory: "Silver"
-    weightGrams: 28.28
-    diameterMm: 38.61
-    thicknessMm: 2.8
-    edge: "lettered"
+    composition: "Bronze (AE)"
+    metalCategory: "Bronze"
+    weightGrams: 1.65
+    diameterMm: 16.0
+    thicknessMm: 1.4
+    edge: "plain"
     alignment: "medal"
   inscriptions:
-    obverse: "VICTORIA·DEI·GRA·BRITT·REGINA·FID·DEF·IND·IMP·"
-    obverseTranslation: "Victoria, by the Grace of God, Queen of the Britains, Defender of the Faith, Empress of India"
-    reverse: "1893 · B.P."
-    reverseTranslation: "St. George slaying the dragon (engraver Benedetto Pistrucci)"
+    obverse: "CONSTANTINVS IVN NOB C"
+    obverseTranslation: "Constantine the Younger, Most Noble Caesar"
+    reverse: "GLORIA EXERCITVS · SMH[...]"
+    reverseTranslation: "Glory of the Army — Sacred Mint of Heraclea"
   images:
-    obverse: "/images/coins/sample-silver-obv.svg"
-    reverse: "/images/coins/sample-silver-rev.svg"
-  accentColor: "#9ea9b8"
+    obverse: "/images/coins/0335-roman-empire-nummus-constantine-ii-obv.webp"
+    reverse: "/images/coins/0335-roman-empire-nummus-constantine-ii-rev.webp"
+    obverseBump: "/images/coins/0335-roman-empire-nummus-constantine-ii-obv-bump.webp"
+    reverseBump: "/images/coins/0335-roman-empire-nummus-constantine-ii-rev-bump.webp"
+  accentColor: "#8c6d53"
   featured: true
-  isPlaceholder: true
   historicalNotes: >
-    Sample placeholder specimen until your first real coin photos are imported.
-    Struck in sterling silver during the final decade of Queen Victoria's reign,
-    the 1893 "Veiled Head" crown pairs Thomas Brock's mature royal portrait with
-    Benedetto Pistrucci's celebrated neoclassical depiction of St. George and the dragon.
-  tags: ["Victorian", "Silver Crown", "Sample"]
+    Late Roman bronze nummus struck at the imperial mint of Heraclea in Thrace.
+    While the accompanying collector card dates the reign of Emperor Constantine II
+    to c. 337–340 AD, the obverse legend CONSTANTINVS IVN NOB C ("Most Noble Caesar")
+    paired with the reduced single-standard GLORIA EXERCITVS reverse pins this specific
+    issue to AD 335–337, during the final years of Constantine the Great before his sons
+    divided the empire.
+  tags: ["Roman Empire", "Ancient", "Constantine II", "Heraclea Mint", "Bronze"]
 
-- id: "1909-ottoman-kurush"
-  title: "20 Kurush — Mehmed V Reshad"
-  country: "Turkey"
-  historicalEntity: "Ottoman Empire"
-  region: "Middle East"
-  year: 1909
-  yearDisplay: "AH 1327 / Yr 1 (1909)"
-  era: "20th Century"
-  denomination: "20 Kurush (1 Mecidiye)"
-  currency: "Ottoman Lira"
-  ruler: "Sultan Mehmed V"
-  mint: "Constantinople (Qustantiniyah)"
-  coordinates: [41.008, 28.978]
+- id: "1926-greece-50-lepta-athena"
+  title: "50 Lepta — Goddess Athena"
+  country: "Greece"
+  historicalEntity: "Second Hellenic Republic"
+  region: "Europe"
+  year: 1926
+  yearDisplay: "1926"
+  era: "Early 20th Century"
+  denomination: "50 Lepta"
+  currency: "Greek Drachma"
+  ruler: "Second Hellenic Republic"
+  mint: "Austrian Mint, Vienna (struck for Greece)"
+  coordinates: [37.984, 23.728]
   catalog:
-    km: "KM# 755"
-    numista: 23514
+    km: "KM# 68"
+    numista: 6245
   specs:
-    composition: "Silver (.830)"
-    metalCategory: "Gold"
-    weightGrams: 24.05
-    diameterMm: 37.0
-    thicknessMm: 2.5
+    composition: "Copper-Nickel (75% Cu, 25% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 2.89
+    diameterMm: 19.0
+    thicknessMm: 1.3
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 50 ΛΕΠΤΑ · 1926"
+    obverseTranslation: "Hellenic Republic — 50 Lepta — 1926"
+    reverse: "Goddess Athena wearing Corinthian helmet (engraver E. Gillieron)"
+  images:
+    obverse: "/images/coins/1926-greece-50-lepta-athena-obv.webp"
+    reverse: "/images/coins/1926-greece-50-lepta-athena-rev.webp"
+    obverseBump: "/images/coins/1926-greece-50-lepta-athena-obv-bump.webp"
+    reverseBump: "/images/coins/1926-greece-50-lepta-athena-rev-bump.webp"
+  accentColor: "#9aa2ad"
+  featured: true
+  historicalNotes: >
+    Issued during the short-lived Second Hellenic Republic (1924–1935) following the
+    abolition of the Greek monarchy. Designed by Emile Gilliéron, the classical portrait
+    of Athena in a crested Corinthian helmet deliberately evoked ancient Athenian coinage
+    to symbolize the new republic's democratic heritage.
+  tags: ["Greece", "Second Hellenic Republic", "Athena", "Interwar"]
+
+- id: "1966-greece-20-lepta-kingdom"
+  title: "20 Lepta — Kingdom of Greece (Holed)"
+  country: "Greece"
+  historicalEntity: "Kingdom of Greece"
+  region: "Europe"
+  year: 1966
+  yearDisplay: "1966"
+  era: "Mid 20th Century"
+  denomination: "20 Lepta"
+  currency: "Greek Drachma"
+  ruler: "King Constantine II"
+  mint: "Royal Mint / Swissmint (Bern)"
+  coordinates: [37.984, 23.728]
+  catalog:
+    km: "KM# 79"
+    numista: 532
+  specs:
+    composition: "Aluminium (95% Al, 5% Mg)"
+    metalCategory: "Aluminium"
+    weightGrams: 1.2
+    diameterMm: 24.0
+    thicknessMm: 1.25
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ΒΑΣΙΛΕΙΟΝ ΤΗΣ ΕΛΛΑΔΟΣ · 1966"
+    obverseTranslation: "Kingdom of Greece — 1966"
+    reverse: "20 ΛΕΠΤΑ"
+    reverseTranslation: "20 Lepta (with olive branch)"
+  images:
+    obverse: "/images/coins/1966-greece-20-lepta-kingdom-obv.webp"
+    reverse: "/images/coins/1966-greece-20-lepta-kingdom-rev.webp"
+    obverseBump: "/images/coins/1966-greece-20-lepta-kingdom-obv-bump.webp"
+    reverseBump: "/images/coins/1966-greece-20-lepta-kingdom-rev-bump.webp"
+  accentColor: "#bcc2c9"
+  featured: false
+  historicalNotes: >
+    Lightweight center-holed aluminum 20 Lepta piece struck under the Kingdom of Greece
+    just one year before the 1967 military coup. The central perforation conserved metal
+    and made low-value aluminum denominations instantly distinguishable by touch from
+    heavier copper-nickel drachma coins.
+  tags: ["Greece", "Kingdom of Greece", "Holed Coin", "Aluminium"]
+
+- id: "1971-greece-50-lepta-constantine-ii"
+  title: "50 Lepta — Constantine II & Phoenix"
+  country: "Greece"
+  historicalEntity: "Kingdom of Greece (Military Junta)"
+  region: "Europe"
+  year: 1971
+  yearDisplay: "1971"
+  era: "Late 20th Century"
+  denomination: "50 Lepta"
+  currency: "Greek Drachma"
+  ruler: "King Constantine II (in exile)"
+  mint: "Bank of Greece Mint, Athens"
+  coordinates: [37.984, 23.728]
+  catalog:
+    km: "KM# 97"
+    numista: 542
+  specs:
+    composition: "Copper-Nickel (75% Cu, 25% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 2.3
+    diameterMm: 18.0
+    thicknessMm: 1.2
     edge: "reeded"
     alignment: "medal"
   inscriptions:
-    obverse: "Tughra of Sultan Mehmed V · Reshad"
-    obverseTranslation: "Calligraphic imperial monogram of Mehmed V, flanked by crossed laurel branches"
-    reverse: "ضرب في قسطنطينية ١٣٢٧"
-    reverseTranslation: "Struck in Constantinople, Hijri year 1327 (regnal year 1)"
+    obverse: "ΚΩΝΣΤΑΝΤΙΝΟΣ ΒΑΣΙΛΕΥΣ ΤΩΝ ΕΛΛΗΝΩΝ · 1971"
+    obverseTranslation: "Constantine, King of the Hellenes — 1971"
+    reverse: "ΒΑΣΙΛΕΙΟΝ ΤΗΣ ΕΛΛΑΔΟΣ · 21 ΑΠΡΙΛΙΟΥ 1967 · 50 ΛΕΠΤΑ"
+    reverseTranslation: "Kingdom of Greece — 21 April 1967 — 50 Lepta"
   images:
-    obverse: "/images/coins/sample-gold-obv.svg"
-    reverse: "/images/coins/sample-gold-rev.svg"
-  accentColor: "#d6b065"
-  featured: true
-  isPlaceholder: true
+    obverse: "/images/coins/1971-greece-50-lepta-constantine-ii-obv.webp"
+    reverse: "/images/coins/1971-greece-50-lepta-constantine-ii-rev.webp"
+    obverseBump: "/images/coins/1971-greece-50-lepta-constantine-ii-obv-bump.webp"
+    reverseBump: "/images/coins/1971-greece-50-lepta-constantine-ii-rev-bump.webp"
+  accentColor: "#989fa8"
+  featured: false
   historicalNotes: >
-    Sample placeholder specimen demonstrating non-Gregorian dating and warm metallic
-    3D rendering. Issued following the Young Turk Revolution upon the accession of
-    Sultan Mehmed V in 1909, featuring the intricate Ottoman calligraphic Tughra.
-  tags: ["Ottoman", "Tughra", "Sample"]
+    A striking political artifact of the Greek military junta ("Regime of the Colonels").
+    Although King Constantine II had fled into exile after a failed counter-coup in
+    December 1967, the junta kept his portrait on the obverse while placing its own
+    emblem—a soldier before a phoenix rising from flames and the coup date "21 April 1967"—on the reverse.
+  tags: ["Greece", "Kingdom of Greece", "Constantine II", "Phoenix", "Cold War"]
+
+- id: "1973-greece-2-drachmai-constantine-ii"
+  title: "2 Drachmai — Constantine II & Phoenix"
+  country: "Greece"
+  historicalEntity: "Kingdom of Greece (Military Junta)"
+  region: "Europe"
+  year: 1973
+  yearDisplay: "1973"
+  era: "Late 20th Century"
+  denomination: "2 Drachmai"
+  currency: "Greek Drachma"
+  ruler: "King Constantine II (in exile)"
+  mint: "Bank of Greece Mint, Athens"
+  coordinates: [37.984, 23.728]
+  catalog:
+    km: "KM# 99"
+    numista: 547
+  specs:
+    composition: "Copper-Nickel (75% Cu, 25% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 6.0
+    diameterMm: 24.0
+    thicknessMm: 1.85
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ΚΩΝΣΤΑΝΤΙΝΟΣ ΒΑΣΙΛΕΥΣ ΤΩΝ ΕΛΛΗΝΩΝ · 1973"
+    obverseTranslation: "Constantine, King of the Hellenes — 1973"
+    reverse: "ΒΑΣΙΛΕΙΟΝ ΤΗΣ ΕΛΛΑΔΟΣ · 21 ΑΠΡΙΛΙΟΥ 1967 · 2 ΔΡΑΧΜΑΙ"
+    reverseTranslation: "Kingdom of Greece — 21 April 1967 — 2 Drachmai"
+  images:
+    obverse: "/images/coins/1973-greece-2-drachmai-constantine-ii-obv.webp"
+    reverse: "/images/coins/1973-greece-2-drachmai-constantine-ii-rev.webp"
+    obverseBump: "/images/coins/1973-greece-2-drachmai-constantine-ii-obv-bump.webp"
+    reverseBump: "/images/coins/1973-greece-2-drachmai-constantine-ii-rev-bump.webp"
+  accentColor: "#989fa8"
+  featured: false
+  historicalNotes: >
+    Struck in 1973—the final year of the Greek monarchy. In June 1973 the military junta
+    formally abolished the Kingdom of Greece and proclaimed a republic, making this
+    Constantine II / Junta Phoenix issue one of the very last royal Greek coins ever minted.
+  tags: ["Greece", "Kingdom of Greece", "Constantine II", "Phoenix", "Final Royal Issue"]
+
+- id: "1976-greece-20-lepta-horse"
+  title: "20 Lepta — Horse Head"
+  country: "Greece"
+  historicalEntity: "Third Hellenic Republic"
+  region: "Europe"
+  year: 1976
+  yearDisplay: "1976"
+  era: "Late 20th Century"
+  denomination: "20 Lepta"
+  currency: "Greek Drachma"
+  ruler: "Third Hellenic Republic"
+  mint: "Bank of Greece Mint, Athens"
+  coordinates: [37.984, 23.728]
+  catalog:
+    km: "KM# 114"
+    numista: 535
+  specs:
+    composition: "Aluminium (95% Al, 5% Mg)"
+    metalCategory: "Aluminium"
+    weightGrams: 1.3
+    diameterMm: 22.0
+    thicknessMm: 1.65
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 1976"
+    obverseTranslation: "Hellenic Republic — 1976"
+    reverse: "20 ΛΕΠΤΑ"
+    reverseTranslation: "20 Lepta (with sculpted horse head)"
+  images:
+    obverse: "/images/coins/1976-greece-20-lepta-horse-obv.webp"
+    reverse: "/images/coins/1976-greece-20-lepta-horse-rev.webp"
+    obverseBump: "/images/coins/1976-greece-20-lepta-horse-obv-bump.webp"
+    reverseBump: "/images/coins/1976-greece-20-lepta-horse-rev-bump.webp"
+  accentColor: "#c2c7ce"
+  featured: false
+  historicalNotes: >
+    Part of the brand-new democratic coinage series introduced in 1976 after the
+    collapse of the military junta and the restoration of democracy (Metapolitefsi).
+    The national coat of arms—stripped of the royal crown—appears on the obverse, paired
+    with a stylized Thessalian horse head on the reverse.
+  tags: ["Greece", "Third Hellenic Republic", "Aluminium", "Metapolitefsi"]
+
+- id: "1976-greece-2-drachmai-karaiskakis"
+  title: "2 Drachmai — Georgios Karaiskakis"
+  country: "Greece"
+  historicalEntity: "Third Hellenic Republic"
+  region: "Europe"
+  year: 1976
+  yearDisplay: "1976"
+  era: "Late 20th Century"
+  denomination: "2 Drachmai"
+  currency: "Greek Drachma"
+  ruler: "Third Hellenic Republic"
+  mint: "Bank of Greece Mint, Athens"
+  coordinates: [37.984, 23.728]
+  catalog:
+    km: "KM# 119"
+    numista: 548
+  specs:
+    composition: "Nickel-Brass (79% Cu, 20% Zn, 1% Ni)"
+    metalCategory: "Brass"
+    weightGrams: 6.0
+    diameterMm: 24.0
+    thicknessMm: 1.77
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ΓΕΩΡΓΙΟΣ ΚΑΡΑΪΣΚΑΚΗΣ"
+    obverseTranslation: "Georgios Karaiskakis"
+    reverse: "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · ΔΡΑΧΜΑΙ 2 · 1976"
+    reverseTranslation: "Hellenic Republic — 2 Drachmai — 1976"
+  images:
+    obverse: "/images/coins/1976-greece-2-drachmai-karaiskakis-obv.webp"
+    reverse: "/images/coins/1976-greece-2-drachmai-karaiskakis-rev.webp"
+    obverseBump: "/images/coins/1976-greece-2-drachmai-karaiskakis-obv-bump.webp"
+    reverseBump: "/images/coins/1976-greece-2-drachmai-karaiskakis-rev-bump.webp"
+  accentColor: "#c8a95d"
+  featured: true
+  historicalNotes: >
+    Honors Georgios Karaiskakis (1782–1827), a famed klepht commander and hero of the
+    Greek War of Independence. Notice the older Katharevousa Greek spelling ΔΡΑΧΜΑΙ
+    ("Drachmai") on this 1976 issue, which was later updated to the Demotic ΔΡΑΧΜΕΣ
+    ("Drachmes") starting in 1982.
+  tags: ["Greece", "War of Independence", "Karaiskakis", "Brass"]
+
+- id: "1984-greece-5-drachmes-aristotle"
+  title: "5 Drachmes — Aristotle"
+  country: "Greece"
+  historicalEntity: "Third Hellenic Republic"
+  region: "Europe"
+  year: 1984
+  yearDisplay: "1984"
+  era: "Late 20th Century"
+  denomination: "5 Drachmes"
+  currency: "Greek Drachma"
+  ruler: "Third Hellenic Republic"
+  mint: "Bank of Greece Mint, Athens"
+  coordinates: [37.984, 23.728]
+  catalog:
+    km: "KM# 131"
+    numista: 555
+  specs:
+    composition: "Copper-Nickel (75% Cu, 25% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 5.5
+    diameterMm: 22.5
+    thicknessMm: 1.85
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ΑΡΙΣΤΟΤΕΛΗΣ"
+    obverseTranslation: "Aristotle"
+    reverse: "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 5 ΔΡΑΧΜΕΣ · 1984"
+    reverseTranslation: "Hellenic Republic — 5 Drachmes — 1984"
+  images:
+    obverse: "/images/coins/1984-greece-5-drachmes-aristotle-obv.webp"
+    reverse: "/images/coins/1984-greece-5-drachmes-aristotle-rev.webp"
+    obverseBump: "/images/coins/1984-greece-5-drachmes-aristotle-obv-bump.webp"
+    reverseBump: "/images/coins/1984-greece-5-drachmes-aristotle-rev-bump.webp"
+  accentColor: "#9ca3ad"
+  featured: false
+  historicalNotes: >
+    Features a classical bust of the ancient Greek philosopher Aristotle (384–322 BC),
+    founder of the Lyceum and tutor to Alexander the Great. Struck after Greece's 1982
+    monotonic spelling reform, displaying the modern Demotic form ΔΡΑΧΜΕΣ.
+  tags: ["Greece", "Aristotle", "Philosophy", "Copper-Nickel"]
+
+- id: "1988-greece-1-drachmi-bouboulina"
+  title: "1 Drachmi — Laskarina Bouboulina"
+  country: "Greece"
+  historicalEntity: "Third Hellenic Republic"
+  region: "Europe"
+  year: 1988
+  yearDisplay: "1988"
+  era: "Late 20th Century"
+  denomination: "1 Drachmi"
+  currency: "Greek Drachma"
+  ruler: "Third Hellenic Republic"
+  mint: "Bank of Greece Mint, Athens"
+  coordinates: [37.984, 23.728]
+  catalog:
+    km: "KM# 150"
+    numista: 545
+  specs:
+    composition: "Copper (99.9% Cu)"
+    metalCategory: "Copper"
+    weightGrams: 2.75
+    diameterMm: 18.0
+    thicknessMm: 1.46
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "Λ. Μπουμπουλίνα"
+    obverseTranslation: "Laskarina Bouboulina"
+    reverse: "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 1 ΔΡΑΧΜΗ · 1988"
+    reverseTranslation: "Hellenic Republic — 1 Drachmi — 1988 (with 1821 sailing corvette)"
+  images:
+    obverse: "/images/coins/1988-greece-1-drachmi-bouboulina-obv.webp"
+    reverse: "/images/coins/1988-greece-1-drachmi-bouboulina-rev.webp"
+    obverseBump: "/images/coins/1988-greece-1-drachmi-bouboulina-obv-bump.webp"
+    reverseBump: "/images/coins/1988-greece-1-drachmi-bouboulina-rev-bump.webp"
+  accentColor: "#b8734b"
+  featured: false
+  historicalNotes: >
+    Commemorates Laskarina Bouboulina (1771–1825), Greek naval commander and heroine of
+    the 1821 War of Independence who financed and commanded her own fleet—including the
+    warship Agamemnon—against the Ottoman navy. The reverse depicts a 19th-century Greek corvette.
+  tags: ["Greece", "Bouboulina", "War of Independence", "Copper", "Maritime"]
+
+- id: "1988-greece-2-drachmes-mavrogenous"
+  title: "2 Drachmes — Manto Mavrogenous"
+  country: "Greece"
+  historicalEntity: "Third Hellenic Republic"
+  region: "Europe"
+  year: 1988
+  yearDisplay: "1988"
+  era: "Late 20th Century"
+  denomination: "2 Drachmes"
+  currency: "Greek Drachma"
+  ruler: "Third Hellenic Republic"
+  mint: "Bank of Greece Mint, Athens"
+  coordinates: [37.984, 23.728]
+  catalog:
+    km: "KM# 151"
+    numista: 550
+  specs:
+    composition: "Copper (99.9% Cu)"
+    metalCategory: "Copper"
+    weightGrams: 3.75
+    diameterMm: 21.0
+    thicknessMm: 1.48
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "Μαντώ Μαυρογένους"
+    obverseTranslation: "Manto Mavrogenous"
+    reverse: "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 2 ΔΡΑΧΜΕΣ · 1988"
+    reverseTranslation: "Hellenic Republic — 2 Drachmes — 1988 (cannon, anchor & ship's wheel)"
+  images:
+    obverse: "/images/coins/1988-greece-2-drachmes-mavrogenous-obv.webp"
+    reverse: "/images/coins/1988-greece-2-drachmes-mavrogenous-rev.webp"
+    obverseBump: "/images/coins/1988-greece-2-drachmes-mavrogenous-obv-bump.webp"
+    reverseBump: "/images/coins/1988-greece-2-drachmes-mavrogenous-rev-bump.webp"
+  accentColor: "#b8734b"
+  featured: false
+  historicalNotes: >
+    Introduced in 1988 alongside the Bouboulina 1 Drachmi to honor women heroes of the
+    Greek War of Independence. Manto Mavrogenous (1796–1848) spent her entire aristocratic
+    fortune outfitting ships and troops to defend Mykonos and the Aegean islands.
+  tags: ["Greece", "Mavrogenous", "War of Independence", "Copper", "Maritime"]
+
+- id: "1988-greece-50-drachmes-homer"
+  title: "50 Drachmes — Homer & Ancient Ship"
+  country: "Greece"
+  historicalEntity: "Third Hellenic Republic"
+  region: "Europe"
+  year: 1988
+  yearDisplay: "1988"
+  era: "Late 20th Century"
+  denomination: "50 Drachmes"
+  currency: "Greek Drachma"
+  ruler: "Third Hellenic Republic"
+  mint: "Bank of Greece Mint, Athens"
+  coordinates: [37.984, 23.728]
+  catalog:
+    km: "KM# 147"
+    numista: 562
+  specs:
+    composition: "Aluminium-Nickel Bronze (92% Cu, 6% Al, 2% Ni)"
+    metalCategory: "Brass"
+    weightGrams: 9.0
+    diameterMm: 27.5
+    thicknessMm: 2.25
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ΟΜΗΡΟΣ"
+    obverseTranslation: "Homer"
+    reverse: "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 50 ΔΡΑΧΜΕΣ · 1988"
+    reverseTranslation: "Hellenic Republic — 50 Drachmes — 1988"
+  images:
+    obverse: "/images/coins/1988-greece-50-drachmes-homer-obv.webp"
+    reverse: "/images/coins/1988-greece-50-drachmes-homer-rev.webp"
+    obverseBump: "/images/coins/1988-greece-50-drachmes-homer-obv-bump.webp"
+    reverseBump: "/images/coins/1988-greece-50-drachmes-homer-rev-bump.webp"
+  accentColor: "#cfa855"
+  featured: true
+  historicalNotes: >
+    Substantial golden-toned aluminium-bronze 50 Drachmes coin pairing a Hellenistic-style
+    portrait of the epic poet Homer (author of the Iliad and the Odyssey) with an ancient
+    Greek oared galley under sail. Circulated across Greece until the adoption of the Euro in 2002.
+  tags: ["Greece", "Homer", "Odyssey", "Maritime", "Bronze"]
+
+- id: "2007-ghana-50-pesewas"
+  title: "50 Pesewas — Market Woman"
+  country: "Ghana"
+  historicalEntity: "Republic of Ghana"
+  region: "Africa"
+  year: 2007
+  yearDisplay: "2007"
+  era: "21st Century"
+  denomination: "50 Pesewas"
+  currency: "Ghanaian Cedi (GHS)"
+  ruler: "Republic of Ghana (Bank of Ghana)"
+  mint: "Royal Mint, Llantrisant (struck for Ghana)"
+  coordinates: [5.604, -0.187]
+  catalog:
+    km: "KM# 41"
+    numista: 6996
+  specs:
+    composition: "Nickel-Plated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 6.15
+    diameterMm: 26.45
+    thicknessMm: 1.69
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "GHANA · FREEDOM AND JUSTICE · 2007"
+    obverseTranslation: "National Coat of Arms of Ghana (Black Star & twin eagles)"
+    reverse: "50 PESEWAS"
+    reverseTranslation: "Portrait of Rebecca Naa Dedei Aryeetey (renowned Ghanaian market woman & independence activist)"
+  images:
+    obverse: "/images/coins/2007-ghana-50-pesewas-obv.webp"
+    reverse: "/images/coins/2007-ghana-50-pesewas-rev.webp"
+    obverseBump: "/images/coins/2007-ghana-50-pesewas-obv-bump.webp"
+    reverseBump: "/images/coins/2007-ghana-50-pesewas-rev-bump.webp"
+  accentColor: "#a2aab3"
+  featured: true
+  historicalNotes: >
+    Issued in 2007 during Ghana's landmark currency redenomination (10,000 old cedis = 1 new
+    Ghana cedi) and the nation's 50th anniversary of independence. The reverse honors Rebecca
+    Naa Dedei Aryeetey ("Ashikishan"), an influential Accra flour trader and market leader who
+    helped finance Ghana's independence movement.
+  tags: ["Ghana", "West Africa", "2007 Redenomination", "Market Woman"]

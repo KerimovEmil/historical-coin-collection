@@ -19,6 +19,7 @@ const METAL_PRESETS: Record<string, { color: number; metalness: number; roughnes
   Bronze: { color: 0xa67c52, metalness: 0.66, roughness: 0.38 },
   Nickel: { color: 0xc9cdd3, metalness: 0.72, roughness: 0.3 },
   Brass: { color: 0xd1b25a, metalness: 0.74, roughness: 0.3 },
+  Aluminium: { color: 0xe2e5e9, metalness: 0.68, roughness: 0.34 },
   'Bi-metallic': { color: 0xd2c48c, metalness: 0.74, roughness: 0.3 },
   Other: { color: 0xb8b5ad, metalness: 0.65, roughness: 0.35 },
 };

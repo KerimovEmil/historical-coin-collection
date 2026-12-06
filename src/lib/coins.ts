@@ -26,7 +26,7 @@ export const CoinSchema = z.object({
     .optional(),
   specs: z.object({
     composition: z.string().min(1),
-    metalCategory: z.enum(['Gold', 'Silver', 'Copper', 'Bronze', 'Nickel', 'Brass', 'Bi-metallic', 'Other']),
+    metalCategory: z.enum(['Gold', 'Silver', 'Copper', 'Bronze', 'Nickel', 'Brass', 'Aluminium', 'Bi-metallic', 'Other']),
     weightGrams: z.number().positive(),
     diameterMm: z.number().positive(),
     thicknessMm: z.number().positive().default(2.0),
