@@ -204,11 +204,14 @@ export class CoinStage {
       tex.colorSpace = THREE.SRGBColorSpace;
       tex.anisotropy = Math.min(8, this.renderer.capabilities.getMaxAnisotropy());
       tex.center.set(0.5, 0.5);
-      // Align cylinder caps upright when cylinder is rotated +PI/2 around X
+      // CylinderGeometry cap UVs map u=cos(theta), v=±sin(theta), which puts the top of
+      // the texture at +X (90° CW) once the cylinder is rotated +PI/2 around X.
+      // Rotating UVs by +PI/2 aligns both obverse and reverse upright.
+      const baseRotation = Math.PI / 2;
       if (isReverse) {
-        tex.rotation = config.alignment === 'coin' ? Math.PI : 0;
+        tex.rotation = config.alignment === 'coin' ? baseRotation + Math.PI : baseRotation;
       } else {
-        tex.rotation = 0;
+        tex.rotation = baseRotation;
       }
       return tex;
     };
