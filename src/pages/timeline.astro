@@ -5,6 +5,7 @@ import {
   MACRO_REGIONS,
   TIME_PERIODS,
   getTimePeriod,
+  isMiscellaneous,
   normalizeCountry,
   normalizeMacroRegion,
 } from '../lib/taxonomy';
@@ -52,6 +53,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
           <option value="coin">Coins</option>
           <option value="banknote">Banknotes</option>
           <option value="bond">Bonds</option>
+          <option value="misc">Miscellaneous / Exonumia</option>
         </select>
         <select id="tl-metal" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
           <option value="">All Metals</option>
@@ -140,6 +142,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
                     data-search={`${coin.title} ${normCountry} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.era} ${coin.tags.join(' ')}`.toLowerCase()}
                     data-region={macroRegion}
                     data-type={coin.itemType || 'coin'}
+                    data-misc={String(isMiscellaneous(coin))}
                     data-metal={coin.specs.metalCategory}
                   >
                     <!-- Timeline Dot -->
@@ -236,7 +239,8 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
       items.forEach((el) => {
         const matchQ = !q || (el.getAttribute('data-search') || '').includes(q);
         const matchR = !region || el.getAttribute('data-region') === region;
-        const matchT = !type || el.getAttribute('data-type') === type;
+        const matchT =
+          !type || (type === 'misc' ? el.getAttribute('data-misc') === 'true' : el.getAttribute('data-type') === type);
         const matchM = !metal || el.getAttribute('data-metal') === metal;
         const show = matchQ && matchR && matchT && matchM;
         el.classList.toggle('hidden', !show);

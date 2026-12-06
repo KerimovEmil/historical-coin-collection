@@ -179,7 +179,29 @@ export function isVanishedState(coin: Coin): boolean {
   return VANISHED_ENTITY_KEYWORDS.some((kw) => hay.includes(kw));
 }
 
+export function isMiscellaneous(coin: Coin): boolean {
+  const hay = `${coin.country} ${coin.region} ${coin.title} ${coin.era} ${coin.tags.join(' ')}`.toLowerCase();
+  return (
+    hay.includes('exonumia') ||
+    hay.includes('special issue') ||
+    hay.includes('token') ||
+    hay.includes('medallion') ||
+    hay.includes('scrip') ||
+    hay.includes('bitcoin') ||
+    hay.includes('maccoin') ||
+    hay.includes('pokémon') ||
+    hay.includes('pokemon') ||
+    hay.includes('casino')
+  );
+}
+
 export const CURATED_THEMES: CuratedTheme[] = [
+  {
+    id: 'miscellaneous-exonumia',
+    title: 'Miscellaneous, Tokens & Exonumia',
+    subtitle: 'Non-circulating tokens, medallions, commercial scrip, and collectibles — from physical Bitcoin and Pokémon coins to MacCoins and casino tokens.',
+    match: (c) => isMiscellaneous(c),
+  },
   {
     id: 'vanished-states',
     title: 'Vanished States & Historical Empires',
@@ -387,6 +409,7 @@ export interface ClientSpecimen {
   historicalNotes: string;
   tags: string[];
   isVanished: boolean;
+  isMisc: boolean;
 }
 
 export function toClientSpecimen(coin: Coin): ClientSpecimen {
@@ -422,5 +445,6 @@ export function toClientSpecimen(coin: Coin): ClientSpecimen {
     historicalNotes: coin.historicalNotes,
     tags: Array.from(new Set(coin.tags.map(normalizeTag))),
     isVanished: isVanishedState(coin),
+    isMisc: isMiscellaneous(coin),
   };
 }

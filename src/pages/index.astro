@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CoinViewer3D from '../components/CoinViewer3D.astro';
 import { getAllCoins, getCollectionStats, withBase } from '../lib/coins';
-import { MACRO_REGIONS, normalizeCountry, normalizeMacroRegion } from '../lib/taxonomy';
+import { MACRO_REGIONS, isMiscellaneous, normalizeCountry, normalizeMacroRegion } from '../lib/taxonomy';
 
 const coins = getAllCoins();
 const stats = getCollectionStats(coins);
@@ -223,6 +223,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
           <option value="coin">Coins</option>
           <option value="banknote">Banknotes</option>
           <option value="bond">Bonds</option>
+          <option value="misc">Miscellaneous / Exonumia</option>
         </select>
         <select id="filter-region" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
           <option value="">All Regions</option>
@@ -265,6 +266,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
             style="background-color: var(--bg-elevated);"
             data-search={`${coin.title} ${normCountry} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.region} ${coin.tags.join(' ')}`.toLowerCase()}
             data-type={coin.itemType || 'coin'}
+            data-misc={String(isMiscellaneous(coin))}
             data-region={macroRegion}
             data-country={normCountry}
             data-metal={coin.specs.metalCategory}
@@ -346,6 +348,7 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
                 class="coin-row hairline-b hover:opacity-80 transition-opacity"
                 data-search={`${coin.title} ${normCountry} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.region} ${coin.tags.join(' ')}`.toLowerCase()}
                 data-type={coin.itemType || 'coin'}
+                data-misc={String(isMiscellaneous(coin))}
                 data-region={macroRegion}
                 data-country={normCountry}
                 data-metal={coin.specs.metalCategory}
@@ -522,7 +525,9 @@ const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort
       let visible = 0;
       const matches = (el) => {
         const matchQ = !q || (el.getAttribute('data-search') || '').includes(q);
-        const matchT = !itemType || el.getAttribute('data-type') === itemType;
+        const matchT =
+          !itemType ||
+          (itemType === 'misc' ? el.getAttribute('data-misc') === 'true' : el.getAttribute('data-type') === itemType);
         const matchR = !region || el.getAttribute('data-region') === region;
         const matchC = !country || el.getAttribute('data-country') === country;
         const matchM = !metal || el.getAttribute('data-metal') === metal;

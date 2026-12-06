@@ -206,7 +206,11 @@ export function initAtlasMap(specimens: ClientSpecimen[], catalogueBaseHref: str
     const era = eraSelect?.value || '';
     return specimens.filter((s) => {
       if (activeRegion !== 'ALL' && s.macroRegion !== activeRegion) return false;
-      if (itemType && s.itemType !== itemType) return false;
+      if (itemType === 'misc') {
+        if (!s.isMisc) return false;
+      } else if (itemType && s.itemType !== itemType) {
+        return false;
+      }
       if (metal && s.metalCategory !== metal) return false;
       if (era === 'pre-1970' && s.year >= 1970) return false;
       if (era === '1970-1989' && (s.year < 1970 || s.year > 1989)) return false;
