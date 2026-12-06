@@ -512,3 +512,718 @@
     Naa Dedei Aryeetey ("Ashikishan"), an influential Accra flour trader and market leader who
     helped finance Ghana's independence movement.
   tags: ["Ghana", "West Africa", "2007 Redenomination", "Market Woman"]
+
+- id: "1968-panama-5-centesimos-balboa"
+  title: "5 Centésimos de Balboa"
+  country: "Panama"
+  historicalEntity: "Republic of Panama"
+  region: "Americas"
+  year: 1968
+  yearDisplay: "1968"
+  era: "Mid 20th Century"
+  denomination: "5 Centésimos de Balboa"
+  currency: "Panamanian Balboa"
+  ruler: "Republic of Panama"
+  mint: "United States Mint (San Francisco / Philadelphia)"
+  coordinates: [8.983, -79.519]
+  catalog:
+    km: "KM# 23.2"
+    numista: 1083
+  specs:
+    composition: "Copper-Nickel (75% Cu, 25% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 5.0
+    diameterMm: 21.21
+    thicknessMm: 1.95
+    edge: "plain"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE PANAMA · 1968"
+    obverseTranslation: "Republic of Panama — 1968 (Coat of Arms with harpy eagle & nine stars)"
+    reverse: "CINCO CENTESIMOS DE BALBOA · 5"
+    reverseTranslation: "Five Centésimos of a Balboa"
+  images:
+    obverse: "/images/coins/1968-panama-5-centesimos-balboa-obv.webp"
+    reverse: "/images/coins/1968-panama-5-centesimos-balboa-rev.webp"
+    obverseBump: "/images/coins/1968-panama-5-centesimos-balboa-obv-bump.webp"
+    reverseBump: "/images/coins/1968-panama-5-centesimos-balboa-rev-bump.webp"
+  accentColor: "#9ca3ac"
+  featured: false
+  historicalNotes: >
+    Struck by the U.S. Mint to identical dimensions and alloy as the United States Jefferson
+    nickel (5.0 g, 21.21 mm) because the Panamanian Balboa has been pegged 1:1 to the U.S.
+    Dollar since 1904. The obverse displays Panama's coat of arms crowned by nine stars
+    representing the nine provinces of the time.
+  tags: ["Panama", "Central America", "Balboa", "Copper-Nickel"]
+
+- id: "1976-south-africa-20-cents-fouche"
+  title: "20 Cents — J.J. Fouché & King Protea"
+  country: "South Africa"
+  historicalEntity: "Republic of South Africa"
+  region: "Africa"
+  year: 1976
+  yearDisplay: "1976"
+  era: "Late 20th Century"
+  denomination: "20 Cents"
+  currency: "South African Rand"
+  ruler: "State President Jacobus Johannes Fouché"
+  mint: "South African Mint, Pretoria"
+  coordinates: [-25.747, 28.229]
+  catalog:
+    km: "KM# 95"
+    numista: 2882
+  specs:
+    composition: "Pure Nickel"
+    metalCategory: "Nickel"
+    weightGrams: 6.0
+    diameterMm: 24.2
+    thicknessMm: 1.84
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "SOUTH AFRICA · SUID-AFRIKA · 1976"
+    obverseTranslation: "Bilingual English & Afrikaans — Portrait of State President J.J. Fouché"
+    reverse: "20"
+    reverseTranslation: "20 Cents with national King Protea floral arrangement"
+  images:
+    obverse: "/images/coins/1976-south-africa-20-cents-fouche-obv.webp"
+    reverse: "/images/coins/1976-south-africa-20-cents-fouche-rev.webp"
+    obverseBump: "/images/coins/1976-south-africa-20-cents-fouche-obv-bump.webp"
+    reverseBump: "/images/coins/1976-south-africa-20-cents-fouche-rev-bump.webp"
+  accentColor: "#a4acb4"
+  featured: false
+  historicalNotes: >
+    Struck in pure nickel during the Apartheid era, featuring the outgoing State President
+    J.J. Fouché on the obverse with bilingual English/Afrikaans legends and South Africa's
+    national flower, the King Protea (Protea cynaroides), on the reverse.
+  tags: ["South Africa", "Nickel", "Protea", "20th Century"]
+
+- id: "1977-aruba-casablanca-casino-25c-token"
+  title: "25 Cents Gaming Token — Casablanca Casino"
+  country: "Aruba"
+  historicalEntity: "Aruba (Dutch Caribbean)"
+  region: "Americas"
+  year: 1977
+  yearDisplay: "Est. 1977 (c. 1980s–1990s)"
+  era: "Late 20th Century"
+  denomination: "25 Cents Token (Exonumia)"
+  currency: "Casino Gaming Token"
+  ruler: "Casablanca Casino, Palm Beach"
+  mint: "Private Token Mint"
+  coordinates: [12.568, -70.043]
+  specs:
+    composition: "Brass / Copper-Zinc Alloy"
+    metalCategory: "Brass"
+    weightGrams: 6.0
+    diameterMm: 24.3
+    thicknessMm: 1.8
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "CASABLANCA CASINO · 25¢ · SINCE 1977"
+    obverseTranslation: "Quarter-dollar slot machine gaming token from Casablanca Casino, Palm Beach, Aruba"
+    reverse: "Architectural illustration of the Palm Beach resort tower"
+  images:
+    obverse: "/images/coins/1977-aruba-casablanca-casino-25c-token-obv.webp"
+    reverse: "/images/coins/1977-aruba-casablanca-casino-25c-token-rev.webp"
+    obverseBump: "/images/coins/1977-aruba-casablanca-casino-25c-token-obv-bump.webp"
+    reverseBump: "/images/coins/1977-aruba-casablanca-casino-25c-token-rev-bump.webp"
+  accentColor: "#b89b6a"
+  featured: false
+  historicalNotes: >
+    Vintage Caribbean exonumia: a 25-cent slot machine token from the Casablanca Casino
+    at the Westin/Wyndham resort on Palm Beach, Aruba ("Since 1977"). Before casinos shifted
+    to ticket-in/ticket-out paper vouchers in the 2000s, brass gaming tokens like this were
+    struck specifically for quarter slot machines.
+  tags: ["Aruba", "Caribbean", "Exonumia", "Casino Token", "Brass"]
+
+- id: "1991-dominican-republic-1-peso-duarte"
+  title: "1 Peso — Juan Pablo Duarte"
+  country: "Dominican Republic"
+  historicalEntity: "Dominican Republic"
+  region: "Americas"
+  year: 1991
+  yearDisplay: "1991"
+  era: "Late 20th Century"
+  denomination: "1 Peso Oro"
+  currency: "Dominican Peso"
+  ruler: "Dominican Republic"
+  mint: "Royal Mint / Monnaie de Paris (struck for BCRD)"
+  coordinates: [18.486, -69.931]
+  catalog:
+    km: "KM# 80.1"
+    numista: 30825
+  specs:
+    composition: "Brass (Nickel-Brass)"
+    metalCategory: "Brass"
+    weightGrams: 6.5
+    diameterMm: 25.0
+    thicknessMm: 1.85
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "PADRE DE LA PATRIA · 1991"
+    obverseTranslation: "Father of the Nation — 1991 (portrait of Juan Pablo Duarte)"
+    reverse: "REPUBLICA DOMINICANA · 1 PESO"
+    reverseTranslation: "Dominican Republic — 1 Peso (National Coat of Arms)"
+  images:
+    obverse: "/images/coins/1991-dominican-republic-1-peso-duarte-obv.webp"
+    reverse: "/images/coins/1991-dominican-republic-1-peso-duarte-rev.webp"
+    obverseBump: "/images/coins/1991-dominican-republic-1-peso-duarte-obv-bump.webp"
+    reverseBump: "/images/coins/1991-dominican-republic-1-peso-duarte-rev-bump.webp"
+  accentColor: "#c9a653"
+  featured: false
+  historicalNotes: >
+    Distinctive 11-sided (hendecagonal) brass 1 Peso coin honoring Juan Pablo Duarte
+    (1813–1876), founder of La Trinitaria and principal architect of Dominican independence
+    in 1844. The multi-sided planchet made the 1 Peso easily recognizable by touch.
+  tags: ["Dominican Republic", "Caribbean", "Hendecagonal", "Duarte", "Brass"]
+
+- id: "1991-malaysia-10-sen-congkak"
+  title: "10 Sen — Congkak & Hibiscus"
+  country: "Malaysia"
+  historicalEntity: "Malaysia"
+  region: "Asia"
+  year: 1991
+  yearDisplay: "1991"
+  era: "Late 20th Century"
+  denomination: "10 Sen"
+  currency: "Malaysian Ringgit"
+  ruler: "Bank Negara Malaysia"
+  mint: "Kilang Wang (Royal Mint of Malaysia, Shah Alam)"
+  coordinates: [3.139, 101.687]
+  catalog:
+    km: "KM# 51"
+    numista: 1403
+  specs:
+    composition: "Copper-Nickel (75% Cu, 25% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 2.82
+    diameterMm: 19.4
+    thicknessMm: 1.38
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "BANK NEGARA MALAYSIA · 10 SEN · 1991"
+    obverseTranslation: "Central Bank of Malaysia — 10 Sen — 1991 (with Bunga Raya / Hibiscus)"
+    reverse: "Traditional carved Congkak board on a woven pandanus mat"
+  images:
+    obverse: "/images/coins/1991-malaysia-10-sen-congkak-obv.webp"
+    reverse: "/images/coins/1991-malaysia-10-sen-congkak-rev.webp"
+    obverseBump: "/images/coins/1991-malaysia-10-sen-congkak-obv-bump.webp"
+    reverseBump: "/images/coins/1991-malaysia-10-sen-congkak-rev-bump.webp"
+  accentColor: "#a0a8b0"
+  featured: false
+  historicalNotes: >
+    From Malaysia's beloved Second Series (1989–2011) celebrating traditional Malay cultural
+    artifacts. The reverse depicts a carved wooden Congkak board—a centuries-old Southeast
+    Asian mancala strategy game—paired with Malaysia's national flower, the hibiscus (Bunga Raya).
+  tags: ["Malaysia", "Southeast Asia", "Congkak", "Hibiscus"]
+
+- id: "1998-cuba-25-centavos-convertible-trinidad"
+  title: "25 Centavos Convertibles — Trinidad"
+  country: "Cuba"
+  historicalEntity: "Republic of Cuba"
+  region: "Americas"
+  year: 1998
+  yearDisplay: "1998"
+  era: "Late 20th Century"
+  denomination: "25 Centavos (CUC)"
+  currency: "Cuban Convertible Peso (CUC, Demonetized)"
+  ruler: "Banco Central de Cuba"
+  mint: "Empresa Cubana de Acuñaciones, Havana"
+  coordinates: [21.802, -79.984]
+  catalog:
+    km: "KM# 577"
+    numista: 1056
+  specs:
+    composition: "Nickel-Plated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 5.65
+    diameterMm: 23.0
+    thicknessMm: 1.9
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE CUBA · veinticinco centavos · 1998"
+    obverseTranslation: "Republic of Cuba — Twenty-Five Centavos — 1998"
+    reverse: "25¢ · TRINIDAD"
+    reverseTranslation: "25 Centavos — Bell tower of the Convento de San Francisco de Asís, Trinidad"
+  images:
+    obverse: "/images/coins/1998-cuba-25-centavos-convertible-trinidad-obv.webp"
+    reverse: "/images/coins/1998-cuba-25-centavos-convertible-trinidad-rev.webp"
+    obverseBump: "/images/coins/1998-cuba-25-centavos-convertible-trinidad-obv-bump.webp"
+    reverseBump: "/images/coins/1998-cuba-25-centavos-convertible-trinidad-rev-bump.webp"
+  accentColor: "#9aa3ad"
+  featured: false
+  historicalNotes: >
+    Part of Cuba's Convertible Peso (CUC) dual-currency series (1994–2021), launched during
+    the "Special Period" following the collapse of the Soviet Union as a hard-currency parallel
+    to the domestic Cuban Peso (CUP). Features an octagonal inner border and the colonial bell
+    tower of Trinidad. The CUC was formally demonetized in 2021.
+  tags: ["Cuba", "Caribbean", "CUC", "Demonetized", "Trinidad"]
+
+- id: "1994-cuba-50-centavos-convertible-habana"
+  title: "50 Centavos Convertibles — Havana Cathedral"
+  country: "Cuba"
+  historicalEntity: "Republic of Cuba"
+  region: "Americas"
+  year: 1994
+  yearDisplay: "1994"
+  era: "Late 20th Century"
+  denomination: "50 Centavos (CUC)"
+  currency: "Cuban Convertible Peso (CUC, Demonetized)"
+  ruler: "Banco Nacional de Cuba"
+  mint: "Empresa Cubana de Acuñaciones, Havana"
+  coordinates: [23.141, -82.352]
+  catalog:
+    km: "KM# 578"
+    numista: 2439
+  specs:
+    composition: "Nickel-Plated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 7.5
+    diameterMm: 25.0
+    thicknessMm: 2.1
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE CUBA · cincuenta centavos · 1994"
+    obverseTranslation: "Republic of Cuba — Fifty Centavos — 1994"
+    reverse: "50¢ · CATEDRAL DE LA HABANA"
+    reverseTranslation: "50 Centavos — Baroque façade of the Cathedral of Havana"
+  images:
+    obverse: "/images/coins/1994-cuba-50-centavos-convertible-habana-obv.webp"
+    reverse: "/images/coins/1994-cuba-50-centavos-convertible-habana-rev.webp"
+    obverseBump: "/images/coins/1994-cuba-50-centavos-convertible-habana-obv-bump.webp"
+    reverseBump: "/images/coins/1994-cuba-50-centavos-convertible-habana-rev-bump.webp"
+  accentColor: "#9aa3ad"
+  featured: false
+  historicalNotes: >
+    Inaugural 1994 issue of the 50 Centavos Convertible Peso, showcasing the 18th-century
+    Baroque façade of the Catedral de San Cristóbal de La Habana. All CUC coins carried an
+    octagonal inner frame to distinguish them immediately from regular CUP coinage.
+  tags: ["Cuba", "Caribbean", "CUC", "Demonetized", "Havana"]
+
+- id: "2000-cuba-5-centavos-convertible-casa-colonial"
+  title: "5 Centavos Convertibles — Casa Colonial"
+  country: "Cuba"
+  historicalEntity: "Republic of Cuba"
+  region: "Americas"
+  year: 2000
+  yearDisplay: "2000"
+  era: "21st Century"
+  denomination: "5 Centavos (CUC)"
+  currency: "Cuban Convertible Peso (CUC, Demonetized)"
+  ruler: "Banco Central de Cuba"
+  mint: "Empresa Cubana de Acuñaciones, Havana"
+  coordinates: [23.136, -82.359]
+  catalog:
+    km: "KM# 575"
+    numista: 960
+  specs:
+    composition: "Nickel-Plated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 2.65
+    diameterMm: 18.0
+    thicknessMm: 1.5
+    edge: "plain"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE CUBA · cinco centavos · 2000"
+    obverseTranslation: "Republic of Cuba — Five Centavos — 2000"
+    reverse: "5¢ · CASA COLONIAL"
+    reverseTranslation: "5 Centavos — Traditional Cuban Colonial House"
+  images:
+    obverse: "/images/coins/2000-cuba-5-centavos-convertible-casa-colonial-obv.webp"
+    reverse: "/images/coins/2000-cuba-5-centavos-convertible-casa-colonial-rev.webp"
+    obverseBump: "/images/coins/2000-cuba-5-centavos-convertible-casa-colonial-obv-bump.webp"
+    reverseBump: "/images/coins/2000-cuba-5-centavos-convertible-casa-colonial-rev-bump.webp"
+  accentColor: "#9aa3ad"
+  featured: false
+  historicalNotes: >
+    Smallest circulating coin of the Cuban Convertible Peso (CUC) dual-currency era
+    (1994–2021), depicting a traditional tile-roofed Spanish colonial townhouse with
+    wooden louvered shutters.
+  tags: ["Cuba", "Caribbean", "CUC", "Demonetized", "Architecture"]
+
+- id: "2000-cuba-10-centavos-convertible-castillo"
+  title: "10 Centavos Convertibles — Castillo de la Fuerza"
+  country: "Cuba"
+  historicalEntity: "Republic of Cuba"
+  region: "Americas"
+  year: 2000
+  yearDisplay: "2000"
+  era: "21st Century"
+  denomination: "10 Centavos (CUC)"
+  currency: "Cuban Convertible Peso (CUC, Demonetized)"
+  ruler: "Banco Central de Cuba"
+  mint: "Empresa Cubana de Acuñaciones, Havana"
+  coordinates: [23.141, -82.349]
+  catalog:
+    km: "KM# 576"
+    numista: 1054
+  specs:
+    composition: "Nickel-Plated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 4.0
+    diameterMm: 20.0
+    thicknessMm: 1.7
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE CUBA · diez centavos · 2000"
+    obverseTranslation: "Republic of Cuba — Ten Centavos — 2000"
+    reverse: "10¢ · CASTILLO DE LA FUERZA"
+    reverseTranslation: "10 Centavos — Castillo de la Real Fuerza fortress, Havana"
+  images:
+    obverse: "/images/coins/2000-cuba-10-centavos-convertible-castillo-obv.webp"
+    reverse: "/images/coins/2000-cuba-10-centavos-convertible-castillo-rev.webp"
+    obverseBump: "/images/coins/2000-cuba-10-centavos-convertible-castillo-obv-bump.webp"
+    reverseBump: "/images/coins/2000-cuba-10-centavos-convertible-castillo-rev-bump.webp"
+  accentColor: "#9aa3ad"
+  featured: false
+  historicalNotes: >
+    Depicts Havana's Castillo de la Real Fuerza (built 1558–1577), the oldest surviving
+    stone fortress in the Americas, topped by La Giraldilla weathervane. Part of Cuba's
+    now-retired Convertible Peso (CUC) series.
+  tags: ["Cuba", "Caribbean", "CUC", "Demonetized", "Fortress"]
+
+- id: "2001-australia-5-cents-echidna"
+  title: "5 Cents — Queen Elizabeth II & Echidna"
+  country: "Australia"
+  historicalEntity: "Commonwealth of Australia"
+  region: "Oceania"
+  year: 2001
+  yearDisplay: "2001"
+  era: "21st Century"
+  denomination: "5 Cents"
+  currency: "Australian Dollar"
+  ruler: "Queen Elizabeth II"
+  mint: "Royal Australian Mint, Canberra"
+  coordinates: [-35.281, 149.13]
+  catalog:
+    km: "KM# 401"
+    numista: 1244
+  specs:
+    composition: "Copper-Nickel (75% Cu, 25% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 2.83
+    diameterMm: 19.41
+    thicknessMm: 1.3
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ELIZABETH II · AUSTRALIA 2001"
+    obverseTranslation: "Ian Rank-Broadley portrait of Queen Elizabeth II (1998–2019 series)"
+    reverse: "5"
+    reverseTranslation: "Short-beaked Echidna curled in defense (designed by Stuart Devlin)"
+  images:
+    obverse: "/images/coins/2001-australia-5-cents-echidna-obv.webp"
+    reverse: "/images/coins/2001-australia-5-cents-echidna-rev.webp"
+    obverseBump: "/images/coins/2001-australia-5-cents-echidna-obv-bump.webp"
+    reverseBump: "/images/coins/2001-australia-5-cents-echidna-rev-bump.webp"
+  accentColor: "#a2aab2"
+  featured: false
+  historicalNotes: >
+    Australia's smallest circulating coin since 1992, featuring Stuart Devlin's iconic
+    1966 decimal-currency design of a short-beaked echidna (one of the world's only
+    egg-laying mammals) curling into a defensive ball around the numeral 5.
+  tags: ["Australia", "Oceania", "Echidna", "Elizabeth II"]
+
+- id: "2004-south-africa-1-rand-springbok"
+  title: "1 Rand — Springbok (Xhosa & Zulu Legends)"
+  country: "South Africa"
+  historicalEntity: "Republic of South Africa"
+  region: "Africa"
+  year: 2004
+  yearDisplay: "2004"
+  era: "21st Century"
+  denomination: "1 Rand"
+  currency: "South African Rand"
+  ruler: "Republic of South Africa"
+  mint: "South African Mint, Centurion"
+  coordinates: [-25.86, 28.189]
+  catalog:
+    km: "KM# 333"
+    numista: 2886
+  specs:
+    composition: "Nickel-Plated Copper"
+    metalCategory: "Nickel"
+    weightGrams: 4.0
+    diameterMm: 20.0
+    thicknessMm: 1.8
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "uMzantsi Afrika · iNingizimu Afrika · 2004 · !KE E: /XARRA //KE"
+    obverseTranslation: "South Africa in Xhosa & Zulu — National Coat of Arms with /Xam motto 'Diverse people unite'"
+    reverse: "1 RAND · SOLI DEO GLORIA"
+    reverseTranslation: "1 Rand — Glory to God Alone (leaping Springbok)"
+  images:
+    obverse: "/images/coins/2004-south-africa-1-rand-springbok-obv.webp"
+    reverse: "/images/coins/2004-south-africa-1-rand-springbok-rev.webp"
+    obverseBump: "/images/coins/2004-south-africa-1-rand-springbok-obv-bump.webp"
+    reverseBump: "/images/coins/2004-south-africa-1-rand-springbok-rev-bump.webp"
+  accentColor: "#a4acb4"
+  featured: true
+  historicalNotes: >
+    A striking contrast to the 1976 Apartheid-era 20 Cents in this same collection:
+    introduced with South Africa's post-Apartheid coat of arms (2000), the 1 Rand rotates
+    across the country's 11 official languages—this 2004 issue pairs isiXhosa ("uMzantsi Afrika")
+    and isiZulu ("iNingizimu Afrika") alongside the classic leaping springbok.
+  tags: ["South Africa", "Springbok", "Post-Apartheid", "Xhosa", "Zulu"]
+
+- id: "2007-costa-rica-25-colones"
+  title: "25 Colones — Coat of Arms & Braille"
+  country: "Costa Rica"
+  historicalEntity: "Republic of Costa Rica"
+  region: "Americas"
+  year: 2007
+  yearDisplay: "2007"
+  era: "21st Century"
+  denomination: "25 Colones"
+  currency: "Costa Rican Colón"
+  ruler: "Banco Central de Costa Rica"
+  mint: "Royal Canadian Mint / Casa de Moneda (struck for BCCR)"
+  coordinates: [9.928, -84.091]
+  catalog:
+    km: "KM# 229c"
+    numista: 69045
+  specs:
+    composition: "Brass-Plated Steel"
+    metalCategory: "Brass"
+    weightGrams: 7.0
+    diameterMm: 25.5
+    thicknessMm: 2.0
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE COSTA RICA · 2007"
+    obverseTranslation: "Republic of Costa Rica — 2007 (Coat of Arms with three volcanoes & two oceans)"
+    reverse: "25 COLONES · B.C.C.R."
+    reverseTranslation: "25 Colones — Central Bank of Costa Rica (with raised Braille dots)"
+  images:
+    obverse: "/images/coins/2007-costa-rica-25-colones-obv.webp"
+    reverse: "/images/coins/2007-costa-rica-25-colones-rev.webp"
+    obverseBump: "/images/coins/2007-costa-rica-25-colones-obv-bump.webp"
+    reverseBump: "/images/coins/2007-costa-rica-25-colones-rev-bump.webp"
+  accentColor: "#c4965a"
+  featured: false
+  historicalNotes: >
+    Features Costa Rica's volcanic coat of arms framed by seven stars (for the seven
+    provinces) on the obverse, and raised tactile Braille dots beneath the denomination
+    on the reverse to aid visually impaired citizens.
+  tags: ["Costa Rica", "Central America", "Braille", "Brass"]
+
+- id: "2008-croatia-2-kune-tuna"
+  title: "2 Kune — Atlantic Bluefin Tuna"
+  country: "Croatia"
+  historicalEntity: "Republic of Croatia"
+  region: "Europe"
+  year: 2008
+  yearDisplay: "2008"
+  era: "21st Century"
+  denomination: "2 Kune"
+  currency: "Croatian Kuna (Demonetized — Euro adopted 2023)"
+  ruler: "Croatian National Bank"
+  mint: "Croatian Mint (Hrvatska kovnica novca), Sveta Nedelja"
+  coordinates: [45.815, 15.982]
+  catalog:
+    km: "KM# 21"
+    numista: 491
+  specs:
+    composition: "Nickel-Brass (65% Cu, 23.2% Zn, 11.8% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 6.2
+    diameterMm: 24.5
+    thicknessMm: 1.73
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "REPUBLIKA HRVATSKA · 2 KUNE"
+    obverseTranslation: "Republic of Croatia — 2 Kune (running marten, Croatian 'kuna')"
+    reverse: "THUNNUS THYNNUS · 2008"
+    reverseTranslation: "Atlantic Bluefin Tuna (Latin binomial used on even-numbered years)"
+  images:
+    obverse: "/images/coins/2008-croatia-2-kune-tuna-obv.webp"
+    reverse: "/images/coins/2008-croatia-2-kune-tuna-rev.webp"
+    obverseBump: "/images/coins/2008-croatia-2-kune-tuna-obv-bump.webp"
+    reverseBump: "/images/coins/2008-croatia-2-kune-tuna-rev-bump.webp"
+  accentColor: "#a8b0b8"
+  featured: false
+  historicalNotes: >
+    Now-demonetized Croatian Kuna (replaced by the Euro on January 1, 2023). Croatia's
+    wildlife coinage followed a clever convention: odd-numbered years carried the Croatian
+    name ("TUNJ"), while even-numbered years like this 2008 specimen used the Latin
+    scientific name ("THUNNUS THYNNUS").
+  tags: ["Croatia", "Europe", "Kuna", "Demonetized", "Wildlife"]
+
+- id: "2008-usa-1-dollar-martin-van-buren"
+  title: "1 Dollar — Martin Van Buren (8th President)"
+  country: "United States"
+  historicalEntity: "United States of America"
+  region: "Americas"
+  year: 2008
+  yearDisplay: "2008"
+  era: "21st Century"
+  denomination: "1 Dollar"
+  currency: "United States Dollar"
+  ruler: "Presidential $1 Coin Program"
+  mint: "United States Mint (Philadelphia / Denver)"
+  coordinates: [39.953, -75.15]
+  catalog:
+    km: "KM# 422"
+    numista: 5718
+  specs:
+    composition: "Manganese-Brass Clad Copper"
+    metalCategory: "Brass"
+    weightGrams: 8.1
+    diameterMm: 26.49
+    thicknessMm: 2.0
+    edge: "lettered"
+    alignment: "coin"
+  inscriptions:
+    obverse: "MARTIN VAN BUREN · 8th PRESIDENT 1837–1841"
+    obverseTranslation: "Portrait of Martin Van Buren, first U.S. president born a U.S. citizen"
+    reverse: "UNITED STATES OF AMERICA · $1"
+    reverseTranslation: "Statue of Liberty (engraver Don Everhart); date & E PLURIBUS UNUM incused on edge"
+  images:
+    obverse: "/images/coins/2008-usa-1-dollar-martin-van-buren-obv.webp"
+    reverse: "/images/coins/2008-usa-1-dollar-martin-van-buren-rev.webp"
+    obverseBump: "/images/coins/2008-usa-1-dollar-martin-van-buren-obv-bump.webp"
+    reverseBump: "/images/coins/2008-usa-1-dollar-martin-van-buren-rev-bump.webp"
+  accentColor: "#c89d54"
+  featured: false
+  historicalNotes: >
+    Part of the U.S. Presidential $1 Coin series (2007–2016), honoring Martin Van Buren
+    (1782–1862), the 8th President and the first born after American independence—as well as
+    the only U.S. president whose native language was Dutch rather than English. The mint year
+    and motto "E PLURIBUS UNUM" are incused directly into the coin's edge.
+  tags: ["United States", "Presidential Dollar", "Martin Van Buren", "Brass"]
+
+- id: "2012-malawi-5-kwacha-heron"
+  title: "5 Kwacha — Heron (Heptagonal)"
+  country: "Malawi"
+  historicalEntity: "Republic of Malawi"
+  region: "Africa"
+  year: 2012
+  yearDisplay: "2012"
+  era: "21st Century"
+  denomination: "5 Kwacha"
+  currency: "Malawian Kwacha"
+  ruler: "Reserve Bank of Malawi"
+  mint: "Royal Mint, Llantrisant (struck for Malawi)"
+  coordinates: [-13.963, 33.774]
+  catalog:
+    km: "KM# 213"
+    numista: 42402
+  specs:
+    composition: "Stainless Steel Clad Iron"
+    metalCategory: "Nickel"
+    weightGrams: 4.4
+    diameterMm: 22.0
+    thicknessMm: 1.7
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "MALAWI · UNITY AND FREEDOM"
+    obverseTranslation: "Coat of Arms of Malawi supported by lion and leopard"
+    reverse: "2012 · 5 KWACHA"
+    reverseTranslation: "5 Kwacha — Heron standing among Lake Malawi reeds"
+  images:
+    obverse: "/images/coins/2012-malawi-5-kwacha-heron-obv.webp"
+    reverse: "/images/coins/2012-malawi-5-kwacha-heron-rev.webp"
+    obverseBump: "/images/coins/2012-malawi-5-kwacha-heron-obv-bump.webp"
+    reverseBump: "/images/coins/2012-malawi-5-kwacha-heron-rev-bump.webp"
+  accentColor: "#a2aab2"
+  featured: false
+  historicalNotes: >
+    Distinctive 7-sided (equilateral curve heptagon) coin introduced in 2012 by the Reserve
+    Bank of Malawi. Its reverse celebrates the birdlife of Lake Malawi with a heron poised
+    among lakeside reeds.
+  tags: ["Malawi", "Africa", "Heptagonal", "Wildlife"]
+
+- id: "2013-malawi-10-kwacha-elephant"
+  title: "10 Kwacha — African Elephant & Calf"
+  country: "Malawi"
+  historicalEntity: "Republic of Malawi"
+  region: "Africa"
+  year: 2013
+  yearDisplay: "2013"
+  era: "21st Century"
+  denomination: "10 Kwacha"
+  currency: "Malawian Kwacha"
+  ruler: "Reserve Bank of Malawi"
+  mint: "Royal Mint, Llantrisant (struck for Malawi)"
+  coordinates: [-13.963, 33.774]
+  catalog:
+    km: "KM# 214"
+    numista: 42404
+  specs:
+    composition: "Stainless Steel Clad Iron"
+    metalCategory: "Nickel"
+    weightGrams: 5.66
+    diameterMm: 22.0
+    thicknessMm: 2.0
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "MALAWI · UNITY AND FREEDOM"
+    obverseTranslation: "Coat of Arms of Malawi supported by lion and leopard"
+    reverse: "2013 · 10 KWACHA"
+    reverseTranslation: "10 Kwacha — African elephant walking with its calf"
+  images:
+    obverse: "/images/coins/2013-malawi-10-kwacha-elephant-obv.webp"
+    reverse: "/images/coins/2013-malawi-10-kwacha-elephant-rev.webp"
+    obverseBump: "/images/coins/2013-malawi-10-kwacha-elephant-obv-bump.webp"
+    reverseBump: "/images/coins/2013-malawi-10-kwacha-elephant-rev-bump.webp"
+  accentColor: "#a2aab2"
+  featured: true
+  historicalNotes: >
+    Struck for the Reserve Bank of Malawi as part of its wildlife series, depicting an
+    African bush elephant and calf—an emblem of conservation efforts in Malawi's Liwonde
+    National Park and Majete Wildlife Reserve.
+  tags: ["Malawi", "Africa", "Elephant", "Wildlife"]
+
+- id: "2017-cuba-1-peso-convertible-guama"
+  title: "1 Peso Convertible — Guamá"
+  country: "Cuba"
+  historicalEntity: "Republic of Cuba"
+  region: "Americas"
+  year: 2017
+  yearDisplay: "2017"
+  era: "21st Century"
+  denomination: "1 Peso (CUC)"
+  currency: "Cuban Convertible Peso (CUC, Demonetized)"
+  ruler: "Banco Central de Cuba"
+  mint: "Empresa Cubana de Acuñaciones, Havana"
+  coordinates: [22.333, -81.147]
+  catalog:
+    km: "KM# 579"
+    numista: 2604
+  specs:
+    composition: "Nickel-Plated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 8.5
+    diameterMm: 27.0
+    thicknessMm: 2.1
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE CUBA · un peso · 2017"
+    obverseTranslation: "Republic of Cuba — One Peso — 2017"
+    reverse: "1$ · GUAMÁ"
+    reverseTranslation: "1 Peso — Stilt cabins of the Guamá tourist village on Laguna del Tesoro"
+  images:
+    obverse: "/images/coins/2017-cuba-1-peso-convertible-guama-obv.webp"
+    reverse: "/images/coins/2017-cuba-1-peso-convertible-guama-rev.webp"
+    obverseBump: "/images/coins/2017-cuba-1-peso-convertible-guama-obv-bump.webp"
+    reverseBump: "/images/coins/2017-cuba-1-peso-convertible-guama-rev-bump.webp"
+  accentColor: "#9aa3ad"
+  featured: false
+  historicalNotes: >
+    Highest regular circulating denomination of the Cuban Convertible Peso (CUC), struck
+    near the end of the dual-currency era before the CUC was retired in 2021. The reverse
+    shows the thatched stilt houses of Guamá in the Zapata Swamp (Matanzas province).
+  tags: ["Cuba", "Caribbean", "CUC", "Demonetized", "Guama"]
