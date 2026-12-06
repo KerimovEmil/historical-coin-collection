@@ -1227,3 +1227,854 @@
     near the end of the dual-currency era before the CUC was retired in 2021. The reverse
     shows the thatched stilt houses of Guamá in the Zapata Swamp (Matanzas province).
   tags: ["Cuba", "Caribbean", "CUC", "Demonetized", "Guama"]
+
+- id: "1943-usa-1-cent-steel-wheat"
+  title: "1 Cent — WWII Wartime Steel Lincoln Cent"
+  country: "United States"
+  historicalEntity: "United States of America"
+  region: "Americas"
+  year: 1943
+  yearDisplay: "1943"
+  era: "Mid 20th Century"
+  denomination: "1 Cent"
+  currency: "United States Dollar"
+  ruler: "United States Mint (WWII Emergency Issue)"
+  mint: "United States Mint, Philadelphia"
+  coordinates: [39.953, -75.15]
+  catalog:
+    km: "KM# 132a"
+    numista: 3173
+  specs:
+    composition: "Zinc-Coated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 2.7
+    diameterMm: 19.05
+    thicknessMm: 1.52
+    edge: "plain"
+    alignment: "coin"
+  inscriptions:
+    obverse: "IN GOD WE TRUST · LIBERTY · 1943"
+    obverseTranslation: "Victor David Brenner's portrait of Abraham Lincoln"
+    reverse: "E PLURIBUS UNUM · ONE CENT · UNITED STATES OF AMERICA"
+    reverseTranslation: "Out of Many, One — Lincoln Wheat Ears design"
+  images:
+    obverse: "/images/coins/1943-usa-1-cent-steel-wheat-obv.webp"
+    reverse: "/images/coins/1943-usa-1-cent-steel-wheat-rev.webp"
+    obverseBump: "/images/coins/1943-usa-1-cent-steel-wheat-obv-bump.webp"
+    reverseBump: "/images/coins/1943-usa-1-cent-steel-wheat-rev-bump.webp"
+  accentColor: "#9a6c50"
+  featured: true
+  historicalNotes: >
+    One of the most famous emergency wartime coins in American history. For a single year
+    during World War II (1943), copper was diverted to artillery shell casings and military
+    wiring, forcing the U.S. Mint to strike Lincoln cents in zinc-coated low-carbon steel.
+    Because the thin zinc plating quickly wore through in circulation, steel cents developed
+    distinctive iron rust patina like this specimen.
+  tags: ["United States", "WWII", "Steel Cent", "Wheat Penny", "One-Year Type"]
+
+- id: "1948-saint-pierre-et-miquelon-2-francs"
+  title: "2 Francs — Saint-Pierre et Miquelon"
+  country: "Saint-Pierre and Miquelon"
+  historicalEntity: "French Union (Overseas Territory of France)"
+  region: "Americas"
+  year: 1948
+  yearDisplay: "1948"
+  era: "Mid 20th Century"
+  denomination: "2 Francs"
+  currency: "Saint-Pierre and Miquelon Franc (CFA Franc)"
+  ruler: "French Fourth Republic (Union Française)"
+  mint: "Monnaie de Paris (Paris Mint)"
+  coordinates: [46.778, -56.177]
+  catalog:
+    km: "KM# 2"
+    numista: 4331
+  specs:
+    composition: "Aluminium"
+    metalCategory: "Aluminium"
+    weightGrams: 2.14
+    diameterMm: 26.95
+    thicknessMm: 2.0
+    edge: "plain"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLIQUE FRANÇAISE · UNION FRANÇAISE · 1948"
+    obverseTranslation: "French Republic — French Union — 1948 (winged-cap Marianne by Lucien Bazor)"
+    reverse: "SAINT PIERRE ET MIQUELON · 2 FRS"
+    reverseTranslation: "Grand Banks fishing schooner under sail with Atlantic cod below"
+  images:
+    obverse: "/images/coins/1948-saint-pierre-et-miquelon-2-francs-obv.webp"
+    reverse: "/images/coins/1948-saint-pierre-et-miquelon-2-francs-rev.webp"
+    obverseBump: "/images/coins/1948-saint-pierre-et-miquelon-2-francs-obv-bump.webp"
+    reverseBump: "/images/coins/1948-saint-pierre-et-miquelon-2-francs-rev-bump.webp"
+  accentColor: "#c5cbd1"
+  featured: true
+  historicalNotes: >
+    A scarce one-year-only territorial issue! The tiny North Atlantic archipelago of
+    Saint-Pierre and Miquelon—France's last remaining foothold in North America, just off
+    Newfoundland—only ever had two local coin denominations struck in its entire history:
+    the 1 Franc and this 2 Francs, both minted solely in 1948 in lightweight post-war aluminum.
+  tags: ["Saint-Pierre and Miquelon", "French Union", "One-Year Type", "Aluminium", "Maritime"]
+
+- id: "1969-cuba-20-centavos-aluminum"
+  title: "20 Centavos — Patria o Muerte (Aluminum)"
+  country: "Cuba"
+  historicalEntity: "Republic of Cuba"
+  region: "Americas"
+  year: 1969
+  yearDisplay: "1969"
+  era: "Mid 20th Century"
+  denomination: "20 Centavos"
+  currency: "Cuban Peso (CUP)"
+  ruler: "Banco Nacional de Cuba"
+  mint: "Kremnica Mint (Czechoslovakia, struck for Cuba)"
+  coordinates: [23.114, -82.367]
+  catalog:
+    km: "KM# 35"
+    numista: 1055
+  specs:
+    composition: "Aluminium"
+    metalCategory: "Aluminium"
+    weightGrams: 2.0
+    diameterMm: 24.0
+    thicknessMm: 2.15
+    edge: "plain"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE CUBA · VEINTE CENTAVOS"
+    obverseTranslation: "Republic of Cuba — Twenty Centavos (National Coat of Arms)"
+    reverse: "PATRIA O MUERTE · 1969 · XX"
+    reverseTranslation: "Homeland or Death — 1969 — Roman numeral 20 inside five-pointed star"
+  images:
+    obverse: "/images/coins/1969-cuba-20-centavos-aluminum-obv.webp"
+    reverse: "/images/coins/1969-cuba-20-centavos-aluminum-rev.webp"
+    obverseBump: "/images/coins/1969-cuba-20-centavos-aluminum-obv-bump.webp"
+    reverseBump: "/images/coins/1969-cuba-20-centavos-aluminum-rev-bump.webp"
+  accentColor: "#bcc2c7"
+  featured: false
+  historicalNotes: >
+    Cold War–era Cuban aluminum 20 Centavos bearing the revolutionary motto "PATRIA O MUERTE"
+    ("Homeland or Death"). Struck in 1969 at the Kremnica Mint in socialist Czechoslovakia
+    when Cuba replaced heavier copper-nickel coinage with inexpensive aluminum.
+  tags: ["Cuba", "Cold War", "Aluminium", "Patria o Muerte"]
+
+- id: "1975-canada-1-cent-maple-leaf"
+  title: "1 Cent — Maple Twigs (Bronze Penny)"
+  country: "Canada"
+  historicalEntity: "Canada"
+  region: "Americas"
+  year: 1975
+  yearDisplay: "1975"
+  era: "Late 20th Century"
+  denomination: "1 Cent"
+  currency: "Canadian Dollar"
+  ruler: "Queen Elizabeth II"
+  mint: "Royal Canadian Mint, Ottawa"
+  coordinates: [45.431, -75.699]
+  catalog:
+    km: "KM# 59.1"
+    numista: 432
+  specs:
+    composition: "Bronze (98% Cu, 1.5% Zn, 0.5% Sn)"
+    metalCategory: "Copper"
+    weightGrams: 3.24
+    diameterMm: 19.05
+    thicknessMm: 1.45
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ELIZABETH II · D·G·REGINA"
+    obverseTranslation: "Elizabeth II, by the Grace of God, Queen (Arnold Machin portrait)"
+    reverse: "1 CENT · 1975 · CANADA · KG"
+    reverseTranslation: "Two sugar maple leaves on a twig (engraver George Kruger Gray)"
+  images:
+    obverse: "/images/coins/1975-canada-1-cent-maple-leaf-obv.webp"
+    reverse: "/images/coins/1975-canada-1-cent-maple-leaf-rev.webp"
+    obverseBump: "/images/coins/1975-canada-1-cent-maple-leaf-obv-bump.webp"
+    reverseBump: "/images/coins/1975-canada-1-cent-maple-leaf-rev-bump.webp"
+  accentColor: "#b5744c"
+  featured: false
+  historicalNotes: >
+    Classic full-weight 98% copper Canadian penny (demonetized from circulation in 2013).
+    Pairs Arnold Machin's tiara portrait of Queen Elizabeth II with George Kruger Gray's
+    timeless 1937 sugar maple twig reverse.
+  tags: ["Canada", "Bronze", "Penny", "Maple Leaf", "Retired"]
+
+- id: "1985-canada-1-dollar-voyageur"
+  title: "1 Dollar — Voyageur Canoe"
+  country: "Canada"
+  historicalEntity: "Canada"
+  region: "Americas"
+  year: 1985
+  yearDisplay: "1985"
+  era: "Late 20th Century"
+  denomination: "1 Dollar"
+  currency: "Canadian Dollar"
+  ruler: "Queen Elizabeth II"
+  mint: "Royal Canadian Mint, Winnipeg"
+  coordinates: [49.895, -97.138]
+  catalog:
+    km: "KM# 126"
+    numista: 459
+  specs:
+    composition: "Pure Nickel"
+    metalCategory: "Nickel"
+    weightGrams: 15.62
+    diameterMm: 32.13
+    thicknessMm: 2.62
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ELIZABETH II · D·G·REGINA"
+    obverseTranslation: "Elizabeth II, by the Grace of God, Queen"
+    reverse: "CANADA · 1985 · DOLLAR · EH"
+    reverseTranslation: "Fur-trade voyageur and Indigenous guide paddling a birchbark canoe (Emanuel Hahn)"
+  images:
+    obverse: "/images/coins/1985-canada-1-dollar-voyageur-obv.webp"
+    reverse: "/images/coins/1985-canada-1-dollar-voyageur-rev.webp"
+    obverseBump: "/images/coins/1985-canada-1-dollar-voyageur-obv-bump.webp"
+    reverseBump: "/images/coins/1985-canada-1-dollar-voyageur-rev-bump.webp"
+  accentColor: "#aeb5bd"
+  featured: false
+  historicalNotes: >
+    Large 32 mm pure-nickel Voyageur Dollar struck just two years before Canada replaced
+    it with the smaller golden "Loonie" in 1987. Emanuel Hahn's iconic 1935 reverse depicts
+    a voyageur and Indigenous paddler navigating past a pine-covered island beneath stylized
+    northern lights.
+  tags: ["Canada", "Voyageur", "Nickel Dollar", "Canoe"]
+
+- id: "1988-aruba-10-cents"
+  title: "10 Cents — Geometric Relief"
+  country: "Aruba"
+  historicalEntity: "Aruba (Kingdom of the Netherlands)"
+  region: "Americas"
+  year: 1988
+  yearDisplay: "1988"
+  era: "Late 20th Century"
+  denomination: "10 Cents"
+  currency: "Aruban Florin"
+  ruler: "Central Bank of Aruba"
+  mint: "Royal Dutch Mint, Utrecht (struck for Aruba)"
+  coordinates: [12.519, -70.036]
+  catalog:
+    km: "KM# 2"
+    numista: 2027
+  specs:
+    composition: "Nickel-Plated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 3.0
+    diameterMm: 18.0
+    thicknessMm: 2.0
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ARUBA · 1988"
+    obverseTranslation: "Coat of Arms of Aruba with Dutch mintmarks (caduceus & anvil)"
+    reverse: "10 c"
+    reverseTranslation: "10 Cents with modernist geometric relief inspired by Aruban heritage"
+  images:
+    obverse: "/images/coins/1988-aruba-10-cents-obv.webp"
+    reverse: "/images/coins/1988-aruba-10-cents-rev.webp"
+    obverseBump: "/images/coins/1988-aruba-10-cents-obv-bump.webp"
+    reverseBump: "/images/coins/1988-aruba-10-cents-rev-bump.webp"
+  accentColor: "#a5adb6"
+  featured: false
+  historicalNotes: >
+    Struck just two years after Aruba achieved autonomous "Status Aparte" within the
+    Kingdom of the Netherlands (1986) and launched its own currency, the Aruban Florin.
+    Designed by Aruban artist Evelino Fingal, its clean modernist geometry broke sharply
+    from traditional colonial coinage.
+  tags: ["Aruba", "Caribbean", "Modernist Design", "Florin"]
+
+- id: "1989-east-caribbean-states-25-cents"
+  title: "25 Cents — Golden Hind"
+  country: "East Caribbean States"
+  historicalEntity: "Organisation of Eastern Caribbean States (OECS)"
+  region: "Americas"
+  year: 1989
+  yearDisplay: "1989"
+  era: "Late 20th Century"
+  denomination: "25 Cents"
+  currency: "East Caribbean Dollar (XCD)"
+  ruler: "Queen Elizabeth II (Eastern Caribbean Central Bank)"
+  mint: "Royal Mint, Llantrisant"
+  coordinates: [17.295, -62.726]
+  catalog:
+    km: "KM# 14"
+    numista: 1626
+  specs:
+    composition: "Copper-Nickel (75% Cu, 25% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 6.48
+    diameterMm: 23.98
+    thicknessMm: 1.9
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "QUEEN ELIZABETH THE SECOND"
+    obverseTranslation: "Arnold Machin tiara portrait of Queen Elizabeth II"
+    reverse: "EAST CARIBBEAN STATES 1989 · 25 · TWENTY FIVE CENTS"
+    reverseTranslation: "Sir Francis Drake's galleon, the Golden Hind, under full sail"
+  images:
+    obverse: "/images/coins/1989-east-caribbean-states-25-cents-obv.webp"
+    reverse: "/images/coins/1989-east-caribbean-states-25-cents-rev.webp"
+    obverseBump: "/images/coins/1989-east-caribbean-states-25-cents-obv-bump.webp"
+    reverseBump: "/images/coins/1989-east-caribbean-states-25-cents-rev-bump.webp"
+  accentColor: "#a2aab3"
+  featured: false
+  historicalNotes: >
+    Shared currency of eight Caribbean island nations and territories (including Antigua &
+    Barbuda, Dominica, Grenada, Saint Lucia, St. Kitts & Nevis, and St. Vincent). The reverse
+    depicts the 16th-century English galleon Golden Hind, echoing maritime Caribbean history.
+  tags: ["East Caribbean States", "Caribbean", "Ship", "Currency Union"]
+
+- id: "1994-mexico-1-nuevo-peso"
+  title: "1 Nuevo Peso (N$1) — Sun Stone Ring"
+  country: "Mexico"
+  historicalEntity: "United Mexican States"
+  region: "Americas"
+  year: 1994
+  yearDisplay: "1994"
+  era: "Late 20th Century"
+  denomination: "1 Nuevo Peso (N$1)"
+  currency: "Mexican Nuevo Peso (MXN)"
+  ruler: "Banco de México"
+  mint: "Casa de Moneda de México (Mexico City, Mo)"
+  coordinates: [19.433, -99.133]
+  catalog:
+    km: "KM# 550"
+    numista: 583
+  specs:
+    composition: "Bi-metallic (Aluminium-Bronze center, Stainless Steel ring)"
+    metalCategory: "Bi-metallic"
+    weightGrams: 3.95
+    diameterMm: 21.0
+    thicknessMm: 1.6
+    edge: "plain"
+    alignment: "coin"
+  inscriptions:
+    obverse: "ESTADOS UNIDOS MEXICANOS"
+    obverseTranslation: "United Mexican States (Golden eagle devouring a rattlesnake on a prickly pear)"
+    reverse: "N$1 · 1994 · Mo"
+    reverseTranslation: "1 Nuevo Peso — Mexico City Mint (bordered by the Aztec Sun Stone Ring of Splendor)"
+  images:
+    obverse: "/images/coins/1994-mexico-1-nuevo-peso-obv.webp"
+    reverse: "/images/coins/1994-mexico-1-nuevo-peso-rev.webp"
+    obverseBump: "/images/coins/1994-mexico-1-nuevo-peso-obv-bump.webp"
+    reverseBump: "/images/coins/1994-mexico-1-nuevo-peso-rev-bump.webp"
+  accentColor: "#c8a962"
+  featured: false
+  historicalNotes: >
+    Struck during Mexico's 1993–1995 currency reform, when three zeros were dropped from
+    the inflation-era peso (1,000 old pesos = 1 Nuevo Peso). Notice the "N$" prefix—removed
+    in 1996 once the transition completed—and the stylized Ring of Splendor from the Aztec
+    Piedra del Sol (Sun Stone) encircling the rim.
+  tags: ["Mexico", "Bi-metallic", "Nuevo Peso", "Aztec Sun Stone"]
+
+- id: "1999-guatemala-1-quetzal-peace"
+  title: "1 Quetzal — Peace Accords Dove"
+  country: "Guatemala"
+  historicalEntity: "Republic of Guatemala"
+  region: "Americas"
+  year: 1999
+  yearDisplay: "1999"
+  era: "Late 20th Century"
+  denomination: "1 Quetzal"
+  currency: "Guatemalan Quetzal"
+  ruler: "Banco de Guatemala"
+  mint: "Casa de Moneda de Guatemala / Royal Canadian Mint"
+  coordinates: [14.635, -90.507]
+  catalog:
+    km: "KM# 284"
+    numista: 4236
+  specs:
+    composition: "Nickel-Brass"
+    metalCategory: "Brass"
+    weightGrams: 11.0
+    diameterMm: 29.0
+    thicknessMm: 2.3
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE GUATEMALA · 1999 · LIBERTAD 15 DE SETIEMBRE DE 1821"
+    obverseTranslation: "Republic of Guatemala — Coat of Arms with resplendent quetzal bird"
+    reverse: "Paz Firme y Duradera · 1 Quetzal · 29 de Diciembre de 1996"
+    reverseTranslation: "Firm and Lasting Peace — 29 December 1996 (stylized dove forming the word 'Paz')"
+  images:
+    obverse: "/images/coins/1999-guatemala-1-quetzal-peace-obv.webp"
+    reverse: "/images/coins/1999-guatemala-1-quetzal-peace-rev.webp"
+    obverseBump: "/images/coins/1999-guatemala-1-quetzal-peace-obv-bump.webp"
+    reverseBump: "/images/coins/1999-guatemala-1-quetzal-peace-rev-bump.webp"
+  accentColor: "#c8a863"
+  featured: true
+  historicalNotes: >
+    Substantial 29 mm brass coin commemorating the signing of the Guatemalan Peace Accords
+    on December 29, 1996, which ended the 36-year Guatemalan Civil War. The calligraphic dove
+    of peace on the reverse cleverly incorporates the handwritten word "Paz" ("Peace") into
+    its sweeping wings.
+  tags: ["Guatemala", "Central America", "Peace Accords", "Brass"]
+
+- id: "2000-usa-1-dollar-sacagawea"
+  title: "1 Dollar — Sacagawea (First Year, 2000-P)"
+  country: "United States"
+  historicalEntity: "United States of America"
+  region: "Americas"
+  year: 2000
+  yearDisplay: "2000-P"
+  era: "21st Century"
+  denomination: "1 Dollar"
+  currency: "United States Dollar"
+  ruler: "United States Mint"
+  mint: "United States Mint, Philadelphia (P)"
+  coordinates: [39.953, -75.15]
+  catalog:
+    km: "KM# 310"
+    numista: 923
+  specs:
+    composition: "Manganese-Brass Clad Copper"
+    metalCategory: "Brass"
+    weightGrams: 8.1
+    diameterMm: 26.5
+    thicknessMm: 2.0
+    edge: "plain"
+    alignment: "coin"
+  inscriptions:
+    obverse: "LIBERTY · IN GOD WE TRUST · 2000 P"
+    obverseTranslation: "Glenna Goodacre portrait of Shoshone guide Sacagawea carrying her infant son Jean Baptiste"
+    reverse: "UNITED STATES OF AMERICA · E PLURIBUS UNUM · ONE DOLLAR"
+    reverseTranslation: "Soaring bald eagle surrounded by 17 stars (engraver Thomas D. Rogers)"
+  images:
+    obverse: "/images/coins/2000-usa-1-dollar-sacagawea-obv.webp"
+    reverse: "/images/coins/2000-usa-1-dollar-sacagawea-rev.webp"
+    obverseBump: "/images/coins/2000-usa-1-dollar-sacagawea-obv-bump.webp"
+    reverseBump: "/images/coins/2000-usa-1-dollar-sacagawea-rev-bump.webp"
+  accentColor: "#cfa352"
+  featured: false
+  historicalNotes: >
+    Inaugural-year 2000-P "Golden Dollar" honoring Sacagawea, the Lemhi Shoshone interpreter
+    who guided the Lewis and Clark Expedition (1804–1806) across the American West while
+    carrying her infant son Jean Baptiste. Its manganese-brass alloy was engineered to match
+    the electromagnetic signature of the Susan B. Anthony dollar for vending machines.
+  tags: ["United States", "Sacagawea", "Golden Dollar", "First Year"]
+
+- id: "2002-canada-50-cents-golden-jubilee"
+  title: "50 Cents — Queen Elizabeth II Golden Jubilee"
+  country: "Canada"
+  historicalEntity: "Canada"
+  region: "Americas"
+  year: 2002
+  yearDisplay: "1952–2002"
+  era: "21st Century"
+  denomination: "50 Cents"
+  currency: "Canadian Dollar"
+  ruler: "Queen Elizabeth II"
+  mint: "Royal Canadian Mint, Winnipeg (P mark)"
+  coordinates: [49.895, -97.138]
+  catalog:
+    km: "KM# 458"
+    numista: 306
+  specs:
+    composition: "Nickel-Plated Steel (P mark)"
+    metalCategory: "Nickel"
+    weightGrams: 6.9
+    diameterMm: 27.13
+    thicknessMm: 1.95
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ELIZABETH II · D·G·REGINA · EIIR CANADA · P"
+    obverseTranslation: "Golden Jubilee dual-dated issue with crowned EIIR royal cypher"
+    reverse: "50 CENTS · 1952–2002"
+    reverseTranslation: "Royal Coat of Arms of Canada celebrating 50 years of Queen Elizabeth II's reign"
+  images:
+    obverse: "/images/coins/2002-canada-50-cents-golden-jubilee-obv.webp"
+    reverse: "/images/coins/2002-canada-50-cents-golden-jubilee-rev.webp"
+    obverseBump: "/images/coins/2002-canada-50-cents-golden-jubilee-obv-bump.webp"
+    reverseBump: "/images/coins/2002-canada-50-cents-golden-jubilee-rev-bump.webp"
+  accentColor: "#aab2bb"
+  featured: false
+  historicalNotes: >
+    Special circulating commemorative 50-cent piece marking the 50th anniversary (Golden
+    Jubilee) of Queen Elizabeth II's accession to the throne (1952–2002). Unlike standard
+    years where the Canadian 50-cent coin rarely circulates, the 2002 Jubilee edition was
+    widely distributed in commemorative rolls.
+  tags: ["Canada", "Golden Jubilee", "Commemorative", "50 Cents"]
+
+- id: "2004-mexico-1-peso"
+  title: "1 Peso — Sun Stone Ring"
+  country: "Mexico"
+  historicalEntity: "United Mexican States"
+  region: "Americas"
+  year: 2004
+  yearDisplay: "2004"
+  era: "21st Century"
+  denomination: "1 Peso"
+  currency: "Mexican Peso (MXN)"
+  ruler: "Banco de México"
+  mint: "Casa de Moneda de México (Mexico City, Mo)"
+  coordinates: [19.433, -99.133]
+  catalog:
+    km: "KM# 603"
+    numista: 584
+  specs:
+    composition: "Bi-metallic (Aluminium-Bronze center, Stainless Steel ring)"
+    metalCategory: "Bi-metallic"
+    weightGrams: 3.95
+    diameterMm: 21.0
+    thicknessMm: 1.6
+    edge: "plain"
+    alignment: "coin"
+  inscriptions:
+    obverse: "ESTADOS UNIDOS MEXICANOS"
+    obverseTranslation: "United Mexican States — National Coat of Arms"
+    reverse: "$1 · 2004 · Mo"
+    reverseTranslation: "1 Peso — Mexico City Mint (Aztec Sun Stone Ring of Splendor)"
+  images:
+    obverse: "/images/coins/2004-mexico-1-peso-obv.webp"
+    reverse: "/images/coins/2004-mexico-1-peso-rev.webp"
+    obverseBump: "/images/coins/2004-mexico-1-peso-obv-bump.webp"
+    reverseBump: "/images/coins/2004-mexico-1-peso-rev-bump.webp"
+  accentColor: "#c8a962"
+  featured: false
+  historicalNotes: >
+    Post-1996 standard bi-metallic 1 Peso coin with the simplified "$" symbol (contrasting
+    directly with the 1994 "N$1" Nuevo Peso in this same collection). Struck at the Casa de
+    Moneda de México—founded in 1535, the oldest mint in the Americas.
+  tags: ["Mexico", "Bi-metallic", "Peso", "Aztec Sun Stone"]
+
+- id: "2007-costa-rica-100-colones"
+  title: "100 Colones (2007) — Coat of Arms & Braille"
+  country: "Costa Rica"
+  historicalEntity: "Republic of Costa Rica"
+  region: "Americas"
+  year: 2007
+  yearDisplay: "2007"
+  era: "21st Century"
+  denomination: "100 Colones"
+  currency: "Costa Rican Colón"
+  ruler: "Banco Central de Costa Rica"
+  mint: "Royal Canadian Mint / Casa de Moneda"
+  coordinates: [9.928, -84.091]
+  catalog:
+    km: "KM# 240a"
+    numista: 1966
+  specs:
+    composition: "Brass-Plated Steel"
+    metalCategory: "Brass"
+    weightGrams: 9.1
+    diameterMm: 29.5
+    thicknessMm: 2.0
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE COSTA RICA · 2007"
+    obverseTranslation: "Republic of Costa Rica — 2007 (Coat of Arms)"
+    reverse: "100 COLONES · B.C.C.R."
+    reverseTranslation: "100 Colones — Central Bank of Costa Rica (with raised Braille dots)"
+  images:
+    obverse: "/images/coins/2007-costa-rica-100-colones-obv.webp"
+    reverse: "/images/coins/2007-costa-rica-100-colones-rev.webp"
+    obverseBump: "/images/coins/2007-costa-rica-100-colones-obv-bump.webp"
+    reverseBump: "/images/coins/2007-costa-rica-100-colones-rev-bump.webp"
+  accentColor: "#c5985b"
+  featured: false
+  historicalNotes: >
+    Large 29.5 mm brass-plated steel 100 Colones piece featuring Costa Rica's distinctive
+    tactile Braille denomination dots on the reverse and the seven-star volcanic coat of
+    arms on the obverse.
+  tags: ["Costa Rica", "Central America", "Braille", "Brass"]
+
+- id: "2007-mexico-2-pesos"
+  title: "2 Pesos — Aztec Calendar Day Glyphs"
+  country: "Mexico"
+  historicalEntity: "United Mexican States"
+  region: "Americas"
+  year: 2007
+  yearDisplay: "2007"
+  era: "21st Century"
+  denomination: "2 Pesos"
+  currency: "Mexican Peso (MXN)"
+  ruler: "Banco de México"
+  mint: "Casa de Moneda de México (Mexico City, Mo)"
+  coordinates: [19.433, -99.133]
+  catalog:
+    km: "KM# 604"
+    numista: 585
+  specs:
+    composition: "Bi-metallic (Aluminium-Bronze center, Stainless Steel ring)"
+    metalCategory: "Bi-metallic"
+    weightGrams: 5.19
+    diameterMm: 23.0
+    thicknessMm: 1.6
+    edge: "plain"
+    alignment: "coin"
+  inscriptions:
+    obverse: "ESTADOS UNIDOS MEXICANOS"
+    obverseTranslation: "United Mexican States — National Coat of Arms"
+    reverse: "$2 · 2007 · Mo"
+    reverseTranslation: "2 Pesos — Mexico City Mint (Ring of the Days from the Aztec Sun Stone)"
+  images:
+    obverse: "/images/coins/2007-mexico-2-pesos-obv.webp"
+    reverse: "/images/coins/2007-mexico-2-pesos-rev.webp"
+    obverseBump: "/images/coins/2007-mexico-2-pesos-obv-bump.webp"
+    reverseBump: "/images/coins/2007-mexico-2-pesos-rev-bump.webp"
+  accentColor: "#c8a962"
+  featured: false
+  historicalNotes: >
+    Each Mexican bi-metallic denomination highlights a different concentric ring of the
+    Aztec Sun Stone (Piedra del Sol): the 2 Pesos ring showcases ten of the twenty sacred
+    day-sign glyphs (including Jaguar, Eagle, Wind, House, and Flower).
+  tags: ["Mexico", "Bi-metallic", "Peso", "Aztec Sun Stone"]
+
+- id: "2007-usa-1-dollar-thomas-jefferson"
+  title: "1 Dollar — Thomas Jefferson (3rd President)"
+  country: "United States"
+  historicalEntity: "United States of America"
+  region: "Americas"
+  year: 2007
+  yearDisplay: "2007"
+  era: "21st Century"
+  denomination: "1 Dollar"
+  currency: "United States Dollar"
+  ruler: "Presidential $1 Coin Program"
+  mint: "United States Mint (Philadelphia / Denver)"
+  coordinates: [39.953, -75.15]
+  catalog:
+    km: "KM# 403"
+    numista: 4322
+  specs:
+    composition: "Manganese-Brass Clad Copper"
+    metalCategory: "Brass"
+    weightGrams: 8.1
+    diameterMm: 26.49
+    thicknessMm: 2.0
+    edge: "lettered"
+    alignment: "coin"
+  inscriptions:
+    obverse: "THOMAS JEFFERSON · 3rd PRESIDENT 1801–1809"
+    obverseTranslation: "Portrait of Thomas Jefferson, principal author of the Declaration of Independence"
+    reverse: "UNITED STATES OF AMERICA · $1"
+    reverseTranslation: "Statue of Liberty (date & mottos incused along the edge)"
+  images:
+    obverse: "/images/coins/2007-usa-1-dollar-thomas-jefferson-obv.webp"
+    reverse: "/images/coins/2007-usa-1-dollar-thomas-jefferson-rev.webp"
+    obverseBump: "/images/coins/2007-usa-1-dollar-thomas-jefferson-obv-bump.webp"
+    reverseBump: "/images/coins/2007-usa-1-dollar-thomas-jefferson-rev-bump.webp"
+  accentColor: "#c89d54"
+  featured: false
+  historicalNotes: >
+    Third release of the inaugural 2007 Presidential $1 Coin series, honoring Thomas
+    Jefferson (1743–1826), who also championed the decimal U.S. dollar system in 1784.
+    Note that 2007–2008 issues placed "IN GOD WE TRUST" on the incused edge before Congress
+    moved it back onto the obverse in 2009.
+  tags: ["United States", "Presidential Dollar", "Thomas Jefferson", "Brass"]
+
+- id: "2011-usa-1-dollar-ulysses-s-grant"
+  title: "1 Dollar — Ulysses S. Grant (18th President)"
+  country: "United States"
+  historicalEntity: "United States of America"
+  region: "Americas"
+  year: 2011
+  yearDisplay: "2011"
+  era: "21st Century"
+  denomination: "1 Dollar"
+  currency: "United States Dollar"
+  ruler: "Presidential $1 Coin Program"
+  mint: "United States Mint (Philadelphia / Denver)"
+  coordinates: [39.953, -75.15]
+  catalog:
+    km: "KM# 500"
+    numista: 20592
+  specs:
+    composition: "Manganese-Brass Clad Copper"
+    metalCategory: "Brass"
+    weightGrams: 8.1
+    diameterMm: 26.49
+    thicknessMm: 2.0
+    edge: "lettered"
+    alignment: "coin"
+  inscriptions:
+    obverse: "ULYSSES S. GRANT · IN GOD WE TRUST · 18th PRESIDENT 1869–1877"
+    obverseTranslation: "Portrait of Union Commanding General and 18th President Ulysses S. Grant"
+    reverse: "UNITED STATES OF AMERICA · $1"
+    reverseTranslation: "Statue of Liberty (mint year & E PLURIBUS UNUM incused on edge)"
+  images:
+    obverse: "/images/coins/2011-usa-1-dollar-ulysses-s-grant-obv.webp"
+    reverse: "/images/coins/2011-usa-1-dollar-ulysses-s-grant-rev.webp"
+    obverseBump: "/images/coins/2011-usa-1-dollar-ulysses-s-grant-obv-bump.webp"
+    reverseBump: "/images/coins/2011-usa-1-dollar-ulysses-s-grant-rev-bump.webp"
+  accentColor: "#c89d54"
+  featured: false
+  historicalNotes: >
+    Honors Ulysses S. Grant (1822–1885), Commanding General of the Union Army during the
+    American Civil War and 18th President during Reconstruction. Compare the obverse with
+    the 2007 Jefferson dollar: by 2011, "IN GOD WE TRUST" had been restored to the face
+    of the coin.
+  tags: ["United States", "Presidential Dollar", "Ulysses S. Grant", "Brass"]
+
+- id: "2014-costa-rica-100-colones"
+  title: "100 Colones (2014) — Coat of Arms & Braille"
+  country: "Costa Rica"
+  historicalEntity: "Republic of Costa Rica"
+  region: "Americas"
+  year: 2014
+  yearDisplay: "2014"
+  era: "21st Century"
+  denomination: "100 Colones"
+  currency: "Costa Rican Colón"
+  ruler: "Banco Central de Costa Rica"
+  mint: "Royal Canadian Mint / Casa de Moneda"
+  coordinates: [9.928, -84.091]
+  catalog:
+    km: "KM# 240a"
+    numista: 1966
+  specs:
+    composition: "Brass-Plated Steel"
+    metalCategory: "Brass"
+    weightGrams: 9.1
+    diameterMm: 29.5
+    thicknessMm: 2.0
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE COSTA RICA · 2014"
+    obverseTranslation: "Republic of Costa Rica — 2014 (Coat of Arms)"
+    reverse: "100 COLONES · B.C.C.R."
+    reverseTranslation: "100 Colones — Central Bank of Costa Rica (with raised Braille dots)"
+  images:
+    obverse: "/images/coins/2014-costa-rica-100-colones-obv.webp"
+    reverse: "/images/coins/2014-costa-rica-100-colones-rev.webp"
+    obverseBump: "/images/coins/2014-costa-rica-100-colones-obv-bump.webp"
+    reverseBump: "/images/coins/2014-costa-rica-100-colones-rev-bump.webp"
+  accentColor: "#c5985b"
+  featured: false
+  historicalNotes: >
+    2014 date variety of Costa Rica's 100 Colones brass-plated steel circulation coin,
+    maintaining the accessible Braille reverse design and volcanic coat of arms before
+    Costa Rica later transitioned to smaller lighter planchets.
+  tags: ["Costa Rica", "Central America", "Braille", "Brass"]
+
+- id: "2015-canada-25-cents-poppy"
+  title: "25 Cents — Remembrance Poppy (In Flanders Fields)"
+  country: "Canada"
+  historicalEntity: "Canada"
+  region: "Americas"
+  year: 2015
+  yearDisplay: "2015"
+  era: "21st Century"
+  denomination: "25 Cents"
+  currency: "Canadian Dollar"
+  ruler: "Queen Elizabeth II"
+  mint: "Royal Canadian Mint, Winnipeg"
+  coordinates: [49.895, -97.138]
+  catalog:
+    km: "KM# 1930"
+    numista: 76340
+  specs:
+    composition: "Nickel-Plated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 4.4
+    diameterMm: 23.88
+    thicknessMm: 1.58
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ELIZABETH II · D·G·REGINA · 2015 · 25 CENTS"
+    obverseTranslation: "Susanna Blunt portrait of Queen Elizabeth II"
+    reverse: "CANADA · Remember · Souvenir"
+    reverseTranslation: "Stylized Remembrance Poppy commemorating the centenary of 'In Flanders Fields'"
+  images:
+    obverse: "/images/coins/2015-canada-25-cents-poppy-obv.webp"
+    reverse: "/images/coins/2015-canada-25-cents-poppy-rev.webp"
+    obverseBump: "/images/coins/2015-canada-25-cents-poppy-obv-bump.webp"
+    reverseBump: "/images/coins/2015-canada-25-cents-poppy-rev-bump.webp"
+  accentColor: "#9ca4ae"
+  featured: false
+  historicalNotes: >
+    Commemorative quarter struck in 2015 to mark the 100th anniversary of Lieutenant-Colonel
+    John McCrae's World War I poem "In Flanders Fields" (1915), which established the red
+    poppy as an international emblem of wartime remembrance.
+  tags: ["Canada", "Commemorative", "Poppy", "WWI Centenary"]
+
+- id: "2016-canada-25-cents-caribou"
+  title: "25 Cents — Caribou"
+  country: "Canada"
+  historicalEntity: "Canada"
+  region: "Americas"
+  year: 2016
+  yearDisplay: "2016"
+  era: "21st Century"
+  denomination: "25 Cents"
+  currency: "Canadian Dollar"
+  ruler: "Queen Elizabeth II"
+  mint: "Royal Canadian Mint, Winnipeg"
+  coordinates: [49.895, -97.138]
+  catalog:
+    km: "KM# 492"
+    numista: 311
+  specs:
+    composition: "Nickel-Plated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 4.4
+    diameterMm: 23.88
+    thicknessMm: 1.58
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ELIZABETH II · D·G·REGINA"
+    obverseTranslation: "Susanna Blunt uncrowned portrait of Queen Elizabeth II"
+    reverse: "CANADA · 25 cents · 2016"
+    reverseTranslation: "Woodland caribou head with sweeping antlers (engraver Emanuel Hahn)"
+  images:
+    obverse: "/images/coins/2016-canada-25-cents-caribou-obv.webp"
+    reverse: "/images/coins/2016-canada-25-cents-caribou-rev.webp"
+    obverseBump: "/images/coins/2016-canada-25-cents-caribou-obv-bump.webp"
+    reverseBump: "/images/coins/2016-canada-25-cents-caribou-rev-bump.webp"
+  accentColor: "#a5adb6"
+  featured: false
+  historicalNotes: >
+    Standard Canadian quarter featuring Emanuel Hahn's celebrated 1937 caribou design—one
+    of the longest-running wildlife motifs in modern world coinage—paired with Susanna
+    Blunt's fourth effigy of Queen Elizabeth II.
+  tags: ["Canada", "Caribou", "Wildlife", "Quarter"]
+
+- id: "2016-mexico-5-pesos"
+  title: "5 Pesos — Aztec Ring of the Serpents"
+  country: "Mexico"
+  historicalEntity: "United Mexican States"
+  region: "Americas"
+  year: 2016
+  yearDisplay: "2016"
+  era: "21st Century"
+  denomination: "5 Pesos"
+  currency: "Mexican Peso (MXN)"
+  ruler: "Banco de México"
+  mint: "Casa de Moneda de México (Mexico City, Mo)"
+  coordinates: [19.433, -99.133]
+  catalog:
+    km: "KM# 605"
+    numista: 586
+  specs:
+    composition: "Bi-metallic (Aluminium-Bronze center, Stainless Steel ring)"
+    metalCategory: "Bi-metallic"
+    weightGrams: 7.07
+    diameterMm: 25.5
+    thicknessMm: 2.0
+    edge: "plain"
+    alignment: "coin"
+  inscriptions:
+    obverse: "ESTADOS UNIDOS MEXICANOS"
+    obverseTranslation: "United Mexican States — National Coat of Arms"
+    reverse: "$5 · 2016 · Mo"
+    reverseTranslation: "5 Pesos — Mexico City Mint (Ring of the Fire Serpents / Xiuhcoatl)"
+  images:
+    obverse: "/images/coins/2016-mexico-5-pesos-obv.webp"
+    reverse: "/images/coins/2016-mexico-5-pesos-rev.webp"
+    obverseBump: "/images/coins/2016-mexico-5-pesos-obv-bump.webp"
+    reverseBump: "/images/coins/2016-mexico-5-pesos-rev-bump.webp"
+  accentColor: "#c8a962"
+  featured: false
+  historicalNotes: >
+    Completes the Aztec Sun Stone bi-metallic sequence alongside the 1 and 2 Pesos: the
+    stainless steel outer ring of the 5 Pesos depicts the outermost Ring of the Fire Serpents
+    (Xiuhcoatl) from the monumental Piedra del Sol.
+  tags: ["Mexico", "Bi-metallic", "Peso", "Aztec Sun Stone"]
