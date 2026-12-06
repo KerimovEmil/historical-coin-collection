@@ -2078,3 +2078,757 @@
     stainless steel outer ring of the 5 Pesos depicts the outermost Ring of the Fire Serpents
     (Xiuhcoatl) from the monumental Piedra del Sol.
   tags: ["Mexico", "Bi-metallic", "Peso", "Aztec Sun Stone"]
+
+- id: "1973-guyana-10-cents"
+  title: "10 Cents — Bank of Guyana"
+  country: "Guyana"
+  historicalEntity: "Co-operative Republic of Guyana"
+  region: "Americas"
+  year: 1973
+  yearDisplay: "1973"
+  era: "Late 20th Century"
+  denomination: "10 Cents"
+  currency: "Guyanese Dollar"
+  ruler: "Bank of Guyana"
+  mint: "Royal Mint, Llantrisant (struck for Guyana)"
+  coordinates: [6.801, -58.155]
+  catalog:
+    km: "KM# 33"
+    numista: 4326
+  specs:
+    composition: "Copper-Nickel (75% Cu, 25% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 2.75
+    diameterMm: 18.0
+    thicknessMm: 1.4
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ONE PEOPLE · ONE NATION · ONE DESTINY"
+    obverseTranslation: "Coat of Arms of Guyana supported by twin jaguars holding a pickaxe and sugarcane"
+    reverse: "BANK OF GUYANA · TEN 10 CENTS · 1973"
+    reverseTranslation: "Flanked by two Canje pheasants (hoatzins, Guyana's national bird)"
+  images:
+    obverse: "/images/coins/1973-guyana-10-cents-obv.webp"
+    reverse: "/images/coins/1973-guyana-10-cents-rev.webp"
+    obverseBump: "/images/coins/1973-guyana-10-cents-obv-bump.webp"
+    reverseBump: "/images/coins/1973-guyana-10-cents-rev-bump.webp"
+  accentColor: "#a2aab2"
+  featured: false
+  historicalNotes: >
+    Early post-independence coinage from Guyana, struck three years after the nation became
+    the Co-operative Republic of Guyana in 1970. The obverse showcases Guyana's ornate coat
+    of arms crowned by an Amerindian Cacique headdress and Victoria regia water lily.
+  tags: ["Guyana", "South America", "Coat of Arms", "Copper-Nickel"]
+
+- id: "1988-uk-20-pence-tudor-rose"
+  title: "20 Pence — Crowned Tudor Rose (Heptagonal)"
+  country: "United Kingdom"
+  historicalEntity: "United Kingdom"
+  region: "Europe"
+  year: 1988
+  yearDisplay: "1988"
+  era: "Late 20th Century"
+  denomination: "20 Pence"
+  currency: "Pound Sterling"
+  ruler: "Queen Elizabeth II"
+  mint: "Royal Mint, Llantrisant"
+  coordinates: [51.542, -3.377]
+  catalog:
+    km: "KM# 939"
+    numista: 1384
+  specs:
+    composition: "Copper-Nickel (84% Cu, 16% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 5.0
+    diameterMm: 21.4
+    thicknessMm: 1.7
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ELIZABETH II · D·G·REG·F·D·"
+    obverseTranslation: "Elizabeth II, by the Grace of God, Queen, Defender of the Faith (Raphael Maklouf portrait)"
+    reverse: "TWENTY PENCE · 1988 · 20"
+    reverseTranslation: "Crowned Tudor Rose (designed by William Gardner)"
+  images:
+    obverse: "/images/coins/1988-uk-20-pence-tudor-rose-obv.webp"
+    reverse: "/images/coins/1988-uk-20-pence-tudor-rose-rev.webp"
+    obverseBump: "/images/coins/1988-uk-20-pence-tudor-rose-obv-bump.webp"
+    reverseBump: "/images/coins/1988-uk-20-pence-tudor-rose-rev-bump.webp"
+  accentColor: "#b28d74"
+  featured: false
+  historicalNotes: >
+    Equilateral curve heptagonal (7-sided) British 20 Pence piece featuring Raphael Maklouf's
+    third effigy of Queen Elizabeth II and William Gardner's classic crowned Tudor Rose—used
+    from the coin's 1982 debut until Matthew Dent's Royal Shield redesign in 2008.
+  tags: ["United Kingdom", "Heptagonal", "Tudor Rose", "Elizabeth II"]
+
+- id: "1993-czech-republic-1-koruna"
+  title: "1 Koruna — First Year of the Czech Republic"
+  country: "Czech Republic"
+  historicalEntity: "Czech Republic"
+  region: "Europe"
+  year: 1993
+  yearDisplay: "1993"
+  era: "Late 20th Century"
+  denomination: "1 Koruna"
+  currency: "Czech Koruna (CZK)"
+  ruler: "Czech National Bank"
+  mint: "Royal Canadian Mint, Winnipeg / Jablonec nad Nisou"
+  coordinates: [50.075, 14.438]
+  catalog:
+    km: "KM# 7"
+    numista: 2158
+  specs:
+    composition: "Nickel-Plated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 3.6
+    diameterMm: 20.0
+    thicknessMm: 1.85
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ČESKÁ REPUBLIKA · 1993"
+    obverseTranslation: "Czech Republic — 1993 (Crowned double-tailed Bohemian lion)"
+    reverse: "KORUNA ČESKÁ · 1"
+    reverseTranslation: "Czech Crown — Stylized Crown of Saint Wenceslas (engraver Jarmila Truhlíková-Spěváková)"
+  images:
+    obverse: "/images/coins/1993-czech-republic-1-koruna-obv.webp"
+    reverse: "/images/coins/1993-czech-republic-1-koruna-rev.webp"
+    obverseBump: "/images/coins/1993-czech-republic-1-koruna-obv-bump.webp"
+    reverseBump: "/images/coins/1993-czech-republic-1-koruna-rev-bump.webp"
+  accentColor: "#a4acb4"
+  featured: true
+  historicalNotes: >
+    Inaugural 1993 issue struck in the very first year of the independent Czech Republic
+    following the peaceful "Velvet Divorce" dissolution of Czechoslovakia on January 1, 1993.
+    Pairs the heraldic double-tailed Bohemian lion with the medieval Crown of St. Wenceslas.
+  tags: ["Czech Republic", "Europe", "First Year", "Post-Cold War", "Velvet Divorce"]
+
+- id: "1994-cuba-25-centavos-convertible-trinidad"
+  title: "25 Centavos Convertibles (1994) — Trinidad"
+  country: "Cuba"
+  historicalEntity: "Republic of Cuba"
+  region: "Americas"
+  year: 1994
+  yearDisplay: "1994"
+  era: "Late 20th Century"
+  denomination: "25 Centavos (CUC)"
+  currency: "Cuban Convertible Peso (CUC, Demonetized)"
+  ruler: "Banco Nacional de Cuba"
+  mint: "Empresa Cubana de Acuñaciones, Havana"
+  coordinates: [21.802, -79.984]
+  catalog:
+    km: "KM# 577"
+    numista: 1056
+  specs:
+    composition: "Nickel-Plated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 5.65
+    diameterMm: 23.0
+    thicknessMm: 1.9
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE CUBA · veinticinco centavos · 1994"
+    obverseTranslation: "Republic of Cuba — Twenty-Five Centavos — 1994"
+    reverse: "25¢ · TRINIDAD"
+    reverseTranslation: "25 Centavos — Bell tower of the Convento de San Francisco de Asís, Trinidad"
+  images:
+    obverse: "/images/coins/1994-cuba-25-centavos-convertible-trinidad-obv.webp"
+    reverse: "/images/coins/1994-cuba-25-centavos-convertible-trinidad-rev.webp"
+    obverseBump: "/images/coins/1994-cuba-25-centavos-convertible-trinidad-obv-bump.webp"
+    reverseBump: "/images/coins/1994-cuba-25-centavos-convertible-trinidad-rev-bump.webp"
+  accentColor: "#9aa3ad"
+  featured: false
+  historicalNotes: >
+    First-year 1994 issue of the 25 Centavos Convertible Peso (CUC), complementing the 1998
+    date variety in this collection. Launched during Cuba's Special Period and formally
+    demonetized in 2021.
+  tags: ["Cuba", "Caribbean", "CUC", "First Year", "Demonetized"]
+
+- id: "1997-uk-10-pence-lion"
+  title: "10 Pence (1997) — Crowned Lion"
+  country: "United Kingdom"
+  historicalEntity: "United Kingdom"
+  region: "Europe"
+  year: 1997
+  yearDisplay: "1997"
+  era: "Late 20th Century"
+  denomination: "10 Pence"
+  currency: "Pound Sterling"
+  ruler: "Queen Elizabeth II"
+  mint: "Royal Mint, Llantrisant"
+  coordinates: [51.542, -3.377]
+  catalog:
+    km: "KM# 938a"
+    numista: 874
+  specs:
+    composition: "Copper-Nickel (75% Cu, 25% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 6.5
+    diameterMm: 24.5
+    thicknessMm: 1.85
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ELIZABETH II · D·G·REG·F·D·1997"
+    obverseTranslation: "Final year of Raphael Maklouf's third portrait of Queen Elizabeth II"
+    reverse: "TEN PENCE · 10"
+    reverseTranslation: "Part of the Crest of England: a crowned lion passant guardant (Christopher Ironside)"
+  images:
+    obverse: "/images/coins/1997-uk-10-pence-lion-obv.webp"
+    reverse: "/images/coins/1997-uk-10-pence-lion-rev.webp"
+    obverseBump: "/images/coins/1997-uk-10-pence-lion-obv-bump.webp"
+    reverseBump: "/images/coins/1997-uk-10-pence-lion-rev-bump.webp"
+  accentColor: "#a6aeb7"
+  featured: false
+  historicalNotes: >
+    Struck in 1997—the final year of Raphael Maklouf's effigy of Queen Elizabeth II before
+    Ian Rank-Broadley's fourth portrait debuted in 1998 (compare directly with the 2000
+    10 Pence in this collection). Features Christopher Ironside's classic crowned English lion.
+  tags: ["United Kingdom", "10 Pence", "Lion", "Maklouf Portrait"]
+
+- id: "1998-el-salvador-10-centavos-delgado"
+  title: "10 Centavos — José Matías Delgado (Colón)"
+  country: "El Salvador"
+  historicalEntity: "Republic of El Salvador"
+  region: "Americas"
+  year: 1998
+  yearDisplay: "1998"
+  era: "Late 20th Century"
+  denomination: "10 Centavos"
+  currency: "Salvadoran Colón (Retired — USD adopted 2001)"
+  ruler: "Banco Central de Reserva de El Salvador"
+  mint: "Royal Mint / Casa de Moneda"
+  coordinates: [13.693, -89.218]
+  catalog:
+    km: "KM# 155b"
+    numista: 4324
+  specs:
+    composition: "Copper-Nickel Clad Steel"
+    metalCategory: "Nickel"
+    weightGrams: 3.1
+    diameterMm: 20.0
+    thicknessMm: 1.5
+    edge: "plain"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE EL SALVADOR · 1998"
+    obverseTranslation: "Portrait of Father José Matías Delgado (leader of the 1811 independence movement)"
+    reverse: "10 CENTAVOS"
+    reverseTranslation: "10 Centavos encircled by a laurel wreath"
+  images:
+    obverse: "/images/coins/1998-el-salvador-10-centavos-delgado-obv.webp"
+    reverse: "/images/coins/1998-el-salvador-10-centavos-delgado-rev.webp"
+    obverseBump: "/images/coins/1998-el-salvador-10-centavos-delgado-obv-bump.webp"
+    reverseBump: "/images/coins/1998-el-salvador-10-centavos-delgado-rev-bump.webp"
+  accentColor: "#a2aab3"
+  featured: false
+  historicalNotes: >
+    One of the final circulating issues of the Salvadoran Colón before El Salvador formally
+    adopted the U.S. Dollar in January 2001. Features José Matías Delgado (1767–1832),
+    priest, statesman, and "Father of the Salvadoran Nation."
+  tags: ["El Salvador", "Central America", "Colón", "Retired Currency"]
+
+- id: "2000-bahamas-25-cents-sloop"
+  title: "25 Cents — Bahamian Sloop"
+  country: "The Bahamas"
+  historicalEntity: "Commonwealth of The Bahamas"
+  region: "Americas"
+  year: 2000
+  yearDisplay: "2000"
+  era: "21st Century"
+  denomination: "25 Cents"
+  currency: "Bahamian Dollar"
+  ruler: "Central Bank of The Bahamas"
+  mint: "Royal Mint, Llantrisant / Royal Canadian Mint"
+  coordinates: [25.048, -77.355]
+  catalog:
+    km: "KM# 63.2"
+    numista: 4319
+  specs:
+    composition: "Copper-Nickel (75% Cu, 25% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 5.75
+    diameterMm: 24.26
+    thicknessMm: 1.75
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "COMMONWEALTH OF THE BAHAMAS · 2000 · FORWARD UPWARD ONWARD TOGETHER"
+    obverseTranslation: "National Coat of Arms supported by a blue marlin and a Greater flamingo"
+    reverse: "TWENTYFIVE CENTS"
+    reverseTranslation: "Traditional Bahamian wooden sloop racing under full sail"
+  images:
+    obverse: "/images/coins/2000-bahamas-25-cents-sloop-obv.webp"
+    reverse: "/images/coins/2000-bahamas-25-cents-sloop-rev.webp"
+    obverseBump: "/images/coins/2000-bahamas-25-cents-sloop-obv-bump.webp"
+    reverseBump: "/images/coins/2000-bahamas-25-cents-sloop-rev-bump.webp"
+  accentColor: "#a4acb4"
+  featured: false
+  historicalNotes: >
+    Pegged 1:1 to the U.S. Dollar and matching the exact 24.26 mm diameter of a U.S. Quarter,
+    the Bahamian 25-cent piece celebrates the islands' maritime heritage with a handcrafted
+    Bahamian sloop on the reverse and the marlin-and-flamingo coat of arms on the obverse.
+  tags: ["The Bahamas", "Caribbean", "Sloop", "Maritime"]
+
+- id: "2000-uk-10-pence-lion"
+  title: "10 Pence (2000) — Crowned Lion"
+  country: "United Kingdom"
+  historicalEntity: "United Kingdom"
+  region: "Europe"
+  year: 2000
+  yearDisplay: "2000"
+  era: "21st Century"
+  denomination: "10 Pence"
+  currency: "Pound Sterling"
+  ruler: "Queen Elizabeth II"
+  mint: "Royal Mint, Llantrisant"
+  coordinates: [51.542, -3.377]
+  catalog:
+    km: "KM# 989"
+    numista: 875
+  specs:
+    composition: "Copper-Nickel (75% Cu, 25% Ni)"
+    metalCategory: "Nickel"
+    weightGrams: 6.5
+    diameterMm: 24.5
+    thicknessMm: 1.85
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ELIZABETH·II·D·G·REG·F·D·2000"
+    obverseTranslation: "Ian Rank-Broadley's fourth portrait of Queen Elizabeth II (IRB)"
+    reverse: "TEN PENCE · 10"
+    reverseTranslation: "Crowned English lion passant guardant (Christopher Ironside)"
+  images:
+    obverse: "/images/coins/2000-uk-10-pence-lion-obv.webp"
+    reverse: "/images/coins/2000-uk-10-pence-lion-rev.webp"
+    obverseBump: "/images/coins/2000-uk-10-pence-lion-obv-bump.webp"
+    reverseBump: "/images/coins/2000-uk-10-pence-lion-rev-bump.webp"
+  accentColor: "#a6aeb7"
+  featured: false
+  historicalNotes: >
+    Millennium-year British 10 Pence pairing Ian Rank-Broadley's fourth royal effigy (with
+    "IRB" below the neck) with Christopher Ironside's classic crowned lion reverse.
+  tags: ["United Kingdom", "10 Pence", "Lion", "Millennium"]
+
+- id: "2000-usa-10-cents-roosevelt-dime"
+  title: "10 Cents — Roosevelt Dime (2000-P)"
+  country: "United States"
+  historicalEntity: "United States of America"
+  region: "Americas"
+  year: 2000
+  yearDisplay: "2000-P"
+  era: "21st Century"
+  denomination: "10 Cents (One Dime)"
+  currency: "United States Dollar"
+  ruler: "United States Mint"
+  mint: "United States Mint, Philadelphia (P)"
+  coordinates: [39.953, -75.15]
+  catalog:
+    km: "KM# 195a"
+    numista: 53
+  specs:
+    composition: "Copper-Nickel Clad Copper"
+    metalCategory: "Nickel"
+    weightGrams: 2.268
+    diameterMm: 17.91
+    thicknessMm: 1.35
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "LIBERTY · IN GOD WE TRUST · 2000 P"
+    obverseTranslation: "John R. Sinnock's portrait of President Franklin D. Roosevelt"
+    reverse: "UNITED STATES OF AMERICA · E PLURIBUS UNUM · ONE DIME"
+    reverseTranslation: "Torch of liberty flanked by olive branch (peace) and oak branch (strength)"
+  images:
+    obverse: "/images/coins/2000-usa-10-cents-roosevelt-dime-obv.webp"
+    reverse: "/images/coins/2000-usa-10-cents-roosevelt-dime-rev.webp"
+    obverseBump: "/images/coins/2000-usa-10-cents-roosevelt-dime-obv-bump.webp"
+    reverseBump: "/images/coins/2000-usa-10-cents-roosevelt-dime-rev-bump.webp"
+  accentColor: "#a6aeb7"
+  featured: false
+  historicalNotes: >
+    Introduced in 1946 to honor President Franklin D. Roosevelt and his leadership in the
+    March of Dimes polio eradication campaign, the Roosevelt Dime is the smallest, thinnest,
+    and lightest circulating coin in the United States.
+  tags: ["United States", "Dime", "Roosevelt"]
+
+- id: "2001-costa-rica-5-colones"
+  title: "5 Colones — Coat of Arms & Braille"
+  country: "Costa Rica"
+  historicalEntity: "Republic of Costa Rica"
+  region: "Americas"
+  year: 2001
+  yearDisplay: "2001"
+  era: "21st Century"
+  denomination: "5 Colones"
+  currency: "Costa Rican Colón"
+  ruler: "Banco Central de Costa Rica"
+  mint: "Casa de Moneda / Royal Canadian Mint"
+  coordinates: [9.928, -84.091]
+  catalog:
+    km: "KM# 227a.2"
+    numista: 4322
+  specs:
+    composition: "Brass"
+    metalCategory: "Brass"
+    weightGrams: 4.0
+    diameterMm: 21.6
+    thicknessMm: 1.5
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE COSTA RICA · 2001"
+    obverseTranslation: "Republic of Costa Rica — 2001 (National Coat of Arms)"
+    reverse: "5 COLONES · B.C.C.R."
+    reverseTranslation: "5 Colones — Central Bank of Costa Rica (with raised Braille dots)"
+  images:
+    obverse: "/images/coins/2001-costa-rica-5-colones-obv.webp"
+    reverse: "/images/coins/2001-costa-rica-5-colones-rev.webp"
+    obverseBump: "/images/coins/2001-costa-rica-5-colones-obv-bump.webp"
+    reverseBump: "/images/coins/2001-costa-rica-5-colones-rev-bump.webp"
+  accentColor: "#c5985b"
+  featured: false
+  historicalNotes: >
+    Small brass 5 Colones piece struck in 2001 before Costa Rica shifted its lowest
+    denominations to lightweight aluminum and eventually retired the 5 Colones from circulation.
+  tags: ["Costa Rica", "Central America", "Braille", "Brass"]
+
+- id: "2003-panama-25-centesimos-panama-viejo"
+  title: "25 Centésimos — Panamá Viejo (Centennial)"
+  country: "Panama"
+  historicalEntity: "Republic of Panama"
+  region: "Americas"
+  year: 2003
+  yearDisplay: "2003"
+  era: "21st Century"
+  denomination: "25 Centésimos de Balboa"
+  currency: "Panamanian Balboa"
+  ruler: "Republic of Panama"
+  mint: "Royal Canadian Mint, Winnipeg"
+  coordinates: [9.006, -79.485]
+  catalog:
+    km: "KM# 135"
+    numista: 6997
+  specs:
+    composition: "Copper-Nickel Clad Copper"
+    metalCategory: "Nickel"
+    weightGrams: 5.67
+    diameterMm: 24.26
+    thicknessMm: 1.75
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE PANAMA · 2003 · PRO MUNDI BENEFICIO"
+    obverseTranslation: "Republic of Panama — For the Benefit of the World (Coat of Arms)"
+    reverse: "VEINTICINCO CENTESIMOS"
+    reverseTranslation: "25 Centésimos — Bell tower ruins of Nuestra Señora de la Asunción at Panamá Viejo"
+  images:
+    obverse: "/images/coins/2003-panama-25-centesimos-panama-viejo-obv.webp"
+    reverse: "/images/coins/2003-panama-25-centesimos-panama-viejo-rev.webp"
+    obverseBump: "/images/coins/2003-panama-25-centesimos-panama-viejo-obv-bump.webp"
+    reverseBump: "/images/coins/2003-panama-25-centesimos-panama-viejo-rev-bump.webp"
+  accentColor: "#a2aab2"
+  featured: false
+  historicalNotes: >
+    Commemorative quarter-balboa struck for Panama's 2003 Centennial of Independence,
+    depicting the iconic stone cathedral tower of Panamá Viejo (Old Panama)—founded in 1519
+    and sacked by privateer Henry Morgan in 1671.
+  tags: ["Panama", "Centennial", "Panamá Viejo", "Commemorative"]
+
+- id: "2004-brazil-10-centavos-pedro-i"
+  title: "10 Centavos — Dom Pedro I"
+  country: "Brazil"
+  historicalEntity: "Federative Republic of Brazil"
+  region: "Americas"
+  year: 2004
+  yearDisplay: "2004"
+  era: "21st Century"
+  denomination: "10 Centavos"
+  currency: "Brazilian Real (BRL)"
+  ruler: "Banco Central do Brasil"
+  mint: "Casa da Moeda do Brasil, Rio de Janeiro"
+  coordinates: [-22.907, -43.173]
+  catalog:
+    km: "KM# 649"
+    numista: 1711
+  specs:
+    composition: "Brass-Plated Steel"
+    metalCategory: "Brass"
+    weightGrams: 4.8
+    diameterMm: 20.0
+    thicknessMm: 2.23
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "BRASIL"
+    obverseTranslation: "Emperor Dom Pedro I on horseback proclaiming Brazilian Independence (1822)"
+    reverse: "10 CENTAVOS · 2004"
+    reverseTranslation: "10 Centavos with the Southern Cross constellation from the Brazilian flag"
+  images:
+    obverse: "/images/coins/2004-brazil-10-centavos-pedro-i-obv.webp"
+    reverse: "/images/coins/2004-brazil-10-centavos-pedro-i-rev.webp"
+    obverseBump: "/images/coins/2004-brazil-10-centavos-pedro-i-obv-bump.webp"
+    reverseBump: "/images/coins/2004-brazil-10-centavos-pedro-i-rev-bump.webp"
+  accentColor: "#c59858"
+  featured: false
+  historicalNotes: >
+    From Brazil's Second Real Family (1998–present), honoring Dom Pedro I (1798–1834),
+    founder and first Emperor of Brazil, shown both in portrait and raising his sword on
+    horseback during the Cry of Ipiranga on September 7, 1822.
+  tags: ["Brazil", "South America", "Dom Pedro I", "Brass"]
+
+- id: "2005-panama-25-centesimos-puente-del-rey"
+  title: "25 Centésimos — Puente del Rey (King's Bridge)"
+  country: "Panama"
+  historicalEntity: "Republic of Panama"
+  region: "Americas"
+  year: 2005
+  yearDisplay: "2005"
+  era: "21st Century"
+  denomination: "25 Centésimos de Balboa"
+  currency: "Panamanian Balboa"
+  ruler: "Republic of Panama"
+  mint: "Royal Canadian Mint, Winnipeg"
+  coordinates: [9.011, -79.485]
+  catalog:
+    km: "KM# 136"
+    numista: 6998
+  specs:
+    composition: "Copper-Nickel Clad Copper"
+    metalCategory: "Nickel"
+    weightGrams: 5.67
+    diameterMm: 24.26
+    thicknessMm: 1.75
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE PANAMA · 2005 · PRO MUNDI BENEFICIO"
+    obverseTranslation: "Republic of Panama — Coat of Arms"
+    reverse: "VEINTICINCO CENTESIMOS · PUENTE DEL REY"
+    reverseTranslation: "25 Centésimos — Stone arch of the colonial King's Bridge (c. 1620)"
+  images:
+    obverse: "/images/coins/2005-panama-25-centesimos-puente-del-rey-obv.webp"
+    reverse: "/images/coins/2005-panama-25-centesimos-puente-del-rey-rev.webp"
+    obverseBump: "/images/coins/2005-panama-25-centesimos-puente-del-rey-obv-bump.webp"
+    reverseBump: "/images/coins/2005-panama-25-centesimos-puente-del-rey-rev-bump.webp"
+  accentColor: "#a69b90"
+  featured: false
+  historicalNotes: >
+    Part of Panama's historic monuments quarter-balboa series, depicting the Puente del Rey
+    (King's Bridge)—a 17th-century Spanish colonial stone arch built along the Camino Real
+    that carried Peruvian silver across the Isthmus of Panama.
+  tags: ["Panama", "Puente del Rey", "Colonial", "Commemorative"]
+
+- id: "2005-usa-25-cents-kansas-quarter"
+  title: "25 Cents — Kansas State Quarter (2005-D)"
+  country: "United States"
+  historicalEntity: "United States of America"
+  region: "Americas"
+  year: 2005
+  yearDisplay: "2005-D"
+  era: "21st Century"
+  denomination: "25 Cents (Quarter Dollar)"
+  currency: "United States Dollar"
+  ruler: "50 State Quarters Program"
+  mint: "United States Mint, Denver (D)"
+  coordinates: [39.739, -104.99]
+  catalog:
+    km: "KM# 373"
+    numista: 641
+  specs:
+    composition: "Copper-Nickel Clad Copper"
+    metalCategory: "Nickel"
+    weightGrams: 5.67
+    diameterMm: 24.26
+    thicknessMm: 1.75
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "UNITED STATES OF AMERICA · LIBERTY · IN GOD WE TRUST · D · QUARTER DOLLAR"
+    obverseTranslation: "George Washington portrait (Denver Mint)"
+    reverse: "KANSAS 1861 · 2005 · E PLURIBUS UNUM"
+    reverseTranslation: "American bison and wild sunflowers celebrating the 34th U.S. State"
+  images:
+    obverse: "/images/coins/2005-usa-25-cents-kansas-quarter-obv.webp"
+    reverse: "/images/coins/2005-usa-25-cents-kansas-quarter-rev.webp"
+    obverseBump: "/images/coins/2005-usa-25-cents-kansas-quarter-obv-bump.webp"
+    reverseBump: "/images/coins/2005-usa-25-cents-kansas-quarter-rev-bump.webp"
+  accentColor: "#9ca4ad"
+  featured: false
+  historicalNotes: >
+    34th release in the 50 State Quarters series (1999–2008), honoring Kansas's admission
+    to the Union in 1861 with two classic Great Plains emblems: the American buffalo (bison)
+    and native sunflowers.
+  tags: ["United States", "State Quarter", "Kansas", "Bison"]
+
+- id: "2006-costa-rica-100-colones"
+  title: "100 Colones (2006) — Coat of Arms & Braille"
+  country: "Costa Rica"
+  historicalEntity: "Republic of Costa Rica"
+  region: "Americas"
+  year: 2006
+  yearDisplay: "2006"
+  era: "21st Century"
+  denomination: "100 Colones"
+  currency: "Costa Rican Colón"
+  ruler: "Banco Central de Costa Rica"
+  mint: "Royal Canadian Mint / Casa de Moneda"
+  coordinates: [9.928, -84.091]
+  catalog:
+    km: "KM# 240a"
+    numista: 1966
+  specs:
+    composition: "Brass-Plated Steel"
+    metalCategory: "Brass"
+    weightGrams: 9.1
+    diameterMm: 29.5
+    thicknessMm: 2.0
+    edge: "reeded"
+    alignment: "coin"
+  inscriptions:
+    obverse: "REPUBLICA DE COSTA RICA · 2006"
+    obverseTranslation: "Republic of Costa Rica — 2006 (National Coat of Arms)"
+    reverse: "100 COLONES · B.C.C.R."
+    reverseTranslation: "100 Colones — Central Bank of Costa Rica (with raised Braille dots)"
+  images:
+    obverse: "/images/coins/2006-costa-rica-100-colones-obv.webp"
+    reverse: "/images/coins/2006-costa-rica-100-colones-rev.webp"
+    obverseBump: "/images/coins/2006-costa-rica-100-colones-obv-bump.webp"
+    reverseBump: "/images/coins/2006-costa-rica-100-colones-rev-bump.webp"
+  accentColor: "#c5985b"
+  featured: false
+  historicalNotes: >
+    2006 date variety of Costa Rica's 29.5 mm brass-plated steel 100 Colones circulation
+    coin (alongside the 2007 and 2014 specimens in this collection), featuring tactile
+    Braille markings beneath the denomination.
+  tags: ["Costa Rica", "Central America", "Braille", "Brass"]
+
+- id: "2008-brazil-1-real"
+  title: "1 Real — Effigy of the Republic (Bi-metallic)"
+  country: "Brazil"
+  historicalEntity: "Federative Republic of Brazil"
+  region: "Americas"
+  year: 2008
+  yearDisplay: "2008"
+  era: "21st Century"
+  denomination: "1 Real"
+  currency: "Brazilian Real (BRL)"
+  ruler: "Banco Central do Brasil"
+  mint: "Casa da Moeda do Brasil, Rio de Janeiro"
+  coordinates: [-22.907, -43.173]
+  catalog:
+    km: "KM# 652a"
+    numista: 2348
+  specs:
+    composition: "Bi-metallic (Stainless Steel center, Bronze-Plated Steel ring)"
+    metalCategory: "Bi-metallic"
+    weightGrams: 7.0
+    diameterMm: 27.0
+    thicknessMm: 1.95
+    edge: "security"
+    alignment: "coin"
+  inscriptions:
+    obverse: "BRASIL"
+    obverseTranslation: "Effigy of the Republic framed by Indigenous Marajoara pottery motifs"
+    reverse: "1 REAL · 2008"
+    reverseTranslation: "1 Real with Southern Cross constellation and Marajoara geometric ring"
+  images:
+    obverse: "/images/coins/2008-brazil-1-real-obv.webp"
+    reverse: "/images/coins/2008-brazil-1-real-rev.webp"
+    obverseBump: "/images/coins/2008-brazil-1-real-obv-bump.webp"
+    reverseBump: "/images/coins/2008-brazil-1-real-rev-bump.webp"
+  accentColor: "#c99655"
+  featured: true
+  historicalNotes: >
+    Brazil's flagship bi-metallic 1 Real coin pairs the classical allegorical Effigy of the
+    Republic on the stainless steel core with pre-Columbian Marajoara ceramic patterns from
+    Marajó Island in the Amazon Delta along the golden bronze-plated outer ring.
+  tags: ["Brazil", "South America", "Bi-metallic", "Marajoara"]
+
+- id: "2008-jamaica-1-dollar-bustamante"
+  title: "1 Dollar — Sir Alexander Bustamante (Heptagonal)"
+  country: "Jamaica"
+  historicalEntity: "Jamaica"
+  region: "Americas"
+  year: 2008
+  yearDisplay: "2008"
+  era: "21st Century"
+  denomination: "1 Dollar"
+  currency: "Jamaican Dollar (JMD)"
+  ruler: "Bank of Jamaica"
+  mint: "Royal Mint, Llantrisant"
+  coordinates: [17.971, -76.794]
+  catalog:
+    km: "KM# 164"
+    numista: 4328
+  specs:
+    composition: "Nickel-Plated Steel"
+    metalCategory: "Nickel"
+    weightGrams: 2.9
+    diameterMm: 18.5
+    thicknessMm: 1.65
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "JAMAICA · ONE DOLLAR 2008 · OUT OF MANY, ONE PEOPLE"
+    obverseTranslation: "Coat of Arms of Jamaica with Taino figures, pineapples, and crocodile"
+    reverse: "THE RT. EXCELLENT SIR ALEXANDER BUSTAMANTE · NATIONAL HERO"
+    reverseTranslation: "Portrait of Jamaica's first Prime Minister (1962–1967)"
+  images:
+    obverse: "/images/coins/2008-jamaica-1-dollar-bustamante-obv.webp"
+    reverse: "/images/coins/2008-jamaica-1-dollar-bustamante-rev.webp"
+    obverseBump: "/images/coins/2008-jamaica-1-dollar-bustamante-obv-bump.webp"
+    reverseBump: "/images/coins/2008-jamaica-1-dollar-bustamante-rev-bump.webp"
+  accentColor: "#a2aab3"
+  featured: false
+  historicalNotes: >
+    Final year of the 7-sided (heptagonal) Jamaican 1 Dollar before it transitioned to a
+    round planchet in 2008. Honors Sir Alexander Bustamante (1884–1977), labor leader,
+    National Hero, and the first Prime Minister of independent Jamaica.
+  tags: ["Jamaica", "Caribbean", "Heptagonal", "Bustamante"]
+
+- id: "2012-uk-1-penny-royal-shield"
+  title: "1 Penny — Royal Shield Segment"
+  country: "United Kingdom"
+  historicalEntity: "United Kingdom"
+  region: "Europe"
+  year: 2012
+  yearDisplay: "2012"
+  era: "21st Century"
+  denomination: "1 Penny"
+  currency: "Pound Sterling"
+  ruler: "Queen Elizabeth II"
+  mint: "Royal Mint, Llantrisant"
+  coordinates: [51.542, -3.377]
+  catalog:
+    km: "KM# 1110"
+    numista: 3566
+  specs:
+    composition: "Copper-Plated Steel"
+    metalCategory: "Copper"
+    weightGrams: 3.56
+    diameterMm: 20.32
+    thicknessMm: 1.65
+    edge: "plain"
+    alignment: "medal"
+  inscriptions:
+    obverse: "ELIZABETH·II·D·G·REG·F·D·2012"
+    obverseTranslation: "Ian Rank-Broadley portrait of Queen Elizabeth II (London Olympics year)"
+    reverse: "ONE PENNY"
+    reverseTranslation: "Section of the Royal Shield of Arms (harp of Ireland & Scottish lion, Matthew Dent)"
+  images:
+    obverse: "/images/coins/2012-uk-1-penny-royal-shield-obv.webp"
+    reverse: "/images/coins/2012-uk-1-penny-royal-shield-rev.webp"
+    obverseBump: "/images/coins/2012-uk-1-penny-royal-shield-obv-bump.webp"
+    reverseBump: "/images/coins/2012-uk-1-penny-royal-shield-rev-bump.webp"
+  accentColor: "#b8744a"
+  featured: false
+  historicalNotes: >
+    Part of Matthew Dent's celebrated 2008 British coinage puzzle design: when the 1p, 2p,
+    5p, 10p, 20p, and 50p coins are arranged together, their reverses assemble the complete
+    Royal Shield of the United Kingdom.
+  tags: ["United Kingdom", "Penny", "Royal Shield", "Copper"]
