@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #e8e7e0;
+  --bg-elevated: #dfddd4;
+  --bg-stage: #d7d5ca;
+  --ink: #191715;
+  --ink-muted: rgba(25, 23, 21, 0.66);
+  --rule: rgba(33, 29, 24, 0.26);
+  --rule-strong: rgba(33, 29, 24, 0.52);
+  --accent: #8a5a26;
+  --font-serif: "Newsreader", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+[data-theme="night"] {
+  --bg: #262920;
+  --bg-elevated: #303328;
+  --bg-stage: #1d2018;
+  --ink: #f4efe3;
+  --ink-muted: rgba(244, 239, 227, 0.68);
+  --rule: rgba(249, 195, 80, 0.24);
+  --rule-strong: rgba(249, 195, 80, 0.5);
+  --accent: #f9c350;
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-catalogue {
+  font-family: var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.hairline-t {
+  border-top: 1px solid var(--rule);
+}
+
+.hairline-b {
+  border-bottom: 1px solid var(--rule);
+}
+
+.hairline-all {
+  border: 1px solid var(--rule);
+}
+
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.42rem 0.85rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 9999px;
+  color: var(--ink);
+  background: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.pill-btn:hover,
+.pill-btn[data-active="true"] {
+  background-color: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}

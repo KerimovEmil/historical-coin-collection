@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getAllCoins, withBase } from '../lib/coins';
+
+const coins = getAllCoins();
+const grouped = new Map<string, typeof coins>();
+for (const coin of coins) {
+  const list = grouped.get(coin.era) ?? [];
+  list.push(coin);
+  grouped.set(coin.era, list);
+}
+---
+
+<BaseLayout title="Chronological Timeline — Numismatic Archive" sectionLabel="TIMELINE">
+  <section class="max-w-[1100px] mx-auto px-5 md:px-8 pt-10">
+    <div class="pb-8 hairline-b">
+      <div class="font-catalogue text-xs opacity-65 mb-2">[ CHRONOLOGICAL INDEX ]</div>
+      <h1 class="font-editorial text-4xl md:text-5xl">History Through Coinage</h1>
+    </div>
+
+    <div class="mt-10 space-y-14">
+      {Array.from(grouped.entries()).map(([era, eraCoins]) => (
+        <div>
+          <div class="font-catalogue text-xs opacity-70 mb-5">[ {era} ]</div>
+          <div class="space-y-4">
+            {eraCoins.map((coin) => (
+              <a
+                href={withBase(`/coins/${coin.id}`)}
+                class="flex flex-col sm:flex-row sm:items-center gap-5 p-4 hairline-all transition-colors hover:opacity-90"
+                style="background-color: var(--bg-elevated);"
+              >
+                <img
+                  src={withBase(coin.images.obverse)}
+                  alt={coin.title}
+                  class="w-20 h-20 object-contain rounded-full shrink-0"
+                />
+                <div class="flex-1">
+                  <div class="font-catalogue text-[11px] opacity-65 mb-1">
+                    {coin.yearDisplay} · {coin.historicalEntity || coin.country}
+                  </div>
+                  <div class="font-editorial text-2xl">{coin.title}</div>
+                  <p class="text-xs mt-1 line-clamp-2" style="color: var(--ink-muted);">
+                    {coin.historicalNotes}
+                  </p>
+                </div>
+                <div class="font-catalogue text-xs shrink-0">View 3D [+]</div>
+              </a>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,165 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CoinViewer3D from '../../components/CoinViewer3D.astro';
+import { getAllCoins, withBase } from '../../lib/coins';
+
+export function getStaticPaths() {
+  const coins = getAllCoins();
+  return coins.map((coin, index) => ({
+    params: { id: coin.id },
+    props: {
+      coin,
+      prevCoin: index > 0 ? coins[index - 1] : null,
+      nextCoin: index < coins.length - 1 ? coins[index + 1] : null,
+    },
+  }));
+}
+
+const { coin, prevCoin, nextCoin } = Astro.props;
+---
+
+<BaseLayout title={`${coin.title} (${coin.yearDisplay}) — Numismatic Archive`} sectionLabel="SPECIMEN FILE">
+  <article class="max-w-[1440px] mx-auto px-5 md:px-8 pt-6">
+    <!-- Breadcrumb -->
+    <div class="flex items-center justify-between pb-4 text-xs font-catalogue opacity-75">
+      <a href={withBase('/#catalogue')} class="hover:opacity-60">← Back to Catalogue</a>
+      <span>{coin.catalog?.km ? coin.catalog.km : coin.id}</span>
+    </div>
+
+    <!-- Main 2-Column Editorial Layout -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left: 3D Interactive Stage + 2D Flat Faces -->
+      <div class="lg:col-span-7 space-y-6">
+        <div
+          class="hairline-all p-4 md:p-6"
+          style={`background: radial-gradient(circle at 50% 45%, color-mix(in srgb, ${coin.accentColor || '#c5b9a5'} 22%, var(--bg-stage)), var(--bg-stage) 76%);`}
+        >
+          <div class="flex items-center justify-between text-[11px] font-catalogue opacity-70 mb-2">
+            <span>[ 3D INTERACTIVE MODEL ]</span>
+            <span>DRAG TO SPIN</span>
+          </div>
+          <CoinViewer3D coin={coin} heightClass="h-[380px] sm:h-[460px]" />
+        </div>
+
+        <!-- 2D Obverse / Reverse Reference Plates -->
+        <div class="grid grid-cols-2 gap-4">
+          <figure class="hairline-all p-5 text-center" style="background-color: var(--bg-elevated);">
+            <img
+              src={withBase(coin.images.obverse)}
+              alt={`${coin.title} obverse`}
+              class="w-4/5 mx-auto aspect-square object-contain rounded-full drop-shadow"
+            />
+            <figcaption class="font-catalogue text-[11px] opacity-70 mt-4">[ OBVERSE ]</figcaption>
+          </figure>
+          <figure class="hairline-all p-5 text-center" style="background-color: var(--bg-elevated);">
+            <img
+              src={withBase(coin.images.reverse)}
+              alt={`${coin.title} reverse`}
+              class="w-4/5 mx-auto aspect-square object-contain rounded-full drop-shadow"
+            />
+            <figcaption class="font-catalogue text-[11px] opacity-70 mt-4">[ REVERSE ]</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Right: Editorial Metadata & Historical Essay -->
+      <div class="lg:col-span-5 space-y-8">
+        <header class="hairline-b pb-6">
+          <div class="font-catalogue text-xs opacity-70 mb-2">
+            {coin.historicalEntity || coin.country} · {coin.yearDisplay}
+          </div>
+          <h1 class="font-editorial text-4xl md:text-5xl leading-tight mb-3">{coin.title}</h1>
+          {coin.isPlaceholder && (
+            <div class="inline-block font-catalogue text-[10px] px-2.5 py-1 hairline-all opacity-75">
+              SAMPLE PLACEHOLDER SPECIMEN
+            </div>
+          )}
+        </header>
+
+        <!-- Historical Context -->
+        <section>
+          <h2 class="font-catalogue text-xs opacity-65 mb-3">[ HISTORICAL CONTEXT ]</h2>
+          <p class="font-editorial text-lg leading-relaxed">{coin.historicalNotes}</p>
+        </section>
+
+        <!-- Numismatic Specifications Table -->
+        <section>
+          <h2 class="font-catalogue text-xs opacity-65 mb-3">[ NUMISMATIC SPECIFICATIONS ]</h2>
+          <dl class="hairline-t text-xs divide-y" style="border-color: var(--rule);">
+            {[
+              ['Country', coin.country],
+              ['Historical Entity', coin.historicalEntity],
+              ['Region / Era', `${coin.region} · ${coin.era}`],
+              ['Year', coin.yearDisplay],
+              ['Denomination', coin.denomination],
+              ['Ruler / Authority', coin.ruler],
+              ['Mint', coin.mint],
+              ['Composition', coin.specs.composition],
+              ['Weight', `${coin.specs.weightGrams} g`],
+              ['Diameter', `${coin.specs.diameterMm} mm`],
+              ['Thickness', `${coin.specs.thicknessMm} mm`],
+              ['Edge', coin.specs.edge],
+              ['Alignment', coin.specs.alignment === 'medal' ? 'Medal (↑↑)' : 'Coin (↑↓)'],
+              ['Krause Reference', coin.catalog?.km],
+              ['Numista ID', coin.catalog?.numista ? `N#${coin.catalog.numista}` : undefined],
+            ]
+              .filter(([, val]) => val !== undefined && val !== '')
+              .map(([label, val]) => (
+                <div class="py-2.5 flex justify-between gap-4 hairline-b">
+                  <dt class="font-catalogue opacity-65">{label}</dt>
+                  <dd class="text-right font-medium">{val}</dd>
+                </div>
+              ))}
+          </dl>
+        </section>
+
+        <!-- Inscriptions -->
+        {coin.inscriptions && (coin.inscriptions.obverse || coin.inscriptions.reverse) && (
+          <section class="hairline-all p-5 space-y-4" style="background-color: var(--bg-elevated);">
+            <h2 class="font-catalogue text-xs opacity-65">[ INSCRIPTIONS & TRANSLATION ]</h2>
+            {coin.inscriptions.obverse && (
+              <div>
+                <div class="font-catalogue text-[10px] opacity-60 mb-1">OBVERSE</div>
+                <p class="font-mono text-xs tracking-wide">{coin.inscriptions.obverse}</p>
+                {coin.inscriptions.obverseTranslation && (
+                  <p class="font-editorial italic text-sm mt-1" style="color: var(--ink-muted);">
+                    “{coin.inscriptions.obverseTranslation}”
+                  </p>
+                )}
+              </div>
+            )}
+            {coin.inscriptions.reverse && (
+              <div class="pt-3 hairline-t">
+                <div class="font-catalogue text-[10px] opacity-60 mb-1">REVERSE</div>
+                <p class="font-mono text-xs tracking-wide">{coin.inscriptions.reverse}</p>
+                {coin.inscriptions.reverseTranslation && (
+                  <p class="font-editorial italic text-sm mt-1" style="color: var(--ink-muted);">
+                    “{coin.inscriptions.reverseTranslation}”
+                  </p>
+                )}
+              </div>
+            )}
+          </section>
+        )}
+      </div>
+    </div>
+
+    <!-- Prev / Next Navigation -->
+    <nav class="mt-16 pt-6 hairline-t flex items-center justify-between text-xs font-catalogue">
+      <div>
+        {prevCoin && (
+          <a href={withBase(`/coins/${prevCoin.id}`)} class="hover:opacity-65">
+            ← {prevCoin.yearDisplay} {prevCoin.country}
+          </a>
+        )}
+      </div>
+      <div>
+        {nextCoin && (
+          <a href={withBase(`/coins/${nextCoin.id}`)} class="hover:opacity-65">
+            {nextCoin.yearDisplay} {nextCoin.country} →
+          </a>
+        )}
+      </div>
+    </nav>
+  </article>
+</BaseLayout>

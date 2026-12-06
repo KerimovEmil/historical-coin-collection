@@ -1,0 +1,131 @@
+---
+import '../styles/global.css';
+import { getAllCoins, withBase } from '../lib/coins';
+
+interface Props {
+  title?: string;
+  sectionLabel?: string;
+  description?: string;
+}
+
+const {
+  title = 'Numismatic Archive — Historical International Coin Collection',
+  sectionLabel = 'FEATURED SPECIMENS',
+  description = 'An interactive 3D archival catalog of historical international coins.',
+} = Astro.props;
+
+const coins = getAllCoins();
+const countFormatted = String(coins.length).padStart(2, '0');
+---
+
+<!doctype html>
+<html lang="en" data-theme="morning">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <script is:inline>
+      (() => {
+        const saved = localStorage.getItem('coin-archive-theme');
+        if (saved === 'night' || saved === 'morning') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      })();
+    </script>
+  </head>
+  <body class="flex flex-col min-h-screen">
+    <!-- Stripe Press inspired sticky 2-row editorial header -->
+    <header
+      class="sticky top-0 z-40 backdrop-blur-md hairline-b"
+      style="background-color: color-mix(in srgb, var(--bg) 88%, transparent);"
+    >
+      <div class="max-w-[1440px] mx-auto px-5 md:px-8">
+        <div class="flex items-center justify-between py-3.5 text-xs font-catalogue">
+          <div class="flex items-center gap-6">
+            <a href={withBase('/')} class="font-medium tracking-[0.14em] hover:opacity-70 transition-opacity">
+              NUMISMATIC ARCHIVE
+            </a>
+            <span class="hidden sm:inline opacity-60">[ {sectionLabel} ]</span>
+          </div>
+
+          <nav class="flex items-center gap-4 md:gap-6">
+            <a href={withBase('/#catalogue')} class="hover:opacity-65 transition-opacity">
+              [ CATALOGUE {countFormatted} ]
+            </a>
+            <a href={withBase('/timeline')} class="hover:opacity-65 transition-opacity">
+              [ TIMELINE ]
+            </a>
+            <button
+              id="theme-toggle"
+              type="button"
+              aria-label="Toggle Morning or Night theme"
+              class="flex items-center gap-1.5 hover:opacity-70 transition-opacity cursor-pointer"
+              title="Switch Morning / Night archival lighting"
+            >
+              <span id="theme-icon" aria-hidden="true">☀</span>
+              <span class="hidden sm:inline" id="theme-label">DAY</span>
+            </button>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <slot />
+    </main>
+
+    <footer class="hairline-t mt-20">
+      <div class="max-w-[1440px] mx-auto px-5 md:px-8 py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 text-xs">
+        <div>
+          <div class="font-catalogue tracking-[0.12em] mb-1.5">NUMISMATIC ARCHIVE</div>
+          <p style="color: var(--ink-muted);" class="max-w-md leading-relaxed">
+            A living open-source catalog of historical international coinage. Driven by structured YAML metadata and procedural Three.js 3D models.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-5 font-catalogue">
+          <a href={withBase('/')} class="hover:opacity-65">[ HOME ]</a>
+          <a href={withBase('/timeline')} class="hover:opacity-65">[ TIMELINE ]</a>
+          <a
+            href="https://github.com/KerimovEmil/historical-coin-collection"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:opacity-65"
+          >
+            [ GITHUB REPO ↗ ]
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script is:inline>
+      (() => {
+        const btn = document.getElementById('theme-toggle');
+        const icon = document.getElementById('theme-icon');
+        const label = document.getElementById('theme-label');
+
+        const sync = () => {
+          const mode = document.documentElement.getAttribute('data-theme') || 'morning';
+          if (icon) icon.textContent = mode === 'night' ? '☾' : '☀';
+          if (label) label.textContent = mode === 'night' ? 'NIGHT' : 'DAY';
+        };
+        sync();
+
+        btn?.addEventListener('click', () => {
+          const current = document.documentElement.getAttribute('data-theme') || 'morning';
+          const next = current === 'night' ? 'morning' : 'night';
+          document.documentElement.setAttribute('data-theme', next);
+          localStorage.setItem('coin-archive-theme', next);
+          sync();
+        });
+      })();
+    </script>
+  </body>
+</html>

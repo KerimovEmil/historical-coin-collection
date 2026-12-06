@@ -1,0 +1,86 @@
+# Single source of truth for the Historical International Coin Collection.
+# Each entry is validated at build time against src/lib/coins.ts and automatically
+# generates a 3D rotating model, catalog card, timeline entry, and detail page.
+
+- id: "1893-uk-victoria-crown"
+  title: "1 Crown — Queen Victoria (Veiled Head)"
+  country: "United Kingdom"
+  historicalEntity: "British Empire"
+  region: "Europe"
+  year: 1893
+  yearDisplay: "1893"
+  era: "19th Century"
+  denomination: "1 Crown (5 Shillings)"
+  currency: "Pound Sterling"
+  ruler: "Queen Victoria"
+  mint: "Royal Mint, London"
+  coordinates: [51.509, -0.072]
+  catalog:
+    km: "KM# 783"
+    numista: 12800
+  specs:
+    composition: "Silver (.925)"
+    metalCategory: "Silver"
+    weightGrams: 28.28
+    diameterMm: 38.61
+    thicknessMm: 2.8
+    edge: "lettered"
+    alignment: "medal"
+  inscriptions:
+    obverse: "VICTORIA·DEI·GRA·BRITT·REGINA·FID·DEF·IND·IMP·"
+    obverseTranslation: "Victoria, by the Grace of God, Queen of the Britains, Defender of the Faith, Empress of India"
+    reverse: "1893 · B.P."
+    reverseTranslation: "St. George slaying the dragon (engraver Benedetto Pistrucci)"
+  images:
+    obverse: "/images/coins/sample-silver-obv.svg"
+    reverse: "/images/coins/sample-silver-rev.svg"
+  accentColor: "#9ea9b8"
+  featured: true
+  isPlaceholder: true
+  historicalNotes: >
+    Sample placeholder specimen until your first real coin photos are imported.
+    Struck in sterling silver during the final decade of Queen Victoria's reign,
+    the 1893 "Veiled Head" crown pairs Thomas Brock's mature royal portrait with
+    Benedetto Pistrucci's celebrated neoclassical depiction of St. George and the dragon.
+  tags: ["Victorian", "Silver Crown", "Sample"]
+
+- id: "1909-ottoman-kurush"
+  title: "20 Kurush — Mehmed V Reshad"
+  country: "Turkey"
+  historicalEntity: "Ottoman Empire"
+  region: "Middle East"
+  year: 1909
+  yearDisplay: "AH 1327 / Yr 1 (1909)"
+  era: "20th Century"
+  denomination: "20 Kurush (1 Mecidiye)"
+  currency: "Ottoman Lira"
+  ruler: "Sultan Mehmed V"
+  mint: "Constantinople (Qustantiniyah)"
+  coordinates: [41.008, 28.978]
+  catalog:
+    km: "KM# 755"
+    numista: 23514
+  specs:
+    composition: "Silver (.830)"
+    metalCategory: "Gold"
+    weightGrams: 24.05
+    diameterMm: 37.0
+    thicknessMm: 2.5
+    edge: "reeded"
+    alignment: "medal"
+  inscriptions:
+    obverse: "Tughra of Sultan Mehmed V · Reshad"
+    obverseTranslation: "Calligraphic imperial monogram of Mehmed V, flanked by crossed laurel branches"
+    reverse: "ضرب في قسطنطينية ١٣٢٧"
+    reverseTranslation: "Struck in Constantinople, Hijri year 1327 (regnal year 1)"
+  images:
+    obverse: "/images/coins/sample-gold-obv.svg"
+    reverse: "/images/coins/sample-gold-rev.svg"
+  accentColor: "#d6b065"
+  featured: true
+  isPlaceholder: true
+  historicalNotes: >
+    Sample placeholder specimen demonstrating non-Gregorian dating and warm metallic
+    3D rendering. Issued following the Young Turk Revolution upon the accession of
+    Sultan Mehmed V in 1909, featuring the intricate Ottoman calligraphic Tughra.
+  tags: ["Ottoman", "Tughra", "Sample"]

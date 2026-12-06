@@ -1,0 +1,111 @@
+---
+import type { Coin } from '../lib/coins';
+import { withBase } from '../lib/coins';
+
+interface Props {
+  coin: Coin;
+  heightClass?: string;
+  showControls?: boolean;
+  viewerId?: string;
+}
+
+const {
+  coin,
+  heightClass = 'h-[420px] md:h-[520px]',
+  showControls = true,
+  viewerId = `coin-stage-${coin.id}`,
+} = Astro.props;
+
+const payload = {
+  obverse: withBase(coin.images.obverse),
+  reverse: withBase(coin.images.reverse),
+  obverseBump: coin.images.obverseBump ? withBase(coin.images.obverseBump) : undefined,
+  reverseBump: coin.images.reverseBump ? withBase(coin.images.reverseBump) : undefined,
+  diameterMm: coin.specs.diameterMm,
+  thicknessMm: coin.specs.thicknessMm,
+  metalCategory: coin.specs.metalCategory,
+  edge: coin.specs.edge,
+  alignment: coin.specs.alignment,
+};
+---
+
+<div class="relative w-full" data-coin-viewer-wrapper={viewerId}>
+  <div
+    id={viewerId}
+    class={`w-full ${heightClass} relative select-none`}
+    data-coin-3d={JSON.stringify(payload)}
+  >
+    <div class="absolute inset-0 flex items-center justify-center font-catalogue text-xs opacity-50">
+      [ LOADING 3D SPECIMEN... ]
+    </div>
+  </div>
+
+  {showControls && (
+    <div class="flex flex-wrap items-center justify-center gap-2 pt-3">
+      <button type="button" class="pill-btn" data-action="obverse" data-target={viewerId}>
+        Obverse
+      </button>
+      <button type="button" class="pill-btn" data-action="reverse" data-target={viewerId}>
+        Reverse
+      </button>
+      <button type="button" class="pill-btn" data-action="edge" data-target={viewerId}>
+        Edge
+      </button>
+      <button
+        type="button"
+        class="pill-btn"
+        data-action="toggle-spin"
+        data-target={viewerId}
+        data-active="true"
+      >
+        Spin: On
+      </button>
+    </div>
+  )}
+</div>
+
+<script>
+  import { CoinStage, type Coin3DConfig } from '../scripts/coin3d';
+
+  const stages = new Map<string, CoinStage>();
+
+  document.querySelectorAll<HTMLElement>('[data-coin-3d]').forEach((el) => {
+    const raw = el.getAttribute('data-coin-3d');
+    if (!raw || !el.id) return;
+    try {
+      const config = JSON.parse(raw) as Coin3DConfig;
+      const stage = new CoinStage(el, config);
+      stages.set(el.id, stage);
+      // Expose globally for hero carousel switching
+      (window as unknown as Record<string, Map<string, CoinStage>>).__coinStages = stages;
+    } catch (err) {
+      console.error('Failed to initialize 3D coin stage:', err);
+    }
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('[data-action][data-target]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = btn.getAttribute('data-target');
+      const action = btn.getAttribute('data-action');
+      if (!target || !action) return;
+      const stage = stages.get(target);
+      if (!stage) return;
+
+      const spinBtn = document.querySelector<HTMLButtonElement>(
+        `[data-action="toggle-spin"][data-target="${target}"]`
+      );
+
+      if (action === 'obverse' || action === 'reverse' || action === 'edge') {
+        stage.snapTo(action);
+        if (spinBtn) {
+          spinBtn.textContent = 'Spin: Off';
+          spinBtn.setAttribute('data-active', 'false');
+        }
+      } else if (action === 'toggle-spin') {
+        const spinning = stage.toggleAutoSpin();
+        btn.textContent = spinning ? 'Spin: On' : 'Spin: Off';
+        btn.setAttribute('data-active', spinning ? 'true' : 'false');
+      }
+    });
+  });
+</script>

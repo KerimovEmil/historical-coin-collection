@@ -1,0 +1,26 @@
+{
+  "name": "historical-coin-collection",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "An archival, interactive 3D digital catalog of historical international coins.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "process-images": "python scripts/process_images.py"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "astro": "^5.7.0",
+    "js-yaml": "^4.1.0",
+    "tailwindcss": "^4.1.0",
+    "three": "^0.175.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/three": "^0.175.0",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,22 @@
+# Build outputs
+dist/
+.astro/
+
+# Dependencies
+node_modules/
+
+# Raw staging photos (may contain EXIF GPS metadata — never commit raw photos!)
+staging/
+
+# Environment & local private files
+.env
+.env.*
+private/
+*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+*.pyc

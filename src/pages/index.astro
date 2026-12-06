@@ -1,0 +1,290 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CoinViewer3D from '../components/CoinViewer3D.astro';
+import { getAllCoins, getCollectionStats, withBase } from '../lib/coins';
+
+const coins = getAllCoins();
+const stats = getCollectionStats(coins);
+const featuredCoins = coins.filter((c) => c.featured);
+const heroCoins = featuredCoins.length > 0 ? featuredCoins : coins;
+const initialCoin = heroCoins[0];
+
+const heroClientData = heroCoins.map((c) => ({
+  id: c.id,
+  title: c.title,
+  country: c.country,
+  historicalEntity: c.historicalEntity || c.country,
+  yearDisplay: c.yearDisplay,
+  denomination: c.denomination,
+  composition: c.specs.composition,
+  diameterMm: c.specs.diameterMm,
+  thicknessMm: c.specs.thicknessMm,
+  metalCategory: c.specs.metalCategory,
+  edge: c.specs.edge,
+  alignment: c.specs.alignment,
+  accentColor: c.accentColor || '#c5b9a5',
+  href: withBase(`/coins/${c.id}`),
+  obverse: withBase(c.images.obverse),
+  reverse: withBase(c.images.reverse),
+  obverseBump: c.images.obverseBump ? withBase(c.images.obverseBump) : undefined,
+  reverseBump: c.images.reverseBump ? withBase(c.images.reverseBump) : undefined,
+}));
+
+const regions = Array.from(new Set(coins.map((c) => c.region))).sort();
+const metals = Array.from(new Set(coins.map((c) => c.specs.metalCategory))).sort();
+---
+
+<BaseLayout title="Numismatic Archive — Historical International Coin Collection" sectionLabel="FEATURED SPECIMENS">
+  <!-- Stripe Press inspired Featured 3D Showcase -->
+  <section class="max-w-[1440px] mx-auto px-5 md:px-8 pt-6 md:pt-8">
+    <!-- Horizontal Title Carousel Strip -->
+    <div class="flex items-baseline justify-between gap-4 pb-4 overflow-x-auto">
+      <div class="flex items-baseline gap-6 md:gap-10 whitespace-nowrap" id="hero-title-strip">
+        {heroCoins.map((coin, idx) => (
+          <button
+            type="button"
+            class={`hero-tab text-left font-editorial text-2xl sm:text-3xl md:text-4xl transition-all cursor-pointer ${
+              idx === 0 ? 'opacity-100 not-italic' : 'opacity-45 italic hover:opacity-75'
+            }`}
+            data-hero-index={idx}
+          >
+            {coin.title}
+          </button>
+        ))}
+      </div>
+      <div class="font-catalogue text-xs shrink-0 opacity-70" id="hero-counter">
+        01 / {String(heroCoins.length).padStart(2, '0')}
+      </div>
+    </div>
+
+    <!-- Framed Sculptural 3D Plate -->
+    <div
+      id="hero-stage-plate"
+      class="relative hairline-all overflow-hidden transition-colors duration-500"
+      style={`background: radial-gradient(circle at 50% 44%, color-mix(in srgb, ${initialCoin.accentColor || '#c5b9a5'} 24%, var(--bg-stage)), var(--bg-stage) 76%);`}
+    >
+      <div class="flex items-center justify-between px-5 pt-4 text-[11px] font-catalogue opacity-70">
+        <span id="hero-entity">{initialCoin.historicalEntity || initialCoin.country} · {initialCoin.yearDisplay}</span>
+        <span class="hidden sm:inline">[ DRAG TO ROTATE IN 3D ]</span>
+      </div>
+
+      <div class="px-4 pb-6 pt-2">
+        <CoinViewer3D coin={initialCoin} viewerId="hero-coin-stage" heightClass="h-[380px] sm:h-[460px] md:h-[520px]" />
+      </div>
+
+      <!-- Bottom Editorial Metadata Bar -->
+      <div
+        class="hairline-t px-5 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4"
+        style="background-color: color-mix(in srgb, var(--bg) 75%, transparent);"
+      >
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-1 text-xs">
+          <span class="font-catalogue opacity-60">SPECIMEN</span>
+          <span id="hero-meta-summary" class="font-medium">
+            {initialCoin.country} · {initialCoin.denomination} · {initialCoin.specs.composition} · {initialCoin.specs.diameterMm} mm
+          </span>
+        </div>
+        <a id="hero-open-link" href={withBase(`/coins/${initialCoin.id}`)} class="pill-btn shrink-0">
+          Open specimen [+]
+        </a>
+      </div>
+    </div>
+
+    <!-- Collection Stats Strip -->
+    <div class="grid grid-cols-2 md:grid-cols-4 hairline-b py-6 mt-2 gap-6 text-xs">
+      <div>
+        <div class="font-catalogue opacity-60 mb-1">[ SPECIMENS ]</div>
+        <div class="font-editorial text-2xl">{stats.total}</div>
+      </div>
+      <div>
+        <div class="font-catalogue opacity-60 mb-1">[ COUNTRIES ]</div>
+        <div class="font-editorial text-2xl">{stats.countries}</div>
+      </div>
+      <div>
+        <div class="font-catalogue opacity-60 mb-1">[ REGIONS ]</div>
+        <div class="font-editorial text-2xl">{stats.regions}</div>
+      </div>
+      <div>
+        <div class="font-catalogue opacity-60 mb-1">[ TIME SPAN ]</div>
+        <div class="font-editorial text-2xl">
+          {stats.oldestYear && stats.newestYear
+            ? stats.oldestYear === stats.newestYear
+              ? stats.oldestYear
+              : `${stats.oldestYear} — ${stats.newestYear}`
+            : '—'}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Catalogue Section -->
+  <section id="catalogue" class="max-w-[1440px] mx-auto px-5 md:px-8 pt-14">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 hairline-b">
+      <div>
+        <div class="font-catalogue text-xs opacity-65 mb-2">[ FULL CATALOGUE ]</div>
+        <h2 class="font-editorial text-3xl md:text-4xl">Historical International Specimens</h2>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="flex flex-wrap items-center gap-3 text-xs">
+        <input
+          id="filter-search"
+          type="search"
+          placeholder="Search country, ruler, year..."
+          class="px-3.5 py-2 hairline-all bg-transparent text-xs focus:outline-none min-w-[210px]"
+        />
+        <select id="filter-region" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
+          <option value="">All Regions</option>
+          {regions.map((r) => <option value={r}>{r}</option>)}
+        </select>
+        <select id="filter-metal" class="px-3 py-2 hairline-all bg-transparent font-catalogue text-[11px] cursor-pointer">
+          <option value="">All Metals</option>
+          {metals.map((m) => <option value={m}>{m}</option>)}
+        </select>
+      </div>
+    </div>
+
+    <div id="catalogue-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-8">
+      {coins.map((coin) => (
+        <a
+          href={withBase(`/coins/${coin.id}`)}
+          class="coin-card group hairline-all flex flex-col transition-transform duration-300 hover:-translate-y-0.5"
+          style="background-color: var(--bg-elevated);"
+          data-search={`${coin.title} ${coin.country} ${coin.historicalEntity || ''} ${coin.ruler || ''} ${coin.yearDisplay} ${coin.denomination} ${coin.tags.join(' ')}`.toLowerCase()}
+          data-region={coin.region}
+          data-metal={coin.specs.metalCategory}
+        >
+          <div class="flex items-center justify-between px-4 py-3 hairline-b text-[11px] font-catalogue opacity-75">
+            <span>{coin.country}</span>
+            <span>{coin.yearDisplay}</span>
+          </div>
+
+          <!-- Obverse / Reverse Hover-Flip Preview -->
+          <div
+            class="relative aspect-square flex items-center justify-center p-8 overflow-hidden"
+            style="background-color: var(--bg-stage);"
+          >
+            <img
+              src={withBase(coin.images.obverse)}
+              alt={`${coin.title} obverse`}
+              loading="lazy"
+              class="w-4/5 h-4/5 object-contain rounded-full transition-opacity duration-300 group-hover:opacity-0 drop-shadow-md"
+            />
+            <img
+              src={withBase(coin.images.reverse)}
+              alt={`${coin.title} reverse`}
+              loading="lazy"
+              class="w-4/5 h-4/5 object-contain rounded-full absolute opacity-0 transition-opacity duration-300 group-hover:opacity-100 drop-shadow-md"
+            />
+            {coin.isPlaceholder && (
+              <span class="absolute top-3 right-3 font-catalogue text-[10px] px-2 py-0.5 hairline-all opacity-75" style="background-color: var(--bg);">
+                SAMPLE
+              </span>
+            )}
+          </div>
+
+          <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+            <div>
+              <h3 class="font-editorial text-2xl leading-snug mb-1.5">{coin.title}</h3>
+              <p class="text-xs leading-relaxed line-clamp-2" style="color: var(--ink-muted);">
+                {coin.historicalNotes}
+              </p>
+            </div>
+            <div class="flex items-center justify-between pt-3 hairline-t text-[11px] font-catalogue">
+              <span>{coin.specs.metalCategory} · {coin.specs.diameterMm} mm</span>
+              <span class="group-hover:translate-x-0.5 transition-transform">View 3D [+]</span>
+            </div>
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <div id="catalogue-empty" class="hidden py-16 text-center font-catalogue text-xs opacity-60">
+      [ NO SPECIMENS MATCH YOUR FILTER ]
+    </div>
+  </section>
+
+  <script define:vars={{ heroClientData }}>
+    // Hero Carousel Switching
+    const tabs = document.querySelectorAll('.hero-tab');
+    const counter = document.getElementById('hero-counter');
+    const entityEl = document.getElementById('hero-entity');
+    const summaryEl = document.getElementById('hero-meta-summary');
+    const openLink = document.getElementById('hero-open-link');
+    const stagePlate = document.getElementById('hero-stage-plate');
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const idx = Number(tab.getAttribute('data-hero-index'));
+        const coin = heroClientData[idx];
+        if (!coin) return;
+
+        tabs.forEach((t, i) => {
+          if (i === idx) {
+            t.classList.add('opacity-100', 'not-italic');
+            t.classList.remove('opacity-45', 'italic');
+          } else {
+            t.classList.remove('opacity-100', 'not-italic');
+            t.classList.add('opacity-45', 'italic');
+          }
+        });
+
+        if (counter) {
+          counter.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(heroClientData.length).padStart(2, '0')}`;
+        }
+        if (entityEl) entityEl.textContent = `${coin.historicalEntity} · ${coin.yearDisplay}`;
+        if (summaryEl) {
+          summaryEl.textContent = `${coin.country} · ${coin.denomination} · ${coin.composition} · ${coin.diameterMm} mm`;
+        }
+        if (openLink) openLink.setAttribute('href', coin.href);
+        if (stagePlate) {
+          stagePlate.style.background = `radial-gradient(circle at 50% 44%, color-mix(in srgb, ${coin.accentColor} 24%, var(--bg-stage)), var(--bg-stage) 76%)`;
+        }
+
+        const stages = window.__coinStages;
+        const heroStage = stages?.get('hero-coin-stage');
+        if (heroStage) {
+          heroStage.loadCoin({
+            obverse: coin.obverse,
+            reverse: coin.reverse,
+            obverseBump: coin.obverseBump,
+            reverseBump: coin.reverseBump,
+            diameterMm: coin.diameterMm,
+            thicknessMm: coin.thicknessMm,
+            metalCategory: coin.metalCategory,
+            edge: coin.edge,
+            alignment: coin.alignment,
+          });
+        }
+      });
+    });
+
+    // Catalogue Filtering
+    const searchInput = document.getElementById('filter-search');
+    const regionSelect = document.getElementById('filter-region');
+    const metalSelect = document.getElementById('filter-metal');
+    const cards = document.querySelectorAll('.coin-card');
+    const emptyState = document.getElementById('catalogue-empty');
+
+    const applyFilters = () => {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      const region = regionSelect?.value || '';
+      const metal = metalSelect?.value || '';
+      let visible = 0;
+
+      cards.forEach((card) => {
+        const matchQ = !q || (card.getAttribute('data-search') || '').includes(q);
+        const matchR = !region || card.getAttribute('data-region') === region;
+        const matchM = !metal || card.getAttribute('data-metal') === metal;
+        const show = matchQ && matchR && matchM;
+        card.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+
+      emptyState?.classList.toggle('hidden', visible > 0);
+    };
+
+    searchInput?.addEventListener('input', applyFilters);
+    regionSelect?.addEventListener('change', applyFilters);
+    metalSelect?.addEventListener('change', applyFilters);
+  </script>
+</BaseLayout>
